@@ -1,6 +1,5 @@
 package defpackage;
 
-import com.unity3d.ads.core.domain.HandleInvocationsFromAdViewer;
 import java.text.ParsePosition;
 import java.util.HashMap;
 import java.util.Locale;
@@ -194,7 +193,7 @@ public final class xr {
     public final Object a(CharSequence charSequence, we1 we1Var) {
         String charSequence2;
         us1.Q(charSequence, "text");
-        us1.Q(we1Var, HandleInvocationsFromAdViewer.KEY_AD_TYPE);
+        us1.Q(we1Var, "adType");
         try {
             vr b = b(charSequence);
             b.B0(this.d);

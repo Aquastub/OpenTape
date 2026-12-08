@@ -246,7 +246,7 @@
         app:layout_constraintEnd_toStartOf="@+id/filter_options"
         app:layout_constraintStart_toEndOf="@+id/left"
         app:layout_constraintTop_toTopOf="parent">
-        <cn.ezandroid.lib.ezfilter.core.environment.SurfaceFitView
+        <com.owner.tapee.render.TapeePreviewSurface
             android:id="@+id/render_view2"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"

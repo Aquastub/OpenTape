@@ -6,7 +6,7 @@ package defpackage;
 public abstract class ld {
     public static final ah a = new ah(-1, null, null, 0);
     public static final int b = ef0.H0("kotlinx.coroutines.bufferedChannel.segmentSize", 32, 12);
-    public static final int c = ef0.H0("kotlinx.coroutines.bufferedChannel.expandBufferCompletionWaitIterations", UnityAdsConstants.AdOperations.SHOW_TIMEOUT_MS, 12);
+    public static final int c = ef0.H0("kotlinx.coroutines.bufferedChannel.expandBufferCompletionWaitIterations", 10000, 12);
     public static final my d = new my("BUFFERED", 2);
     public static final my e = new my("SHOULD_BUFFER", 2);
     public static final my f = new my("S_RESUMING_BY_RCV", 2);

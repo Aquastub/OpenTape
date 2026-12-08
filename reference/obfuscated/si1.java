@@ -8,7 +8,6 @@ import android.graphics.fonts.FontVariationAxis;
 import android.net.Uri;
 import android.os.ParcelFileDescriptor;
 import android.util.Log;
-import com.unity3d.ads.core.data.datasource.AndroidDynamicDeviceInfoDataSource;
 import java.io.IOException;
 import java.lang.reflect.Array;
 import java.lang.reflect.Constructor;
@@ -216,7 +215,7 @@ public class si1 extends qi1 {
                     }
                 } else {
                     y50 m = qd.m(y50VarArr, i);
-                    ParcelFileDescriptor openFileDescriptor = context.getContentResolver().openFileDescriptor(m.a, AndroidDynamicDeviceInfoDataSource.DIRECTORY_MODE_READ, null);
+                    ParcelFileDescriptor openFileDescriptor = context.getContentResolver().openFileDescriptor(m.a, "r", null);
                     if (openFileDescriptor != null) {
                         try {
                             Typeface build = new Typeface.Builder(openFileDescriptor.getFileDescriptor()).setWeight(m.c).setItalic(m.d).build();

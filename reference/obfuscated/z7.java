@@ -35,7 +35,6 @@ import androidx.appcompat.widget.ActionBarContextView;
 import androidx.appcompat.widget.ActionBarOverlayLayout;
 import androidx.appcompat.widget.ActionMenuView;
 import androidx.appcompat.widget.ContentFrameLayout;
-import com.google.ads.mediation.facebook.FacebookMediationAdapter;
 import java.lang.ref.WeakReference;
 import java.lang.reflect.InvocationTargetException;
 import java.lang.reflect.Method;
@@ -915,7 +914,7 @@ public final class z7 extends o7 implements kp0, LayoutInflater.Factory2 {
         }
         Window.Callback callback = this.A.getCallback();
         if (callback != null && !this.e0) {
-            callback.onPanelClosed(FacebookMediationAdapter.ERROR_MAPPING_NATIVE_ASSETS, mp0Var);
+            callback.onPanelClosed(108, mp0Var);
         }
         this.Y = false;
     }
@@ -1009,10 +1008,10 @@ public final class z7 extends o7 implements kp0, LayoutInflater.Factory2 {
         if (obtainStyledAttributes.getBoolean(126, false)) {
             g(1);
         } else if (obtainStyledAttributes.getBoolean(117, false)) {
-            g(FacebookMediationAdapter.ERROR_MAPPING_NATIVE_ASSETS);
+            g(108);
         }
         if (obtainStyledAttributes.getBoolean(118, false)) {
-            g(FacebookMediationAdapter.ERROR_CREATE_NATIVE_AD_FROM_BID_PAYLOAD);
+            g(109);
         }
         if (obtainStyledAttributes.getBoolean(119, false)) {
             g(10);
@@ -1036,7 +1035,7 @@ public final class z7 extends o7 implements kp0, LayoutInflater.Factory2 {
             this.G = actionBarOverlayLayout;
             actionBarOverlayLayout.setWindowCallback(this.A.getCallback());
             if (this.U) {
-                this.G.i(FacebookMediationAdapter.ERROR_CREATE_NATIVE_AD_FROM_BID_PAYLOAD);
+                this.G.i(109);
             }
             if (this.R) {
                 this.G.i(2);
@@ -1133,7 +1132,7 @@ public final class z7 extends o7 implements kp0, LayoutInflater.Factory2 {
         if (this.e0 || A.h != null) {
             return;
         }
-        C(FacebookMediationAdapter.ERROR_MAPPING_NATIVE_ASSETS);
+        C(108);
     }
 
     public final void y() {

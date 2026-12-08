@@ -16,9 +16,6 @@ import com.google.firebase.crashlytics.internal.common.CrashlyticsReportWithSess
 import com.google.firebase.datatransport.TransportRegistrar;
 import com.owner.tapee.SettingsActivity;
 import com.owner.tapee.SplashActivity;
-import com.superwall.sdk.Superwall;
-import com.superwall.sdk.identity.PublicIdentityKt;
-import com.superwall.sdk.paywall.view.SuperwallPaywallActivity;
 import java.io.File;
 import java.io.IOException;
 import java.util.Collections;
@@ -140,49 +137,15 @@ public final /* synthetic */ class w31 implements Continuation, rh, bu0, OnSucce
         int i = SettingsActivity.s;
         return ("sd".equals(str) || dy0.h("high_resolution")) ? false : true;
     }
-
     @Override // com.google.android.gms.tasks.OnSuccessListener
     public void onSuccess(Object obj) {
-        String str = (String) obj;
-        if (str == null || str.isEmpty()) {
-            return;
-        }
-        try {
-            PublicIdentityKt.setUserAttributes(Superwall.Companion.getInstance(), Collections.singletonMap("firebaseAppInstanceId", str));
-        } catch (Throwable th) {
-            Log.e("SuperwallManager", "setUserAttributes(firebaseAppInstanceId) failed: " + th.getMessage());
-        }
+        // No external paywall identity synchronization.
     }
-
     @Override // defpackage.bu0
     public hq1 q(View view, hq1 hq1Var) {
-        hq1 hq1Var2;
-        hq1 applyFullscreenEdgeToEdge$lambda$7$lambda$6;
-        hq1 hq1Var3;
-        switch (this.p) {
-            case 6:
-                int i = SplashActivity.s;
-                le0 h = hq1Var.a.h(192);
-                view.setPadding(0, 0, h.c, h.d);
-                return hq1Var;
-            case 7:
-            case 8:
-            case 9:
-            default:
-                eq1 eq1Var = hq1Var.a;
-                le0 h2 = eq1Var.h(192);
-                view.setPadding(h2.a, eq1Var.h(128).b, h2.c, h2.d);
-                return hq1Var;
-            case 10:
-                hq1Var2 = SuperwallPaywallActivity.setupBottomSheetLayout$lambda$9(view, hq1Var);
-                return hq1Var2;
-            case 11:
-                applyFullscreenEdgeToEdge$lambda$7$lambda$6 = SuperwallPaywallActivity.applyFullscreenEdgeToEdge$lambda$7$lambda$6(view, hq1Var);
-                return applyFullscreenEdgeToEdge$lambda$7$lambda$6;
-            case 12:
-                hq1Var3 = SuperwallPaywallActivity.setupPopupLayout$lambda$11(view, hq1Var);
-                return hq1Var3;
-        }
+        le0 insets = hq1Var.a.h(192);
+        view.setPadding(0, 0, insets.c, insets.d);
+        return hq1Var;
     }
 
     public /* synthetic */ w31(Object obj, int i) {

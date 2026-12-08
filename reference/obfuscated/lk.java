@@ -4,12 +4,11 @@ import android.os.Looper;
 import android.os.SystemClock;
 import android.view.View;
 import android.view.ViewTreeObserver;
-import com.superwall.sdk.paywall.view.webview.messaging.PaywallMessageHandlerKt;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes.dex */
 public final class lk implements kk, ViewTreeObserver.OnDrawListener, Runnable {
-    public final long p = SystemClock.uptimeMillis() + PaywallMessageHandlerKt.TEMPLATE_OPEN_WAIT_MS;
+    public final long p = SystemClock.uptimeMillis() + 1000L;
     public Runnable q;
     public boolean r;
     public final /* synthetic */ qk s;

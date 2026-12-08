@@ -4,7 +4,6 @@ import android.content.Context;
 import android.database.ContentObserver;
 import android.media.AudioManager;
 import android.os.Handler;
-import com.unity3d.services.core.device.MimeTypes;
 import java.util.Collections;
 import java.util.Iterator;
 
@@ -19,7 +18,7 @@ public final class kt1 extends ContentObserver {
     public kt1(Handler handler, Context context, hz0 hz0Var, ot1 ot1Var) {
         super(handler);
         this.a = context;
-        this.b = (AudioManager) context.getSystemService(MimeTypes.BASE_TYPE_AUDIO);
+        this.b = (AudioManager) context.getSystemService("audio");
         this.c = hz0Var;
         this.d = ot1Var;
     }

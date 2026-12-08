@@ -19,8 +19,6 @@ import com.google.firebase.remoteconfig.internal.ConfigCacheClient;
 import com.google.firebase.remoteconfig.internal.ConfigContainer;
 import com.owner.tapee.MainActivity;
 import com.owner.tapee.SettingsActivity;
-import com.superwall.sdk.paywall.view.InWindowPaywallHost;
-import com.superwall.sdk.permissions.PermissionRequestActivityKt;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.Iterator;
@@ -28,7 +26,7 @@ import java.util.Map;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class l4 implements ConsentInformation.OnConsentInfoUpdateSuccessListener, ComponentFactory, SuccessContinuation, Continuation, th, a3, Deferred.DeferredHandler, sh, SynchronizationGuard.CriticalSection {
+public final /* synthetic */ class l4 implements ConsentInformation.OnConsentInfoUpdateSuccessListener, ComponentFactory, SuccessContinuation, Continuation, th, Deferred.DeferredHandler, sh, SynchronizationGuard.CriticalSection {
     public final /* synthetic */ int p;
     public final /* synthetic */ Object q;
     public final /* synthetic */ Object r;
@@ -155,20 +153,5 @@ public final /* synthetic */ class l4 implements ConsentInformation.OnConsentInf
                 break;
         }
         return null;
-    }
-
-    @Override // defpackage.a3
-    public void onActivityResult(Object obj) {
-        int i = this.p;
-        Object obj2 = this.r;
-        w11 w11Var = (w11) this.q;
-        switch (i) {
-            case 7:
-                InWindowPaywallHost.launchCheckout$lambda$31(w11Var, (InWindowPaywallHost) obj2, ((Integer) obj).intValue());
-                break;
-            default:
-                PermissionRequestActivityKt.requestPermissionFrom$lambda$0(w11Var, (o80) obj2, ((Boolean) obj).booleanValue());
-                break;
-        }
     }
 }

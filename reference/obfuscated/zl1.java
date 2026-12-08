@@ -2,7 +2,7 @@ package defpackage;
 
 import android.content.Context;
 import android.net.Uri;
-import cn.ezandroid.lib.ezfilter.core.environment.SurfaceFitView;
+import com.owner.tapee.render.TapeePreviewSurface;
 import java.io.IOException;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
@@ -24,7 +24,7 @@ public final class zl1 extends kx {
         Code decompiled incorrectly, please refer to instructions dump.
         To view partially-correct add '--show-bad-code' argument
     */
-    public final float a(cn.ezandroid.lib.ezfilter.core.environment.SurfaceFitView r6) {
+    public final float a(com.owner.tapee.render.TapeePreviewSurface r6) {
         /*
             r5 = this;
             android.net.Uri r0 = r5.f
@@ -106,11 +106,11 @@ public final class zl1 extends kx {
             r5.release()     // Catch: java.io.IOException -> L72
             throw r6
         */
-        throw new UnsupportedOperationException("Method not decompiled: defpackage.zl1.a(cn.ezandroid.lib.ezfilter.core.environment.SurfaceFitView):float");
+        throw new UnsupportedOperationException("Method not decompiled: defpackage.zl1.a(com.owner.tapee.render.TapeePreviewSurface):float");
     }
 
     @Override // defpackage.kx
-    public final t00 b(SurfaceFitView surfaceFitView) {
+    public final t00 b(TapeePreviewSurface surfaceFitView) {
         int i;
         if (this.k == null) {
             Context context = surfaceFitView.getContext();

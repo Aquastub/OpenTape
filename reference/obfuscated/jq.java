@@ -6,8 +6,6 @@ import android.widget.TextView;
 import com.google.android.material.bottomsheet.BottomSheetDialog;
 import com.owner.tapee.SettingsActivity;
 import com.owner.tapee.TapeeApp;
-import com.superwall.sdk.customercenter.CustomerCenterActivity;
-import com.superwall.sdk.customercenter.CustomerCenterConfiguration;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes2.dex */
@@ -34,9 +32,6 @@ public final /* synthetic */ class jq implements View.OnClickListener {
         Object obj3 = this.r;
         Object obj4 = this.q;
         switch (i) {
-            case 0:
-                CustomerCenterActivity.surveyDialog$lambda$61$lambda$60((s11) obj4, (BottomSheetDialog) obj3, (CustomerCenterActivity) obj2, (CustomerCenterConfiguration.FeedbackSurvey.Option) obj, view);
-                break;
             default:
                 SettingsActivity settingsActivity = (SettingsActivity) obj4;
                 String[] strArr = (String[]) obj3;

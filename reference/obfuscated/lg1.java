@@ -2,8 +2,6 @@ package defpackage;
 
 import android.view.MenuItem;
 import android.view.Window;
-import com.google.ads.mediation.facebook.FacebookMediationAdapter;
-
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes.dex */
 public final class lg1 implements jg1, kp0 {
@@ -19,9 +17,9 @@ public final class lg1 implements jg1, kp0 {
         boolean p = mg1Var.a.a.p();
         Window.Callback callback = mg1Var.b;
         if (p) {
-            callback.onPanelClosed(FacebookMediationAdapter.ERROR_MAPPING_NATIVE_ASSETS, mp0Var);
+            callback.onPanelClosed(108, mp0Var);
         } else if (callback.onPreparePanel(0, null, mp0Var)) {
-            callback.onMenuOpened(FacebookMediationAdapter.ERROR_MAPPING_NATIVE_ASSETS, mp0Var);
+            callback.onMenuOpened(108, mp0Var);
         }
     }
 

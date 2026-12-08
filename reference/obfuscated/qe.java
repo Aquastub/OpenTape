@@ -1,7 +1,6 @@
 package defpackage;
 
 import android.content.DialogInterface;
-import com.superwall.sdk.debug.DebugView;
 import java.util.List;
 import java.util.function.IntConsumer;
 
@@ -29,7 +28,7 @@ public final /* synthetic */ class qe implements DialogInterface.OnClickListener
                 ((IntConsumer) obj).accept(i);
                 break;
             default:
-                DebugView.presentAlert$lambda$46((List) obj, dialogInterface, i);
+                dialogInterface.dismiss();
                 break;
         }
     }

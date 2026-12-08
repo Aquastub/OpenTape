@@ -3,8 +3,6 @@ package defpackage;
 import android.util.Log;
 import android.widget.TextView;
 import com.android.billingclient.api.BillingResult;
-import com.android.billingclient.api.ProductDetailsResponseListener;
-import com.android.billingclient.api.QueryProductDetailsResult;
 import com.google.android.datatransport.runtime.EventInternal;
 import com.google.android.datatransport.runtime.TransportContext;
 import com.google.android.datatransport.runtime.scheduling.DefaultScheduler;
@@ -27,7 +25,6 @@ import com.google.firebase.remoteconfig.internal.ConfigRealtimeHttpClient;
 import com.google.firebase.remoteconfig.internal.rollouts.RolloutsStateSubscriptionsHandler;
 import com.google.firebase.remoteconfig.interop.rollouts.RolloutsStateSubscriber;
 import com.owner.tapee.SettingsActivity;
-import com.superwall.sdk.billing.QueryProductDetailsUseCase;
 import java.io.IOException;
 import java.net.HttpURLConnection;
 import java.net.MalformedURLException;
@@ -38,7 +35,7 @@ import java.util.concurrent.atomic.AtomicBoolean;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class hl implements Continuation, SynchronizationGuard.CriticalSection, sh, ProductDetailsResponseListener, OnSuccessListener, th {
+public final /* synthetic */ class hl implements Continuation, SynchronizationGuard.CriticalSection, sh, OnSuccessListener, th {
     public final /* synthetic */ int p;
     public final /* synthetic */ Object q;
     public final /* synthetic */ Object r;
@@ -156,11 +153,6 @@ public final /* synthetic */ class hl implements Continuation, SynchronizationGu
                 break;
         }
         return null;
-    }
-
-    @Override // com.android.billingclient.api.ProductDetailsResponseListener
-    public void onProductDetailsResponse(BillingResult billingResult, QueryProductDetailsResult queryProductDetailsResult) {
-        QueryProductDetailsUseCase.queryProductDetailsAsyncEnsuringOneResponse$lambda$7((AtomicBoolean) this.q, (QueryProductDetailsUseCase) this.r, (ProductDetailsResponseListener) this.s, billingResult, queryProductDetailsResult);
     }
 
     @Override // com.google.android.gms.tasks.OnSuccessListener

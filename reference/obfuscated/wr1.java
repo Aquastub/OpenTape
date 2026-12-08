@@ -3,7 +3,6 @@ package defpackage;
 import android.database.Cursor;
 import android.os.CancellationSignal;
 import androidx.work.impl.WorkDatabase_Impl;
-import com.google.ads.mediation.facebook.FacebookMediationAdapter;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.Set;
@@ -180,7 +179,7 @@ public final class wr1 implements vr1 {
         workDatabase_Impl.assertNotSuspendingTransaction();
         Cursor query = workDatabase_Impl.query(j, (CancellationSignal) null);
         try {
-            int w = kr1.w(query, FacebookMediationAdapter.KEY_ID);
+            int w = kr1.w(query, "id");
             int w2 = kr1.w(query, "state");
             int w3 = kr1.w(query, "worker_class_name");
             int w4 = kr1.w(query, "input_merger_class_name");
@@ -305,7 +304,7 @@ public final class wr1 implements vr1 {
         workDatabase_Impl.assertNotSuspendingTransaction();
         Cursor query = workDatabase_Impl.query(j, (CancellationSignal) null);
         try {
-            int w = kr1.w(query, FacebookMediationAdapter.KEY_ID);
+            int w = kr1.w(query, "id");
             int w2 = kr1.w(query, "state");
             int w3 = kr1.w(query, "worker_class_name");
             int w4 = kr1.w(query, "input_merger_class_name");
@@ -443,7 +442,7 @@ public final class wr1 implements vr1 {
         workDatabase_Impl.assertNotSuspendingTransaction();
         Cursor query = workDatabase_Impl.query(j, (CancellationSignal) null);
         try {
-            w = kr1.w(query, FacebookMediationAdapter.KEY_ID);
+            w = kr1.w(query, "id");
             w2 = kr1.w(query, "state");
             w3 = kr1.w(query, "worker_class_name");
             w4 = kr1.w(query, "input_merger_class_name");
@@ -581,7 +580,7 @@ public final class wr1 implements vr1 {
         workDatabase_Impl.assertNotSuspendingTransaction();
         Cursor query = workDatabase_Impl.query(j, (CancellationSignal) null);
         try {
-            w = kr1.w(query, FacebookMediationAdapter.KEY_ID);
+            w = kr1.w(query, "id");
             w2 = kr1.w(query, "state");
             w3 = kr1.w(query, "worker_class_name");
             w4 = kr1.w(query, "input_merger_class_name");
@@ -719,7 +718,7 @@ public final class wr1 implements vr1 {
         workDatabase_Impl.assertNotSuspendingTransaction();
         Cursor query = workDatabase_Impl.query(j, (CancellationSignal) null);
         try {
-            w = kr1.w(query, FacebookMediationAdapter.KEY_ID);
+            w = kr1.w(query, "id");
             w2 = kr1.w(query, "state");
             w3 = kr1.w(query, "worker_class_name");
             w4 = kr1.w(query, "input_merger_class_name");
@@ -913,7 +912,7 @@ public final class wr1 implements vr1 {
         workDatabase_Impl.assertNotSuspendingTransaction();
         Cursor query = workDatabase_Impl.query(j, (CancellationSignal) null);
         try {
-            int w = kr1.w(query, FacebookMediationAdapter.KEY_ID);
+            int w = kr1.w(query, "id");
             int w2 = kr1.w(query, "state");
             int w3 = kr1.w(query, "worker_class_name");
             int w4 = kr1.w(query, "input_merger_class_name");

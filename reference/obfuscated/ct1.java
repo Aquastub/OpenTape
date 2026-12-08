@@ -3,7 +3,6 @@ package defpackage;
 import android.os.Handler;
 import android.text.TextUtils;
 import android.webkit.WebView;
-import com.unity3d.ads.core.domain.WebViewScreenCapture;
 import java.util.Collections;
 import java.util.Iterator;
 import java.util.Map;
@@ -37,7 +36,7 @@ public final class ct1 extends a4 {
     @Override // defpackage.a4
     public final void d() {
         super.d();
-        new Handler().postDelayed(new ab(this), Math.max(4000 - (this.g == null ? 4000L : (System.nanoTime() - this.g.longValue()) / 1000000), WebViewScreenCapture.CACHE_TTL_MS));
+        new Handler().postDelayed(new ab(this), Math.max(4000 - (this.g == null ? 4000L : (System.nanoTime() - this.g.longValue()) / 1000000), 60000L));
         this.f = null;
     }
 

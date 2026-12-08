@@ -25,13 +25,11 @@ import com.google.firebase.sessions.FirebaseSessions;
 import com.google.firebase.sessions.FirebaseSessionsComponent;
 import com.google.firebase.sessions.FirebaseSessionsRegistrar;
 import com.owner.tapee.MainActivity;
-import com.superwall.sdk.paywall.view.InWindowPaywallHost;
-import com.unity3d.ads.adplayer.FullScreenWebViewDisplay;
 import java.io.IOException;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class b20 implements h20, d20, rh, LibraryVersionComponent.VersionExtractor, OnFailureListener, ComponentFactory, SuccessContinuation, FirebaseAppLifecycleListener, Transformer, a3, bu0 {
+public final /* synthetic */ class b20 implements h20, d20, rh, LibraryVersionComponent.VersionExtractor, OnFailureListener, ComponentFactory, SuccessContinuation, FirebaseAppLifecycleListener, Transformer {
     public final /* synthetic */ int p;
 
     public /* synthetic */ b20(int i) {
@@ -193,32 +191,9 @@ public final /* synthetic */ class b20 implements h20, d20, rh, LibraryVersionCo
         return ag1.d(str).e && !dy0.h("camcorder_title_style");
     }
 
-    @Override // defpackage.a3
-    public void onActivityResult(Object obj) {
-        FullScreenWebViewDisplay.startForResult$lambda$12((z2) obj);
-    }
-
     @Override // com.google.android.gms.tasks.OnFailureListener
     public void onFailure(Exception exc) {
         Logger.a.c("Error fetching settings.", exc);
-    }
-
-    @Override // defpackage.bu0
-    public hq1 q(View view, hq1 hq1Var) {
-        hq1 attachPopup$lambda$18;
-        hq1 attachBottomSheet$lambda$14;
-        hq1 attachFullscreen$lambda$5;
-        switch (this.p) {
-            case 26:
-                attachPopup$lambda$18 = InWindowPaywallHost.attachPopup$lambda$18(view, hq1Var);
-                return attachPopup$lambda$18;
-            case 27:
-                attachBottomSheet$lambda$14 = InWindowPaywallHost.attachBottomSheet$lambda$14(view, hq1Var);
-                return attachBottomSheet$lambda$14;
-            default:
-                attachFullscreen$lambda$5 = InWindowPaywallHost.attachFullscreen$lambda$5(view, hq1Var);
-                return attachFullscreen$lambda$5;
-        }
     }
 
     @Override // defpackage.d20

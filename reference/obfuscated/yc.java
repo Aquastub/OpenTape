@@ -1,7 +1,6 @@
 package defpackage;
 
 import com.google.protobuf.DescriptorProtos;
-import com.unity3d.ads.gatewayclient.CommonGatewayClient;
 import java.io.IOException;
 import java.net.ProtocolException;
 import java.net.Proxy;

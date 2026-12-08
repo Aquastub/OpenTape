@@ -1,7 +1,6 @@
 package defpackage;
 
 import android.view.ViewGroup;
-import com.google.ads.mediation.facebook.FacebookMediationAdapter;
 import com.google.protobuf.CodedOutputStream;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
@@ -26,7 +25,7 @@ public final class p7 implements Runnable {
                     z7Var.w(0);
                 }
                 if ((z7Var.n0 & CodedOutputStream.DEFAULT_BUFFER_SIZE) != 0) {
-                    z7Var.w(FacebookMediationAdapter.ERROR_MAPPING_NATIVE_ASSETS);
+                    z7Var.w(108);
                 }
                 z7Var.m0 = false;
                 z7Var.n0 = 0;

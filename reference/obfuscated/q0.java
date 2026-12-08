@@ -1,7 +1,6 @@
 package defpackage;
 
 import com.google.common.util.concurrent.ListenableFuture;
-import com.unity3d.ads.core.data.datasource.AndroidDynamicDeviceInfoDataSource;
 import java.util.Locale;
 import java.util.concurrent.CancellationException;
 import java.util.concurrent.ExecutionException;
@@ -28,7 +27,7 @@ public abstract class q0 implements ListenableFuture {
     static {
         sc o0Var;
         try {
-            o0Var = new n0(AtomicReferenceFieldUpdater.newUpdater(p0.class, Thread.class, "a"), AtomicReferenceFieldUpdater.newUpdater(p0.class, p0.class, "b"), AtomicReferenceFieldUpdater.newUpdater(q0.class, p0.class, AndroidDynamicDeviceInfoDataSource.DIRECTORY_MODE_READ), AtomicReferenceFieldUpdater.newUpdater(q0.class, m0.class, "q"), AtomicReferenceFieldUpdater.newUpdater(q0.class, Object.class, "p"));
+            o0Var = new n0(AtomicReferenceFieldUpdater.newUpdater(p0.class, Thread.class, "a"), AtomicReferenceFieldUpdater.newUpdater(p0.class, p0.class, "b"), AtomicReferenceFieldUpdater.newUpdater(q0.class, p0.class, "r"), AtomicReferenceFieldUpdater.newUpdater(q0.class, m0.class, "q"), AtomicReferenceFieldUpdater.newUpdater(q0.class, Object.class, "p"));
             th = null;
         } catch (Throwable th) {
             th = th;

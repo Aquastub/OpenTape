@@ -1,6 +1,5 @@
 package defpackage;
 
-import com.unity3d.ads.core.domain.HandleInvocationsFromAdViewer;
 import kotlinx.serialization.json.JsonArray;
 import kotlinx.serialization.json.JsonElement;
 import kotlinx.serialization.json.JsonNull;
@@ -10,7 +9,7 @@ import kotlinx.serialization.json.JsonPrimitive;
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes2.dex */
 public abstract class rg0 {
-    public static final qg0 d = new qg0(new xg0(false, false, false, true, "    ", false, HandleInvocationsFromAdViewer.KEY_AD_TYPE, true, null, ei.q), l71.a);
+    public static final qg0 d = new qg0(new xg0(false, false, false, true, "    ", false, "adType", true, null, ei.q), l71.a);
     public final xg0 a;
     public final p21 b;
     public final io1 c = new io1(23);

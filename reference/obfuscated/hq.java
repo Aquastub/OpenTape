@@ -13,12 +13,6 @@ import com.owner.tapee.MainActivity;
 import com.owner.tapee.Onboarding.OnboardingActivity;
 import com.owner.tapee.R;
 import com.owner.tapee.TapeeApp;
-import com.superwall.sdk.customercenter.CustomerCenterActivity;
-import com.superwall.sdk.customercenter.PurchasePresentation;
-import com.superwall.sdk.debug.localizations.LocaleAdapter;
-import com.superwall.sdk.debug.localizations.LocalizationOption;
-import com.superwall.sdk.review.MockReviewManager;
-import com.unity3d.ads.gatewayclient.CommonGatewayClient;
 import java.util.ArrayList;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
@@ -47,9 +41,6 @@ public final /* synthetic */ class hq implements View.OnClickListener {
         Object obj = this.r;
         Object obj2 = this.q;
         switch (i2) {
-            case 0:
-                ((CustomerCenterActivity) obj2).openDetail((PurchasePresentation) obj);
-                break;
             case 1:
                 MainActivity mainActivity = (MainActivity) obj;
                 Runnable runnable = ((o00) obj2).v;
@@ -218,7 +209,7 @@ public final /* synthetic */ class hq implements View.OnClickListener {
                         if (c != null) {
                             lv0 lv0Var = new lv0(contextThemeWrapper2);
                             lv0Var.e("Title style");
-                            int h = nv0.h(contextThemeWrapper2, CommonGatewayClient.CODE_400, nv0.e(contextThemeWrapper2));
+                            int h = nv0.h(contextThemeWrapper2, 400, nv0.e(contextThemeWrapper2));
                             nv0 nv0Var = new nv0(c, lv0Var.a, h, h);
                             int i17 = 24;
                             runnableArr2[0] = new o4(nv0Var, i17);
@@ -300,9 +291,6 @@ public final /* synthetic */ class hq implements View.OnClickListener {
                 String str2 = (String) obj;
                 fu1.H(a30Var2.a, new p20(a30Var2, 3), us1.O(str2), str2);
                 break;
-            case 5:
-                LocaleAdapter.LocaleViewHolder.bind$lambda$0((o80) obj2, (LocalizationOption) obj, view);
-                break;
             case 6:
                 rm0 rm0Var = (rm0) obj2;
                 int bindingAdapterPosition2 = ((qm0) obj).getBindingAdapterPosition();
@@ -336,9 +324,6 @@ public final /* synthetic */ class hq implements View.OnClickListener {
                     view.setAlpha(MainActivity.d0(view));
                     break;
                 }
-                break;
-            case 8:
-                MockReviewManager.createMockReviewView$lambda$5((RatingBar) obj2, (o80) obj, view);
                 break;
             default:
                 OnboardingActivity onboardingActivity = (OnboardingActivity) obj2;

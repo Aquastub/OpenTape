@@ -10,10 +10,6 @@ import com.google.android.material.button.MaterialButton;
 import com.owner.tapee.MainActivity;
 import com.owner.tapee.SettingsActivity;
 import com.owner.tapee.TapeeApp;
-import com.superwall.sdk.customercenter.CustomerCenterActivity;
-import com.superwall.sdk.customercenter.PurchasePresentation;
-import com.superwall.sdk.customercenter.ResolvedPath;
-import com.superwall.sdk.store.testmode.ui.TestModeAttributesViewer;
 import java.util.Calendar;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
@@ -43,12 +39,6 @@ public final /* synthetic */ class pe implements View.OnClickListener {
                 EditText editText = (EditText) obj3;
                 editText.setText(ag1.b((yf1) obj, (String) obj2));
                 editText.setSelection(editText.length());
-                break;
-            case 1:
-                CustomerCenterActivity.addAccountDetails$lambda$52$lambda$51((CustomerCenterActivity) obj3, (String) obj2, (MaterialButton) obj, view);
-                break;
-            case 2:
-                CustomerCenterActivity.pathRows$lambda$28$lambda$27((CustomerCenterActivity) obj3, (ResolvedPath) obj, (PurchasePresentation) obj2, view);
                 break;
             case 3:
                 fu1.G(((a30) obj3).a, (ms) obj, (Runnable) obj2);
@@ -100,7 +90,7 @@ public final /* synthetic */ class pe implements View.OnClickListener {
                 textView.setText(y);
                 break;
             default:
-                TestModeAttributesViewer.show$lambda$1((Context) obj3, (String) obj2, (String) obj, view);
+                break;
                 break;
         }
     }

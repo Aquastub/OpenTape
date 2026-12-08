@@ -23,10 +23,8 @@ import androidx.appcompat.widget.Toolbar;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
 import com.android.billingclient.api.BillingClientStateListener;
 import com.android.billingclient.api.BillingResult;
-import com.facebook.ads.internal.api.AdComponentViewParentApi;
 import com.owner.tapee.MainActivity;
 import com.owner.tapee.TapeeApp;
-import com.unity3d.services.core.fid.Constants;
 import java.lang.ref.WeakReference;
 import java.lang.reflect.InvocationTargetException;
 import java.nio.charset.Charset;
@@ -49,7 +47,7 @@ import org.chromium.support_lib_boundary.WebMessageListenerBoundaryInterface;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes.dex */
-public class io1 implements WebMessageListenerBoundaryInterface, cq0, kp0, AdComponentViewParentApi, j9, BillingClientStateListener, rp0, gn, in, bu0, z20 {
+public class io1 implements WebMessageListenerBoundaryInterface, cq0, kp0, j9, BillingClientStateListener, rp0, gn, in, bu0, z20 {
     public static final v90 r = new v90(1);
     public final /* synthetic */ int p;
     public final Object q;
@@ -131,7 +129,7 @@ public class io1 implements WebMessageListenerBoundaryInterface, cq0, kp0, AdCom
             default:
                 az0 az0Var = az0.c;
                 try {
-                    jq0Var = (jq0) Class.forName("androidx.datastore.preferences.protobuf.DescriptorMessageInfoFactory").getDeclaredMethod(Constants.GET_INSTANCE, null).invoke(null, null);
+                    jq0Var = (jq0) Class.forName("androidx.datastore.preferences.protobuf.DescriptorMessageInfoFactory").getDeclaredMethod("getInstance", null).invoke(null, null);
                 } catch (Exception unused) {
                     jq0Var = r;
                 }
@@ -453,11 +451,6 @@ public class io1 implements WebMessageListenerBoundaryInterface, cq0, kp0, AdCom
         return source;
     }
 
-    @Override // com.facebook.ads.internal.api.AdComponentView
-    public void addView(View view, int i, ViewGroup.LayoutParams layoutParams) {
-        super/*android.view.ViewGroup*/.addView(view, i, layoutParams);
-    }
-
     @Override // defpackage.cq0
     public void b(mp0 mp0Var, boolean z) {
         if (mp0Var instanceof yb1) {
@@ -467,11 +460,6 @@ public class io1 implements WebMessageListenerBoundaryInterface, cq0, kp0, AdCom
         if (cq0Var != null) {
             cq0Var.b(mp0Var, z);
         }
-    }
-
-    @Override // com.facebook.ads.internal.api.AdComponentViewParentApi
-    public void bringChildToFront(View view) {
-        super/*android.view.ViewGroup*/.bringChildToFront(view);
     }
 
     @Override // defpackage.gn
@@ -592,11 +580,6 @@ public class io1 implements WebMessageListenerBoundaryInterface, cq0, kp0, AdCom
         ((ContentInfo.Builder) this.q).setFlags(i);
     }
 
-    @Override // com.facebook.ads.internal.api.AdComponentViewParentApi
-    public void onAttachedToWindow() {
-        super/*android.view.View*/.onAttachedToWindow();
-    }
-
     @Override // com.android.billingclient.api.BillingClientStateListener
     public void onBillingServiceDisconnected() {
         gc.f((gc) this.q, bc.r, null, null, 14);
@@ -612,16 +595,6 @@ public class io1 implements WebMessageListenerBoundaryInterface, cq0, kp0, AdCom
             gcVar.e(gcVar.c(), 0, new ArrayList(), new ArrayList());
             gcVar.d(gcVar.c(), 0, new ArrayList());
         }
-    }
-
-    @Override // com.facebook.ads.internal.api.AdComponentViewParentApi
-    public void onDetachedFromWindow() {
-        super/*android.view.View*/.onDetachedFromWindow();
-    }
-
-    @Override // com.facebook.ads.internal.api.AdComponentViewParentApi
-    public void onMeasure(int i, int i2) {
-        super/*android.widget.FrameLayout*/.onMeasure(i, i2);
     }
 
     /* JADX WARN: Removed duplicated region for block: B:14:0x006d  */
@@ -707,16 +680,6 @@ public class io1 implements WebMessageListenerBoundaryInterface, cq0, kp0, AdCom
         throw new UnsupportedOperationException("Method not decompiled: defpackage.io1.onPostMessage(android.webkit.WebView, java.lang.reflect.InvocationHandler, android.net.Uri, boolean, java.lang.reflect.InvocationHandler):void");
     }
 
-    @Override // com.facebook.ads.internal.api.AdComponentViewParentApi
-    public void onVisibilityChanged(View view, int i) {
-        super/*android.view.View*/.onVisibilityChanged(view, i);
-    }
-
-    @Override // com.facebook.ads.internal.api.AdComponentView
-    public void onWindowFocusChanged(boolean z) {
-        super/*android.view.View*/.onWindowFocusChanged(z);
-    }
-
     @Override // defpackage.z20
     public void p(float f) {
         ((SharedPreferences) TapeeApp.v.q).edit().putFloat("shake_strength", f).apply();
@@ -756,16 +719,6 @@ public class io1 implements WebMessageListenerBoundaryInterface, cq0, kp0, AdCom
     @Override // defpackage.gn
     public void setExtras(Bundle bundle) {
         ((ContentInfo.Builder) this.q).setExtras(bundle);
-    }
-
-    @Override // com.facebook.ads.internal.api.AdComponentView
-    public void setLayoutParams(ViewGroup.LayoutParams layoutParams) {
-        super/*android.view.View*/.setLayoutParams(layoutParams);
-    }
-
-    @Override // com.facebook.ads.internal.api.AdComponentViewParentApi
-    public void setMeasuredDimension(int i, int i2) {
-        super/*android.view.View*/.setMeasuredDimension(i, i2);
     }
 
     public l1 t(int i) {
@@ -819,26 +772,6 @@ public class io1 implements WebMessageListenerBoundaryInterface, cq0, kp0, AdCom
 
     public za1 z() {
         return (za1) ((cb1) this.q).getValue();
-    }
-
-    @Override // com.facebook.ads.internal.api.AdComponentView
-    public void addView(View view) {
-        super/*android.view.ViewGroup*/.addView(view);
-    }
-
-    @Override // com.facebook.ads.internal.api.AdComponentView
-    public void addView(View view, int i) {
-        super/*android.view.ViewGroup*/.addView(view, i);
-    }
-
-    @Override // com.facebook.ads.internal.api.AdComponentView, android.view.ViewManager
-    public void addView(View view, ViewGroup.LayoutParams layoutParams) {
-        super/*android.view.ViewGroup*/.addView(view, layoutParams);
-    }
-
-    @Override // com.facebook.ads.internal.api.AdComponentView
-    public void addView(View view, int i, int i2) {
-        super/*android.view.ViewGroup*/.addView(view, i, i2);
     }
 
     @Override // defpackage.j9

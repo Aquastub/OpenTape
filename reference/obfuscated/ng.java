@@ -46,10 +46,6 @@ public final class ng extends hd1 implements s80 {
                 ng ngVar4 = new ng((rr) this.s, (s80) obj2, rnVar, 4);
                 ngVar4.r = obj;
                 return ngVar4;
-            case 5:
-                ng ngVar5 = new ng((a40) obj2, (v30) this.s, rnVar);
-                ngVar5.r = obj;
-                return ngVar5;
             case 6:
                 ng ngVar6 = new ng((t30) this.s, (t80) obj2, rnVar, 6);
                 ngVar6.r = obj;
@@ -126,11 +122,4 @@ public final class ng extends hd1 implements s80 {
         this.t = obj2;
     }
 
-    /* JADX WARN: 'super' call moved to the top of the method (can break code semantics) */
-    public ng(a40 a40Var, v30 v30Var, rn rnVar) {
-        super(2, rnVar);
-        this.p = 5;
-        this.t = a40Var;
-        this.s = v30Var;
-    }
 }

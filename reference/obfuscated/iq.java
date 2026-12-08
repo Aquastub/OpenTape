@@ -6,9 +6,6 @@ import android.view.View;
 import com.google.android.material.bottomsheet.BottomSheetDialog;
 import com.google.android.material.datepicker.MaterialDatePicker;
 import com.owner.tapee.Utils.TweakSlider;
-import com.superwall.sdk.paywall.view.InWindowPaywallHost;
-import com.superwall.sdk.paywall.view.SuperwallPaywallActivity;
-import com.superwall.sdk.review.MockReviewManager;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes2.dex */
@@ -46,9 +43,6 @@ public final /* synthetic */ class iq implements View.OnClickListener {
                     }
                 }
                 break;
-            case 2:
-                ((InWindowPaywallHost) obj).dismissByUser();
-                break;
             case 3:
                 MaterialDatePicker materialDatePicker = (MaterialDatePicker) obj;
                 materialDatePicker.b1.setEnabled(materialDatePicker.O().z0());
@@ -57,17 +51,11 @@ public final /* synthetic */ class iq implements View.OnClickListener {
                 materialDatePicker.S(materialDatePicker.Z0);
                 materialDatePicker.R();
                 break;
-            case 4:
-                MockReviewManager.createMockReviewView$lambda$4((o80) obj, view);
-                break;
             case 5:
                 ((nv0) obj).a();
                 break;
             case 6:
                 ((Runnable[]) obj)[0].run();
-                break;
-            case 7:
-                SuperwallPaywallActivity.setupBottomSheetLayout$lambda$8((SuperwallPaywallActivity) obj, view);
                 break;
             default:
                 ((Dialog) obj).dismiss();

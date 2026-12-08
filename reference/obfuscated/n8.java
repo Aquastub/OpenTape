@@ -314,10 +314,10 @@ public class n8 implements q2, uf, zu, ly, bx0, yc1 {
                         animationDrawable2.setOneShot(animationDrawable.isOneShot());
                         for (int i2 = 0; i2 < numberOfFrames; i2++) {
                             Drawable Y = Y(animationDrawable.getFrame(i2), true);
-                            Y.setLevel(UnityAdsConstants.AdOperations.SHOW_TIMEOUT_MS);
+                            Y.setLevel(10000);
                             animationDrawable2.addFrame(Y, animationDrawable.getDuration(i2));
                         }
-                        animationDrawable2.setLevel(UnityAdsConstants.AdOperations.SHOW_TIMEOUT_MS);
+                        animationDrawable2.setLevel(10000);
                         l = animationDrawable2;
                     }
                     absSeekBar.setIndeterminateDrawable(l);

@@ -5,7 +5,6 @@ import android.content.IntentSender;
 import android.os.Parcel;
 import android.os.Parcelable;
 import androidx.versionedparcelable.ParcelImpl;
-import com.facebook.ads.internal.util.parcelable.WrappedParcelable;
 import java.util.ArrayList;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
@@ -101,7 +100,7 @@ public final class y2 implements Parcelable.Creator {
                 ra1Var.v = parcel.readArrayList(qa1.class.getClassLoader());
                 return ra1Var;
             default:
-                return new WrappedParcelable(parcel);
+                return null;
         }
     }
 
@@ -135,7 +134,7 @@ public final class y2 implements Parcelable.Creator {
             case 12:
                 return new ra1[i];
             default:
-                return new WrappedParcelable[i];
+                return new Object[i];
         }
     }
 }

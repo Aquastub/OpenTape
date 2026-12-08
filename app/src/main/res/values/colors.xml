@@ -371,13 +371,6 @@
     <color name="settingsDivider">#303030</color>
     <color name="settingsHeader">#a9adb5</color>
     <color name="splashVersion">#8cffffff</color>
-    <color name="superwall_customer_center_background">#f2f2f7</color>
-    <color name="superwall_customer_center_badge_gray">#6c6c70</color>
-    <color name="superwall_customer_center_badge_green">#248a3d</color>
-    <color name="superwall_customer_center_badge_orange">#c93400</color>
-    <color name="superwall_customer_center_badge_red">#d70015</color>
-    <color name="superwall_customer_center_card">#ffffff</color>
-    <color name="superwall_customer_center_icon">#1c1b1f</color>
     <color name="sw_cyan">#75fff1</color>
     <color name="sw_grey">#0d0f12</color>
     <color name="switch_thumb_disabled_material_dark">#ff616161</color>

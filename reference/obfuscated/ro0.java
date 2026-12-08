@@ -9,7 +9,7 @@ import android.net.Uri;
 import android.os.Build;
 import android.util.Log;
 import android.util.Size;
-import cn.ezandroid.lib.ezfilter.core.environment.SurfaceFitView;
+import com.owner.tapee.render.TapeePreviewSurface;
 import com.owner.tapee.MainActivity;
 import com.owner.tapee.R;
 import com.owner.tapee.TapeeApp;
@@ -616,7 +616,7 @@ public final class ro0 {
             float f2 = d.c;
             am1Var.e0 = f;
             am1Var.f0 = f2;
-            SurfaceFitView surfaceFitView = am1Var.g0;
+            TapeePreviewSurface surfaceFitView = am1Var.g0;
             if (surfaceFitView != null) {
                 surfaceFitView.c();
             }

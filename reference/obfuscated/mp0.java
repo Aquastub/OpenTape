@@ -19,7 +19,6 @@ import android.view.MenuItem;
 import android.view.SubMenu;
 import android.view.View;
 import android.view.ViewConfiguration;
-import com.unity3d.ads.core.data.datasource.AndroidStaticDeviceInfoDataSource;
 import java.lang.ref.WeakReference;
 import java.lang.reflect.Method;
 import java.util.ArrayList;
@@ -75,7 +74,7 @@ public class mp0 implements Menu {
                 z = g9.r(viewConfiguration);
             } else {
                 Resources resources2 = context.getResources();
-                int identifier = resources2.getIdentifier("config_showMenuShortcutsWhenKeyboardPresent", "bool", AndroidStaticDeviceInfoDataSource.PLATFORM_ANDROID);
+                int identifier = resources2.getIdentifier("config_showMenuShortcutsWhenKeyboardPresent", "bool", "android");
                 z = identifier != 0 && resources2.getBoolean(identifier);
             }
             if (z) {

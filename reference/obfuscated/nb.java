@@ -1,6 +1,5 @@
 package defpackage;
 
-import com.unity3d.ads.metadata.MediationMetaData;
 import java.io.Serializable;
 import java.lang.reflect.Field;
 import java.lang.reflect.Method;
@@ -62,7 +61,7 @@ public abstract class nb implements rn, wo, Serializable {
         ri riVar2 = vs.s;
         if (riVar2 == null) {
             try {
-                ri riVar3 = new ri(Class.class.getDeclaredMethod("getModule", null), getClass().getClassLoader().loadClass("java.lang.Module").getDeclaredMethod("getDescriptor", null), getClass().getClassLoader().loadClass("java.lang.module.ModuleDescriptor").getDeclaredMethod(MediationMetaData.KEY_NAME, null));
+                ri riVar3 = new ri(Class.class.getDeclaredMethod("getModule", null), getClass().getClassLoader().loadClass("java.lang.Module").getDeclaredMethod("getDescriptor", null), getClass().getClassLoader().loadClass("java.lang.module.ModuleDescriptor").getDeclaredMethod("name", null));
                 vs.s = riVar3;
                 riVar2 = riVar3;
             } catch (Exception unused2) {

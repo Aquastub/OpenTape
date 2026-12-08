@@ -28,7 +28,6 @@ import android.view.Window;
 import android.widget.DatePicker;
 import android.widget.FrameLayout;
 import android.widget.TextView;
-import com.facebook.ads.AdError;
 import com.owner.tapee.MainActivity;
 import com.owner.tapee.Premium.ProCtaButton;
 import com.owner.tapee.R;
@@ -327,7 +326,7 @@ public abstract class us1 {
             i2 += 1900;
         }
         if (i2 >= 0 && i2 < 70) {
-            i2 += AdError.SERVER_ERROR_CODE;
+            i2 += 200;
         }
         if (i2 < 1601) {
             t0.k("Failed requirement.");

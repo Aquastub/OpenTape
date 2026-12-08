@@ -1,29 +1,17 @@
 package defpackage;
 
 import android.app.Application;
-import android.net.Uri;
 import android.os.Bundle;
-import com.superwall.sdk.analytics.superwall.SuperwallEventInfo;
-import com.superwall.sdk.delegate.SuperwallDelegate;
-import com.superwall.sdk.models.customer.CustomerInfo;
-import com.superwall.sdk.models.entitlements.SubscriptionStatus;
-import com.superwall.sdk.models.internal.RedemptionResult;
-import com.superwall.sdk.paywall.presentation.PaywallInfo;
-import java.net.URI;
 import java.nio.charset.Charset;
 import java.nio.charset.StandardCharsets;
-import java.util.Map;
 import okhttp3.internal.publicsuffix.PublicSuffixDatabase;
 
-/* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
-/* loaded from: classes2.dex */
-public class hz0 implements yz0, v51, SuperwallDelegate, qi, we1, io {
+/* JADX INFO: compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
+/* JADX INFO: loaded from: classes2.dex */
+public class hz0 implements yz0, v51, qi, we1, io {
     public static hz0 q;
+    public hz0(int i) { this.p = i; }
     public final /* synthetic */ int p;
-
-    public /* synthetic */ hz0(int i) {
-        this.p = i;
-    }
 
     public static final String a(byte[] bArr, byte[][] bArr2, int i) {
         int i2;
@@ -145,105 +133,46 @@ public class hz0 implements yz0, v51, SuperwallDelegate, qi, we1, io {
         }
     }
 
-    @Override // com.superwall.sdk.delegate.SuperwallDelegate
-    public void subscriptionStatusDidChange(SubscriptionStatus subscriptionStatus, SubscriptionStatus subscriptionStatus2) {
-        mc1.a(subscriptionStatus2);
-    }
-
     public String toString() {
         switch (this.p) {
             case 2:
-                int hashCode = hashCode();
+                int iHashCode = hashCode();
                 oi1.p(16);
-                String num = Integer.toString(hashCode, 16);
-                num.getClass();
-                return fo.n("CreationExtras.Key@", num, "<", x11.a(k51.class).c(), ">");
+                String string = Integer.toString(iHashCode, 16);
+                string.getClass();
+                return fo.n("CreationExtras.Key@", string, "<", x11.a(k51.class).c(), ">");
             case 3:
-                int hashCode2 = hashCode();
+                int iHashCode2 = hashCode();
                 oi1.p(16);
-                String num2 = Integer.toString(hashCode2, 16);
-                num2.getClass();
-                return fo.n("CreationExtras.Key@", num2, "<", x11.a(en1.class).c(), ">");
+                String string2 = Integer.toString(iHashCode2, 16);
+                string2.getClass();
+                return fo.n("CreationExtras.Key@", string2, "<", x11.a(en1.class).c(), ">");
             case 4:
-                int hashCode3 = hashCode();
+                int iHashCode3 = hashCode();
                 oi1.p(16);
-                String num3 = Integer.toString(hashCode3, 16);
-                num3.getClass();
-                return fo.n("CreationExtras.Key@", num3, "<", x11.a(Bundle.class).c(), ">");
+                String string3 = Integer.toString(iHashCode3, 16);
+                string3.getClass();
+                return fo.n("CreationExtras.Key@", string3, "<", x11.a(Bundle.class).c(), ">");
             case 21:
-                int hashCode4 = hashCode();
+                int iHashCode4 = hashCode();
                 oi1.p(16);
-                String num4 = Integer.toString(hashCode4, 16);
-                num4.getClass();
-                return fo.n("CreationExtras.Key@", num4, "<", x11.a(Application.class).c(), ">");
+                String string4 = Integer.toString(iHashCode4, 16);
+                string4.getClass();
+                return fo.n("CreationExtras.Key@", string4, "<", x11.a(Application.class).c(), ">");
             case 22:
-                int hashCode5 = hashCode();
+                int iHashCode5 = hashCode();
                 oi1.p(16);
-                String num5 = Integer.toString(hashCode5, 16);
-                num5.getClass();
-                return fo.n("CreationExtras.Key@", num5, "<", x11.a(String.class).c(), ">");
+                String string5 = Integer.toString(iHashCode5, 16);
+                string5.getClass();
+                return fo.n("CreationExtras.Key@", string5, "<", x11.a(String.class).c(), ">");
             default:
                 return super.toString();
         }
     }
 
-    @Override // com.superwall.sdk.delegate.SuperwallDelegate
-    public void willRedeemLink() {
-    }
+    @Override
+    public void onScrollLimit(int i, int i2, int i3, boolean z) { }
 
-    @Override // com.superwall.sdk.delegate.SuperwallDelegate
-    public void didDismissPaywall(PaywallInfo paywallInfo) {
-    }
-
-    @Override // com.superwall.sdk.delegate.SuperwallDelegate
-    public void didPresentPaywall(PaywallInfo paywallInfo) {
-    }
-
-    @Override // com.superwall.sdk.delegate.SuperwallDelegate
-    public void didRedeemLink(RedemptionResult redemptionResult) {
-    }
-
-    @Override // com.superwall.sdk.delegate.SuperwallDelegate
-    public void handleCustomPaywallAction(String str) {
-    }
-
-    @Override // com.superwall.sdk.delegate.SuperwallDelegate
-    public void handleSuperwallEvent(SuperwallEventInfo superwallEventInfo) {
-    }
-
-    @Override // com.superwall.sdk.delegate.SuperwallDelegate
-    public void paywallWillOpenDeepLink(Uri uri) {
-    }
-
-    @Override // com.superwall.sdk.delegate.SuperwallDelegate
-    public void paywallWillOpenURL(URI uri) {
-    }
-
-    @Override // com.superwall.sdk.delegate.SuperwallDelegate
-    public void userAttributesDidChange(Map map) {
-    }
-
-    @Override // com.superwall.sdk.delegate.SuperwallDelegate
-    public void willDismissPaywall(PaywallInfo paywallInfo) {
-    }
-
-    @Override // com.superwall.sdk.delegate.SuperwallDelegate
-    public void willPresentPaywall(PaywallInfo paywallInfo) {
-    }
-
-    @Override // com.superwall.sdk.delegate.SuperwallDelegate
-    public void customerInfoDidChange(CustomerInfo customerInfo, CustomerInfo customerInfo2) {
-    }
-
-    @Override // defpackage.v51
-    public void onScrollLimit(int i, int i2, int i3, boolean z) {
-    }
-
-    @Override // defpackage.v51
-    public void onScrollProgress(int i, int i2, int i3, int i4) {
-    }
-
-    @Override // com.superwall.sdk.delegate.SuperwallDelegate
-    public void handleLog(String str, String str2, String str3, Map map, Throwable th) {
-    }
+    @Override
+    public void onScrollProgress(int i, int i2, int i3, int i4) { }
 }

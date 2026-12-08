@@ -23,7 +23,6 @@ import com.google.firebase.sessions.EventGDTLogger;
 import com.google.firebase.sessions.SessionEvent;
 import com.google.firebase.sessions.SessionEvents;
 import com.owner.tapee.MainActivity;
-import com.superwall.sdk.debug.DebugViewActivity;
 import java.nio.charset.Charset;
 import java.util.ConcurrentModificationException;
 import java.util.List;
@@ -31,7 +30,7 @@ import java.util.concurrent.ScheduledExecutorService;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes.dex */
-public final /* synthetic */ class t0 implements ComponentFactory, ConsentInformation.OnConsentInfoUpdateFailureListener, ConsentInformation.OnConsentInfoUpdateSuccessListener, ComponentRegistrarProcessor, Transformer, bu0, d20, h20 {
+public final /* synthetic */ class t0 implements ComponentFactory, ConsentInformation.OnConsentInfoUpdateFailureListener, ConsentInformation.OnConsentInfoUpdateSuccessListener, ComponentRegistrarProcessor, Transformer, d20, h20 {
     public final /* synthetic */ int p;
 
     public /* synthetic */ t0(EventGDTLogger eventGDTLogger) {
@@ -189,13 +188,6 @@ public final /* synthetic */ class t0 implements ComponentFactory, ConsentInform
                 Log.w("AdsManager", "Consent refresh failed: " + formError.a);
                 break;
         }
-    }
-
-    @Override // defpackage.bu0
-    public hq1 q(View view, hq1 hq1Var) {
-        hq1 onCreate$lambda$1;
-        onCreate$lambda$1 = DebugViewActivity.onCreate$lambda$1(view, hq1Var);
-        return onCreate$lambda$1;
     }
 
     public /* synthetic */ t0(int i) {

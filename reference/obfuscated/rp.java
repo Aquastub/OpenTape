@@ -1,14 +1,12 @@
 package defpackage;
 
-import com.unity3d.services.core.device.MimeTypes;
-
 /* loaded from: classes2.dex */
 public enum rp {
     DEFINED_BY_JAVASCRIPT("definedByJavaScript"),
     HTML_DISPLAY("htmlDisplay"),
     NATIVE_DISPLAY("nativeDisplay"),
-    VIDEO(MimeTypes.BASE_TYPE_VIDEO),
-    AUDIO(MimeTypes.BASE_TYPE_AUDIO);
+    VIDEO("video"),
+    AUDIO("audio");
 
     public final String p;
 

@@ -10,8 +10,6 @@ import android.opengl.EGLContext;
 import android.text.TextUtils;
 import android.util.Log;
 import android.view.Surface;
-import com.unity3d.services.core.device.MimeTypes;
-
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes.dex */
 public final class gp0 extends lo0 {
@@ -72,10 +70,10 @@ public final class gp0 extends lo0 {
                 int length = supportedTypes.length;
                 int i8 = i6;
                 while (i8 < length) {
-                    if (supportedTypes[i8].equalsIgnoreCase(MimeTypes.VIDEO_H264)) {
+                    if (supportedTypes[i8].equalsIgnoreCase("video/avc")) {
                         try {
                             Thread.currentThread().setPriority(10);
-                            MediaCodecInfo.CodecCapabilities capabilitiesForType = mediaCodecInfo.getCapabilitiesForType(MimeTypes.VIDEO_H264);
+                            MediaCodecInfo.CodecCapabilities capabilitiesForType = mediaCodecInfo.getCapabilitiesForType("video/avc");
                             Thread.currentThread().setPriority(5);
                             int[] iArr = capabilitiesForType.colorFormats;
                             int length2 = iArr.length;
@@ -123,10 +121,10 @@ public final class gp0 extends lo0 {
             Log.e("MediaVideoEncoder", "Unable to find an appropriate codec for video/avc");
             return;
         }
-        MediaCodec createEncoderByType = MediaCodec.createEncoderByType(MimeTypes.VIDEO_H264);
+        MediaCodec createEncoderByType = MediaCodec.createEncoderByType("video/avc");
         this.w = createEncoderByType;
         try {
-            codecCapabilities = createEncoderByType.getCodecInfo().getCapabilitiesForType(MimeTypes.VIDEO_H264);
+            codecCapabilities = createEncoderByType.getCodecInfo().getCapabilitiesForType("video/avc");
         } catch (Exception e) {
             Log.w("MediaVideoEncoder", "Codec capabilities not readable", e);
             codecCapabilities = null;
@@ -140,7 +138,7 @@ public final class gp0 extends lo0 {
         int d = oi1.d(i5);
         int d2 = oi1.d(i4);
         int max = (int) Math.max(i3 * 0.4f * i5 * i4, i5 * 25 * i4);
-        MediaFormat createVideoFormat = MediaFormat.createVideoFormat(MimeTypes.VIDEO_H264, d, d2);
+        MediaFormat createVideoFormat = MediaFormat.createVideoFormat("video/avc", d, d2);
         createVideoFormat.setInteger("color-format", 2130708361);
         createVideoFormat.setInteger("bitrate", max);
         createVideoFormat.setInteger("frame-rate", i3);
@@ -155,7 +153,7 @@ public final class gp0 extends lo0 {
             MediaFormat mediaFormat2 = mediaFormatArr[i10];
             try {
                 if (this.w == null) {
-                    this.w = MediaCodec.createEncoderByType(MimeTypes.VIDEO_H264);
+                    this.w = MediaCodec.createEncoderByType("video/avc");
                 }
                 this.w.configure(mediaFormat2, (Surface) null, (MediaCrypto) null, 1);
                 this.F = this.w.createInputSurface();

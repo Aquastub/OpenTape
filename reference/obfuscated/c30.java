@@ -8,7 +8,6 @@ import android.opengl.GLUtils;
 import android.text.TextUtils;
 import android.util.Log;
 import com.owner.tapee.TapeeApp;
-import com.superwall.sdk.paywall.view.webview.messaging.PaywallMessageHandlerKt;
 import java.nio.ByteBuffer;
 import java.nio.ByteOrder;
 import java.nio.FloatBuffer;
@@ -803,9 +802,9 @@ public final class c30 extends cr0 {
         long j4 = this.B0;
         long j5 = currentTimeMillis2 - j4;
         this.C0 = j5;
-        if (j5 > PaywallMessageHandlerKt.TEMPLATE_OPEN_WAIT_MS) {
-            this.B0 = j4 + PaywallMessageHandlerKt.TEMPLATE_OPEN_WAIT_MS;
-            this.C0 = j5 - PaywallMessageHandlerKt.TEMPLATE_OPEN_WAIT_MS;
+        if (j5 > 1000L) {
+            this.B0 = j4 + 1000L;
+            this.C0 = j5 - 1000L;
         }
         this.A0 = ((this.C0 + j) / 1000.0f) * 6.28318f * 0.55f;
     }

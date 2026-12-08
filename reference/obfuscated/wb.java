@@ -8,7 +8,6 @@ import com.owner.tapee.Onboarding.BeforeAfterView;
 import com.owner.tapee.Premium.ProCtaButton;
 import com.owner.tapee.Premium.TwinkleStar;
 import com.owner.tapee.Utils.TweakSlider;
-import com.superwall.sdk.paywall.view.SuperwallPaywallActivity;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes2.dex */
@@ -102,9 +101,6 @@ public final /* synthetic */ class wb implements ValueAnimator.AnimatorUpdateLis
                 int[] iArr = ShutterButton.D;
                 shutterButton.v = ((Float) valueAnimator.getAnimatedValue()).floatValue();
                 shutterButton.invalidate();
-                break;
-            case 6:
-                SuperwallPaywallActivity.setTransparentBackground$lambda$18$lambda$17((SuperwallPaywallActivity) obj, valueAnimator);
                 break;
             case 7:
                 TweakSlider tweakSlider = (TweakSlider) obj;

@@ -13,7 +13,6 @@ import com.owner.tapee.Controls.AmountHintView;
 import com.owner.tapee.MainActivity;
 import com.owner.tapee.R;
 import com.owner.tapee.TapeeApp;
-import com.unity3d.services.core.device.MimeTypes;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.Collections;
@@ -121,7 +120,7 @@ public final /* synthetic */ class bf implements Runnable {
                     mainActivity4.H0 = true;
                     mainActivity4.G.setVideo(true);
                     Bundle bundle2 = new Bundle();
-                    bundle2.putString("mode", MimeTypes.BASE_TYPE_VIDEO);
+                    bundle2.putString("mode", "video");
                     TapeeApp.u.b(bundle2, "switch_mode");
                 }
                 mainActivity4.B0();

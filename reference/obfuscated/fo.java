@@ -1,6 +1,5 @@
 package defpackage;
 
-import com.unity3d.ads.core.extensions.TimeExtensionsKt;
 import java.util.ArrayList;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
@@ -22,7 +21,6 @@ public abstract /* synthetic */ class fo implements ke {
     }
 
     public static double b(long j) {
-        return TimeExtensionsKt.elapsedMillis(new of1(j));
     }
 
     public static float c(float f, float f2, float f3, float f4) {

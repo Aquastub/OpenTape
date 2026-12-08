@@ -8,7 +8,6 @@ import android.view.ViewGroup;
 import android.view.Window;
 import android.view.WindowInsets;
 import androidx.appcompat.widget.ActionBarContextView;
-import com.google.ads.mediation.facebook.FacebookMediationAdapter;
 import java.lang.reflect.Method;
 import java.util.WeakHashMap;
 
@@ -74,13 +73,13 @@ public final class q7 implements bu0, fn, cq0 {
             case 2:
                 Window.Callback callback2 = z7Var.A.getCallback();
                 if (callback2 != null) {
-                    callback2.onMenuOpened(FacebookMediationAdapter.ERROR_MAPPING_NATIVE_ASSETS, mp0Var);
+                    callback2.onMenuOpened(108, mp0Var);
                     break;
                 }
                 break;
             default:
                 if (mp0Var == mp0Var.k() && z7Var.T && (callback = z7Var.A.getCallback()) != null && !z7Var.e0) {
-                    callback.onMenuOpened(FacebookMediationAdapter.ERROR_MAPPING_NATIVE_ASSETS, mp0Var);
+                    callback.onMenuOpened(108, mp0Var);
                     break;
                 }
                 break;

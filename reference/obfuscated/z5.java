@@ -3,7 +3,6 @@ package defpackage;
 import com.google.firebase.remoteconfig.internal.ConfigCacheClient;
 import com.google.firebase.remoteconfig.internal.ConfigContainer;
 import com.google.firebase.remoteconfig.internal.ConfigStorageClient;
-import com.unity3d.ads.core.data.repository.AndroidDiagnosticEventRepository;
 import java.io.FileOutputStream;
 import java.util.List;
 import java.util.concurrent.Callable;
@@ -25,9 +24,6 @@ public final /* synthetic */ class z5 implements Callable {
     public final Object call() {
         String flush$lambda$7;
         switch (this.a) {
-            case 0:
-                flush$lambda$7 = AndroidDiagnosticEventRepository.flush$lambda$7((AndroidDiagnosticEventRepository) this.b, (List) this.c);
-                return flush$lambda$7;
             default:
                 ConfigCacheClient configCacheClient = (ConfigCacheClient) this.b;
                 ConfigContainer configContainer = (ConfigContainer) this.c;

@@ -9,7 +9,6 @@ import android.util.Log;
 import android.view.View;
 import android.view.ViewGroup;
 import androidx.constraintlayout.widget.ConstraintLayout;
-import com.google.ads.mediation.facebook.FacebookMediationAdapter;
 import java.util.Arrays;
 import java.util.HashMap;
 
@@ -56,7 +55,7 @@ public abstract class bm extends View {
             }
         }
         if (i == 0) {
-            i = context.getResources().getIdentifier(trim, FacebookMediationAdapter.KEY_ID, context.getPackageName());
+            i = context.getResources().getIdentifier(trim, "id", context.getPackageName());
         }
         if (i != 0) {
             this.v.put(Integer.valueOf(i), trim);

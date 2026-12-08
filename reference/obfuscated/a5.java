@@ -4,8 +4,6 @@ import android.content.SharedPreferences;
 import android.util.Log;
 import com.google.android.datatransport.runtime.scheduling.jobscheduling.AlarmManagerSchedulerBroadcastReceiver;
 import com.owner.tapee.TapeeApp;
-import com.superwall.sdk.Superwall;
-import com.superwall.sdk.paywall.presentation.PublicPresentationKt;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes.dex */
@@ -37,14 +35,6 @@ public final /* synthetic */ class a5 implements Runnable {
                     break;
                 }
                 break;
-            case 3:
-                try {
-                    PublicPresentationKt.dismissSync(Superwall.Companion.getInstance());
-                    break;
-                } catch (Throwable th) {
-                    Log.w("SuperwallManager", "dismiss del paywall tardivo fallito: " + th.getMessage());
-                    return;
-                }
             case 4:
                 ((SharedPreferences) TapeeApp.v.q).edit().putBoolean("onboarding_paywall_shown", true).apply();
                 break;

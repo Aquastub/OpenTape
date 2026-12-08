@@ -21,7 +21,7 @@ import android.util.Log;
 import android.util.Range;
 import android.util.Size;
 import android.view.Surface;
-import cn.ezandroid.lib.ezfilter.core.environment.SurfaceFitView;
+import com.owner.tapee.render.TapeePreviewSurface;
 import com.google.protobuf.DescriptorProtos;
 import com.sun.jna.Function;
 import java.util.Arrays;
@@ -56,7 +56,7 @@ public final class af extends t00 implements SurfaceTexture.OnFrameAvailableList
     public volatile long g1;
     public volatile boolean i1;
     public volatile fn0 j1;
-    public final SurfaceFitView k0;
+    public final TapeePreviewSurface k0;
     public volatile ze k1;
     public final Size l0;
     public Handler m0;
@@ -102,7 +102,7 @@ public final class af extends t00 implements SurfaceTexture.OnFrameAvailableList
     public volatile float n1 = -1.0f;
     public final ye o1 = new ye(this);
 
-    public af(SurfaceFitView surfaceFitView, CameraDevice cameraDevice, Size size, Range range) {
+    public af(TapeePreviewSurface surfaceFitView, CameraDevice cameraDevice, Size size, Range range) {
         Float f;
         CameraCharacteristics.Key key;
         int i = 0;
@@ -929,7 +929,7 @@ public final class af extends t00 implements SurfaceTexture.OnFrameAvailableList
 
     @Override // android.graphics.SurfaceTexture.OnFrameAvailableListener
     public final void onFrameAvailable(SurfaceTexture surfaceTexture) {
-        SurfaceFitView surfaceFitView = this.k0;
+        TapeePreviewSurface surfaceFitView = this.k0;
         if (surfaceFitView.getRenderMode() == 0) {
             surfaceFitView.c();
         }

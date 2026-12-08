@@ -37,9 +37,7 @@ import androidx.constraintlayout.widget.ConstraintLayout;
 import androidx.recyclerview.widget.GridLayoutManager;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
-import cn.ezandroid.lib.ezfilter.core.environment.SurfaceFitView;
-import com.github.javiersantos.piracychecker.PiracyChecker;
-import com.github.javiersantos.piracychecker.PiracyCheckerDialog;
+import com.owner.tapee.render.TapeePreviewSurface;
 import com.owner.tapee.Controls.AmountHintView;
 import com.owner.tapee.Controls.CamKey;
 import com.owner.tapee.Controls.ModeSwitch;
@@ -154,7 +152,6 @@ public class MainActivity extends g7 implements hc, mv0 {
     public Size B1;
     public CamKey C;
     public o00 C0;
-    public PiracyChecker C1;
     public Button D;
     public xo0 D0;
     public boolean D1;
@@ -239,7 +236,7 @@ public class MainActivity extends g7 implements hc, mv0 {
     public final ArrayDeque n1;
     public View o0;
     public h21 o1;
-    public SurfaceFitView p;
+    public TapeePreviewSurface p;
     public ImageView p0;
     public af p1;
     public float q;
@@ -1645,7 +1642,7 @@ public class MainActivity extends g7 implements hc, mv0 {
             return;
         }
         if (this.o1 == null || this.I0) {
-            SurfaceFitView surfaceFitView = this.p;
+            TapeePreviewSurface surfaceFitView = this.p;
             if (surfaceFitView != null) {
                 surfaceFitView.requestLayout();
                 return;
@@ -1777,14 +1774,6 @@ public class MainActivity extends g7 implements hc, mv0 {
             this.W0 = null;
         }
         super.onDestroy();
-        PiracyChecker piracyChecker = this.C1;
-        PiracyCheckerDialog piracyCheckerDialog = piracyChecker.n;
-        if (piracyCheckerDialog != null) {
-            piracyCheckerDialog.L(false, false);
-        }
-        piracyChecker.n = null;
-        piracyChecker.a();
-        piracyChecker.o = null;
     }
 
     @Override // defpackage.qk, android.app.Activity

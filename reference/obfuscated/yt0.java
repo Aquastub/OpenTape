@@ -52,9 +52,9 @@ public final class yt0 {
         this.r = zt0.P;
         this.s = xt0.a;
         this.t = dg.c;
-        this.v = UnityAdsConstants.AdOperations.SHOW_TIMEOUT_MS;
-        this.w = UnityAdsConstants.AdOperations.SHOW_TIMEOUT_MS;
-        this.x = UnityAdsConstants.AdOperations.SHOW_TIMEOUT_MS;
+        this.v = 10000;
+        this.w = 10000;
+        this.x = 10000;
         this.y = 1024L;
     }
 }

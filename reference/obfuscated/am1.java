@@ -9,7 +9,7 @@ import android.os.Handler;
 import android.os.Looper;
 import android.util.Log;
 import android.view.Surface;
-import cn.ezandroid.lib.ezfilter.core.environment.SurfaceFitView;
+import com.owner.tapee.render.TapeePreviewSurface;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes.dex */
@@ -24,7 +24,7 @@ public final class am1 extends t00 implements SurfaceTexture.OnFrameAvailableLis
     public int d0;
     public float e0;
     public float f0;
-    public SurfaceFitView g0;
+    public TapeePreviewSurface g0;
     public boolean h0;
     public boolean i0;
     public float j0;
@@ -136,7 +136,7 @@ public final class am1 extends t00 implements SurfaceTexture.OnFrameAvailableLis
                     java.lang.Object r3 = r3.r
                     ro0 r3 = (defpackage.ro0) r3
                     com.owner.tapee.MainActivity r3 = r3.a
-                    cn.ezandroid.lib.ezfilter.core.environment.SurfaceFitView r3 = r3.p
+                    com.owner.tapee.render.TapeePreviewSurface r3 = r3.p
                     r3.c()
                 L95:
                     return
@@ -303,7 +303,7 @@ public final class am1 extends t00 implements SurfaceTexture.OnFrameAvailableLis
 
     @Override // android.graphics.SurfaceTexture.OnFrameAvailableListener
     public final void onFrameAvailable(SurfaceTexture surfaceTexture) {
-        SurfaceFitView surfaceFitView = this.g0;
+        TapeePreviewSurface surfaceFitView = this.g0;
         if (surfaceFitView.getRenderMode() == 0) {
             surfaceFitView.c();
         }

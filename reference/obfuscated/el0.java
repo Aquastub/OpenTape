@@ -61,8 +61,8 @@ public final class el0 implements View.OnTouchListener {
         fArr3[0] = 0.001f;
         fArr3[1] = 0.001f;
         this.w = G;
-        zaVar.a = UnityAdsConstants.RequestPolicy.RETRY_WAIT_BASE;
-        zaVar.b = UnityAdsConstants.RequestPolicy.RETRY_WAIT_BASE;
+        zaVar.a = 500;
+        zaVar.b = 500;
         this.F = wwVar;
     }
 

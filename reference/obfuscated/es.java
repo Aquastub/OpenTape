@@ -5,7 +5,7 @@ import java.math.BigInteger;
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes2.dex */
 public final class es implements bs {
-    public static final int[] u = {0, 10, 100, 1000, UnityAdsConstants.AdOperations.SHOW_TIMEOUT_MS, 100000, 1000000, 10000000, 100000000, 1000000000};
+    public static final int[] u = {0, 10, 100, 1000, 10000, 100000, 1000000, 10000000, 100000000, 1000000000};
     public final ve1 p;
     public final int q;
     public final int r;

@@ -15,7 +15,7 @@ import android.view.animation.LinearInterpolator;
 import android.widget.TextView;
 import androidx.work.CoroutineWorker;
 import androidx.work.impl.workers.ConstraintTrackingWorker;
-import cn.ezandroid.lib.ezfilter.core.environment.SurfaceFitView;
+import com.owner.tapee.render.TapeePreviewSurface;
 import com.android.billingclient.api.BillingClient;
 import com.android.billingclient.api.BillingResult;
 import com.android.billingclient.api.QueryPurchasesParams;
@@ -27,9 +27,6 @@ import com.owner.tapee.Onboarding.LoopingVideoView;
 import com.owner.tapee.Premium.TwinkleStar;
 import com.owner.tapee.SplashActivity;
 import com.owner.tapee.TapeeApp;
-import com.superwall.sdk.debug.DebugView;
-import com.superwall.sdk.paywall.view.InWindowPaywallHost;
-import com.unity3d.ads.InitializationListener;
 import java.io.File;
 import java.lang.reflect.Method;
 import java.nio.MappedByteBuffer;
@@ -267,10 +264,10 @@ public final /* synthetic */ class o4 implements Runnable {
                 CoroutineWorker.a((CoroutineWorker) this.q);
                 return;
             case 12:
-                DebugView.presentAlert$lambda$47((AlertDialog) this.q);
+                ((AlertDialog) this.q).dismiss();
                 return;
             case 13:
-                ((SurfaceFitView) this.q).requestLayout();
+                ((TapeePreviewSurface) this.q).requestLayout();
                 return;
             case 14:
                 ((y10) this.q).notifyDataSetChanged();
@@ -285,7 +282,6 @@ public final /* synthetic */ class o4 implements Runnable {
                 ((v5) this.q).invoke();
                 return;
             case 18:
-                InWindowPaywallHost.requestFocus$lambda$4((InWindowPaywallHost) this.q);
                 return;
             case 19:
                 TwinkleStar twinkleStar = (TwinkleStar) this.q;
@@ -370,7 +366,6 @@ public final /* synthetic */ class o4 implements Runnable {
                 }
                 return;
             case 27:
-                ((InitializationListener) this.q).onInitializationComplete(null);
                 return;
             case 28:
                 SplashActivity splashActivity = (SplashActivity) this.q;

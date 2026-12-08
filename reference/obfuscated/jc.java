@@ -2,7 +2,7 @@ package defpackage;
 
 import android.graphics.Bitmap;
 import android.util.Log;
-import cn.ezandroid.lib.ezfilter.core.environment.SurfaceFitView;
+import com.owner.tapee.render.TapeePreviewSurface;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes.dex */
@@ -13,7 +13,7 @@ public final class jc extends kx {
     public int i;
 
     @Override // defpackage.kx
-    public final float a(SurfaceFitView surfaceFitView) {
+    public final float a(TapeePreviewSurface surfaceFitView) {
         int i;
         Bitmap bitmap = this.f;
         int i2 = this.h;
@@ -21,7 +21,7 @@ public final class jc extends kx {
     }
 
     @Override // defpackage.kx
-    public final t00 b(SurfaceFitView surfaceFitView) {
+    public final t00 b(TapeePreviewSurface surfaceFitView) {
         int i;
         if (this.g == null) {
             Bitmap bitmap = this.f;

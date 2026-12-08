@@ -27,11 +27,6 @@ import com.owner.tapee.Onboarding.BeforeAfterView;
 import com.owner.tapee.Onboarding.OnboardingActivity;
 import com.owner.tapee.SettingsActivity;
 import com.owner.tapee.TapeeApp;
-import com.superwall.sdk.paywall.view.InWindowPaywallHost;
-import com.unity3d.ads.IUnityAdsInitializationListener;
-import com.unity3d.ads.IUnityAdsLoadListener;
-import com.unity3d.ads.IUnityAdsShowListener;
-import com.unity3d.ads.UnityAds;
 import java.io.FileOutputStream;
 import java.io.IOException;
 import java.util.ArrayList;
@@ -47,12 +42,6 @@ public final /* synthetic */ class gl implements Runnable {
     public final /* synthetic */ Object r;
     public final /* synthetic */ Object s;
 
-    public /* synthetic */ gl(IUnityAdsInitializationListener iUnityAdsInitializationListener, UnityAds.UnityAdsInitializationError unityAdsInitializationError, String str) {
-        this.p = 9;
-        this.q = iUnityAdsInitializationListener;
-        this.s = unityAdsInitializationError;
-        this.r = str;
-    }
 
     /* JADX WARN: Multi-variable type inference failed */
     @Override // java.lang.Runnable
@@ -96,9 +85,6 @@ public final /* synthetic */ class gl implements Runnable {
                     threadPoolExecutor.shutdown();
                     return;
                 }
-            case 3:
-                InWindowPaywallHost.requestNotificationPermission$lambda$35((InWindowPaywallHost) this.q, (o80) this.r, (Activity) this.s);
-                return;
             case 4:
                 MainActivity mainActivity = (MainActivity) this.q;
                 String str2 = (String) this.r;
@@ -181,9 +167,6 @@ public final /* synthetic */ class gl implements Runnable {
                     }
                 }
                 return;
-            case 9:
-                ((IUnityAdsInitializationListener) this.q).onInitializationFailed((UnityAds.UnityAdsInitializationError) this.s, (String) this.r);
-                return;
             case 10:
                 ((SessionManager) this.q).lambda$setApplicationContext$0((Context) this.r, (PerfSession) this.s);
                 return;
@@ -257,11 +240,7 @@ public final /* synthetic */ class gl implements Runnable {
                 n4.j(networkRequestMetric);
                 transportManager3.d(n4, applicationProcessState3);
                 return;
-            case 16:
-                UnityAds.show$lambda$16$lambda$15$lambda$14((IUnityAdsShowListener) this.q, (String) this.r, (Throwable) this.s);
-                return;
             default:
-                UnityAds.load$lambda$22$lambda$21$lambda$20((IUnityAdsLoadListener) this.q, (String) this.r, (Throwable) this.s);
                 return;
         }
     }

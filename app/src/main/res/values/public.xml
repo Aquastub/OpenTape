@@ -2236,13 +2236,6 @@
     <public type="color" name="settingsDivider" id="0x7f06032b" />
     <public type="color" name="settingsHeader" id="0x7f06032c" />
     <public type="color" name="splashVersion" id="0x7f06032d" />
-    <public type="color" name="superwall_customer_center_background" id="0x7f06032e" />
-    <public type="color" name="superwall_customer_center_badge_gray" id="0x7f06032f" />
-    <public type="color" name="superwall_customer_center_badge_green" id="0x7f060330" />
-    <public type="color" name="superwall_customer_center_badge_orange" id="0x7f060331" />
-    <public type="color" name="superwall_customer_center_badge_red" id="0x7f060332" />
-    <public type="color" name="superwall_customer_center_card" id="0x7f060333" />
-    <public type="color" name="superwall_customer_center_icon" id="0x7f060334" />
     <public type="color" name="sw_cyan" id="0x7f060335" />
     <public type="color" name="sw_grey" id="0x7f060336" />
     <public type="color" name="switch_thumb_disabled_material_dark" id="0x7f060337" />
@@ -3457,9 +3450,6 @@
     <public type="drawable" name="splash_bg" id="0x7f080182" />
     <public type="drawable" name="splash_icon_transparent" id="0x7f080183" />
     <public type="drawable" name="submit_button_background" id="0x7f080184" />
-    <public type="drawable" name="superwall_customer_center_back" id="0x7f080185" />
-    <public type="drawable" name="superwall_customer_center_close" id="0x7f080186" />
-    <public type="drawable" name="superwall_logo" id="0x7f080187" />
     <public type="drawable" name="switch_camera_v2" id="0x7f080188" />
     <public type="drawable" name="test_level_drawable" id="0x7f080189" />
     <public type="drawable" name="test_mode_badge_bg" id="0x7f08018a" />
@@ -4654,7 +4644,6 @@
     <public type="string" name="copy" id="0x7f130047" />
     <public type="string" name="copy_toast_msg" id="0x7f130048" />
     <public type="string" name="default_web_client_id" id="0x7f130049" />
-    <public type="string" name="define_piracychecker" id="0x7f13004a" />
     <public type="string" name="dismiss_button_description" id="0x7f13004b" />
     <public type="string" name="error_a11y_label" id="0x7f13004c" />
     <public type="string" name="error_icon_content_description" id="0x7f13004d" />
@@ -4675,14 +4664,6 @@
     <public type="string" name="icon_content_description" id="0x7f13005c" />
     <public type="string" name="item_view_role_description" id="0x7f13005d" />
     <public type="string" name="jna_library_appname" id="0x7f13005e" />
-    <public type="string" name="library_piracychecker_author" id="0x7f13005f" />
-    <public type="string" name="library_piracychecker_authorWebsite" id="0x7f130060" />
-    <public type="string" name="library_piracychecker_isOpenSource" id="0x7f130061" />
-    <public type="string" name="library_piracychecker_libraryDescription" id="0x7f130062" />
-    <public type="string" name="library_piracychecker_libraryName" id="0x7f130063" />
-    <public type="string" name="library_piracychecker_libraryWebsite" id="0x7f130064" />
-    <public type="string" name="library_piracychecker_licenseId" id="0x7f130065" />
-    <public type="string" name="library_piracychecker_repositoryLink" id="0x7f130066" />
     <public type="string" name="m3_exceed_max_badge_text_suffix" id="0x7f130067" />
     <public type="string" name="m3_ref_typeface_brand_medium" id="0x7f130068" />
     <public type="string" name="m3_ref_typeface_brand_regular" id="0x7f130069" />
@@ -4820,72 +4801,6 @@
     <public type="string" name="side_sheet_behavior" id="0x7f1300ed" />
     <public type="string" name="status_bar_notification_info_overflow" id="0x7f1300ee" />
     <public type="string" name="summary_collapsed_preference_list" id="0x7f1300ef" />
-    <public type="string" name="superwall_customer_center_account_details" id="0x7f1300f0" />
-    <public type="string" name="superwall_customer_center_active_via_superwall" id="0x7f1300f1" />
-    <public type="string" name="superwall_customer_center_badge_active" id="0x7f1300f2" />
-    <public type="string" name="superwall_customer_center_badge_billing_issue" id="0x7f1300f3" />
-    <public type="string" name="superwall_customer_center_badge_cancelled" id="0x7f1300f4" />
-    <public type="string" name="superwall_customer_center_badge_expired" id="0x7f1300f5" />
-    <public type="string" name="superwall_customer_center_badge_free_trial" id="0x7f1300f6" />
-    <public type="string" name="superwall_customer_center_badge_lifetime" id="0x7f1300f7" />
-    <public type="string" name="superwall_customer_center_badge_revoked" id="0x7f1300f8" />
-    <public type="string" name="superwall_customer_center_billing_issue" id="0x7f1300f9" />
-    <public type="string" name="superwall_customer_center_cancel" id="0x7f1300fa" />
-    <public type="string" name="superwall_customer_center_close" id="0x7f1300fb" />
-    <public type="string" name="superwall_customer_center_copied" id="0x7f1300fc" />
-    <public type="string" name="superwall_customer_center_copy" id="0x7f1300fd" />
-    <public type="string" name="superwall_customer_center_detail_managed_through" id="0x7f1300fe" />
-    <public type="string" name="superwall_customer_center_detail_managed_where_bought" id="0x7f1300ff" />
-    <public type="string" name="superwall_customer_center_detail_nothing_to_manage" id="0x7f130100" />
-    <public type="string" name="superwall_customer_center_done" id="0x7f130101" />
-    <public type="string" name="superwall_customer_center_duplicate_message" id="0x7f130102" />
-    <public type="string" name="superwall_customer_center_duplicate_title" id="0x7f130103" />
-    <public type="string" name="superwall_customer_center_expired" id="0x7f130104" />
-    <public type="string" name="superwall_customer_center_expired_on" id="0x7f130105" />
-    <public type="string" name="superwall_customer_center_expires_on" id="0x7f130106" />
-    <public type="string" name="superwall_customer_center_free_trial_until" id="0x7f130107" />
-    <public type="string" name="superwall_customer_center_lifetime" id="0x7f130108" />
-    <public type="string" name="superwall_customer_center_management_title" id="0x7f130109" />
-    <public type="string" name="superwall_customer_center_no_mail_app" id="0x7f13010a" />
-    <public type="string" name="superwall_customer_center_no_purchases_subtitle" id="0x7f13010b" />
-    <public type="string" name="superwall_customer_center_no_purchases_title" id="0x7f13010c" />
-    <public type="string" name="superwall_customer_center_original_download_date" id="0x7f13010d" />
-    <public type="string" name="superwall_customer_center_path_change_plan" id="0x7f13010e" />
-    <public type="string" name="superwall_customer_center_path_contact_support" id="0x7f13010f" />
-    <public type="string" name="superwall_customer_center_path_manage_subscription" id="0x7f130110" />
-    <public type="string" name="superwall_customer_center_path_manage_subscription_web" id="0x7f130111" />
-    <public type="string" name="superwall_customer_center_path_refund" id="0x7f130112" />
-    <public type="string" name="superwall_customer_center_path_restore" id="0x7f130113" />
-    <public type="string" name="superwall_customer_center_price_per_period" id="0x7f130114" />
-    <public type="string" name="superwall_customer_center_purchased_on" id="0x7f130115" />
-    <public type="string" name="superwall_customer_center_refund_error" id="0x7f130116" />
-    <public type="string" name="superwall_customer_center_renews_on" id="0x7f130117" />
-    <public type="string" name="superwall_customer_center_renews_on_for" id="0x7f130118" />
-    <public type="string" name="superwall_customer_center_restore_none_message" id="0x7f130119" />
-    <public type="string" name="superwall_customer_center_restore_none_title" id="0x7f13011a" />
-    <public type="string" name="superwall_customer_center_restore_success_message" id="0x7f13011b" />
-    <public type="string" name="superwall_customer_center_restore_success_title" id="0x7f13011c" />
-    <public type="string" name="superwall_customer_center_restoring" id="0x7f13011d" />
-    <public type="string" name="superwall_customer_center_revoked" id="0x7f13011e" />
-    <public type="string" name="superwall_customer_center_section_actions" id="0x7f13011f" />
-    <public type="string" name="superwall_customer_center_section_purchases" id="0x7f130120" />
-    <public type="string" name="superwall_customer_center_section_subscriptions" id="0x7f130121" />
-    <public type="string" name="superwall_customer_center_store_app_store" id="0x7f130122" />
-    <public type="string" name="superwall_customer_center_store_other" id="0x7f130123" />
-    <public type="string" name="superwall_customer_center_store_superwall" id="0x7f130124" />
-    <public type="string" name="superwall_customer_center_store_web" id="0x7f130125" />
-    <public type="string" name="superwall_customer_center_support_body" id="0x7f130126" />
-    <public type="string" name="superwall_customer_center_support_subject" id="0x7f130127" />
-    <public type="string" name="superwall_customer_center_survey_bought_by_mistake" id="0x7f130128" />
-    <public type="string" name="superwall_customer_center_survey_cancel_title" id="0x7f130129" />
-    <public type="string" name="superwall_customer_center_survey_dont_use" id="0x7f13012a" />
-    <public type="string" name="superwall_customer_center_survey_too_expensive" id="0x7f13012b" />
-    <public type="string" name="superwall_customer_center_update_action" id="0x7f13012c" />
-    <public type="string" name="superwall_customer_center_update_continue" id="0x7f13012d" />
-    <public type="string" name="superwall_customer_center_update_message" id="0x7f13012e" />
-    <public type="string" name="superwall_customer_center_update_title" id="0x7f13012f" />
-    <public type="string" name="superwall_customer_center_user_id" id="0x7f130130" />
-    <public type="string" name="superwall_customer_center_web_manage_unavailable" id="0x7f130131" />
     <public type="string" name="tedpermission_close" id="0x7f130132" />
     <public type="string" name="tedpermission_confirm" id="0x7f130133" />
     <public type="string" name="tedpermission_setting" id="0x7f130134" />
@@ -5212,7 +5127,6 @@
     <public type="style" name="MaterialAlertDialog.MaterialComponents.Title.Text" id="0x7f140138" />
     <public type="style" name="MaterialAlertDialog.MaterialComponents.Title.Text.CenterStacked" id="0x7f140139" />
     <public type="style" name="MessageTextStyle" id="0x7f14013a" />
-    <public type="style" name="PiracyCheckerStyle" id="0x7f14013b" />
     <public type="style" name="Platform.AppCompat" id="0x7f14013c" />
     <public type="style" name="Platform.AppCompat.Light" id="0x7f14013d" />
     <public type="style" name="Platform.MaterialComponents" id="0x7f14013e" />
@@ -5568,9 +5482,6 @@
     <public type="style" name="Theme.MaterialComponents.NoActionBar.Bridge" id="0x7f14029c" />
     <public type="style" name="Theme.Paywall" id="0x7f14029d" />
     <public type="style" name="Theme.PlayCore.Transparent" id="0x7f14029e" />
-    <public type="style" name="Theme.Superwall.CustomerCenter" id="0x7f14029f" />
-    <public type="style" name="Theme.Superwall.InWindow" id="0x7f1402a0" />
-    <public type="style" name="Theme.Superwall.PermissionRequest" id="0x7f1402a1" />
     <public type="style" name="Theme.Transparent.Permission" id="0x7f1402a2" />
     <public type="style" name="ThemeOverlay.AppCompat" id="0x7f1402a3" />
     <public type="style" name="ThemeOverlay.AppCompat.ActionBar" id="0x7f1402a4" />

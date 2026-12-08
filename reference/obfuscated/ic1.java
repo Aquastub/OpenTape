@@ -28,14 +28,14 @@ public final /* synthetic */ class ic1 implements Runnable {
                     if (!lc1Var.g) {
                         lc1Var.g = true;
                         mc1.b.removeCallbacks(lc1Var.f);
-                        Log.d("SuperwallManager", "Paywall " + str + " a schermo");
+                        Log.d("PaywallManager", "Paywall " + str + " a schermo");
                         ((SharedPreferences) TapeeApp.v.q).edit().putLong("last_auto_paywall_time", System.currentTimeMillis()).apply();
                         lc1Var.b.run();
                         break;
                     }
                 } else {
-                    Log.w("SuperwallManager", "Paywall " + str + " arrivato dopo il tetto di attesa: chiuso");
-                    new Thread(new a5(3), "superwall-dismiss").start();
+                    Log.w("PaywallManager", "Paywall " + str + " arrivato dopo il tetto di attesa: chiuso");
+                    new Thread(new a5(3), "paywall-dismiss").start();
                     break;
                 }
                 break;

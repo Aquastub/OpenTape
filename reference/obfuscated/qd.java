@@ -24,7 +24,6 @@ import android.widget.TextView;
 import androidx.appcompat.widget.SwitchCompat;
 import androidx.work.impl.WorkDatabase;
 import com.google.protobuf.DescriptorProtos;
-import com.unity3d.ads.gatewayclient.CommonGatewayClient;
 import java.io.File;
 import java.io.Serializable;
 import java.util.Arrays;
@@ -402,7 +401,7 @@ public abstract class qd {
     }
 
     public static y50 m(y50[] y50VarArr, int i2) {
-        int i3 = (i2 & 1) == 0 ? CommonGatewayClient.CODE_400 : 700;
+        int i3 = (i2 & 1) == 0 ? 400 : 700;
         boolean z = (i2 & 2) != 0;
         y50 y50Var = null;
         int i4 = DescriptorProtos.Edition.EDITION_MAX_VALUE;

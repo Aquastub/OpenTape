@@ -2,8 +2,6 @@ package defpackage;
 
 import android.view.View;
 import com.google.common.util.concurrent.ListenableFuture;
-import com.unity3d.ads.IUnityAdsLoadListener;
-import com.unity3d.services.ads.UnityAdsImplementation;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes2.dex */
@@ -33,9 +31,6 @@ public final /* synthetic */ class di1 implements Runnable {
                     view.animate().alpha(1.0f).scaleX(1.0f).scaleY(1.0f).setDuration(180L).start();
                     break;
                 }
-            case 1:
-                UnityAdsImplementation.lambda$load$1((IUnityAdsLoadListener) this.q, (String) this.r);
-                break;
             case 2:
                 zq1 zq1Var = (zq1) this.q;
                 f81 f81Var = (f81) this.r;

@@ -2,8 +2,6 @@ package defpackage;
 
 import com.google.android.datatransport.runtime.scheduling.jobscheduling.WorkInitializer;
 import com.google.android.material.textfield.TextInputLayout;
-import com.unity3d.ads.core.domain.InternalLoadListener;
-import com.unity3d.services.ads.UnityAdsImplementation;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes.dex */
@@ -29,9 +27,6 @@ public final /* synthetic */ class df1 implements Runnable {
                 break;
             case 2:
                 ((bi1) obj).e(0);
-                break;
-            case 3:
-                UnityAdsImplementation.lambda$load$2((InternalLoadListener) obj);
                 break;
             case 4:
                 try {

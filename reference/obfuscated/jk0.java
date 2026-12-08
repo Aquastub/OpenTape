@@ -171,7 +171,7 @@ public class jk0 {
                             this.k = f3;
                             this.o = (int) (f5 * 10000.0f);
                             this.p = (int) (f6 * 10000.0f);
-                            int e = e(UnityAdsConstants.AdOperations.SHOW_TIMEOUT_MS);
+                            int e = e(10000);
                             k11Var.a = (int) (this.o * 1.2f);
                             k11Var.b = (int) (this.p * 1.2f);
                             k11Var.c = (int) (e * 1.2f);

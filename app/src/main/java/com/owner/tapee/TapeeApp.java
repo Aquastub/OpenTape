@@ -6,21 +6,15 @@ import android.util.Log;
 import android.util.Size;
 import com.google.android.gms.internal.ads.zzbtp;
 import com.google.firebase.analytics.FirebaseAnalytics;
-import com.superwall.sdk.Superwall;
-import com.superwall.sdk.config.options.SuperwallOptions;
-import com.superwall.sdk.models.entitlements.SubscriptionStatus;
 import defpackage.ar0;
 import defpackage.gc;
-import defpackage.hz0;
 import defpackage.io1;
 import defpackage.iy0;
 import defpackage.j20;
-import defpackage.mc1;
 import defpackage.o4;
 import defpackage.q4;
 import defpackage.qv0;
 import defpackage.r4;
-import defpackage.w31;
 import defpackage.wa;
 import defpackage.z4;
 import java.util.Arrays;
@@ -57,20 +51,6 @@ public class TapeeApp extends Application {
         u = FirebaseAnalytics.getInstance(this);
         t = new gc(this, Arrays.asList(j20.d), new wa(22));
         qv0.b(this);
-        boolean z = mc1.a;
-        try {
-            SuperwallOptions superwallOptions = new SuperwallOptions();
-            superwallOptions.getPaywalls().setShouldPreload(true);
-            superwallOptions.getPaywalls().setUseCachedTemplates(true);
-            Superwall.configure(this, "pk_OIWAmC0ojPVk_f-mihj-t", null, superwallOptions);
-            Superwall companion = Superwall.Companion.getInstance();
-            companion.setDelegate(new hz0(6));
-            mc1.a((SubscriptionStatus) companion.getSubscriptionStatus().getValue());
-            mc1.a = true;
-            FirebaseAnalytics.getInstance(this).a().f(new w31(9));
-        } catch (Throwable th) {
-            mc1.a = false;
-            Log.e("SuperwallManager", "Superwall configure failed: " + th.getMessage());
-        }
+
     }
 }

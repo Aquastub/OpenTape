@@ -24,11 +24,6 @@ import com.owner.tapee.MainActivity;
 import com.owner.tapee.Onboarding.OnboardingActivity;
 import com.owner.tapee.SettingsActivity;
 import com.owner.tapee.TapeeApp;
-import com.superwall.sdk.paywall.presentation.internal.state.PaywallResult;
-import com.superwall.sdk.paywall.presentation.internal.state.PaywallSkippedReason;
-import com.unity3d.ads.IUnityAdsInitializationListener;
-import com.unity3d.ads.InitializationListener;
-import com.unity3d.services.core.properties.SdkProperties;
 import java.io.File;
 import java.util.ArrayList;
 import java.util.Iterator;
@@ -218,12 +213,6 @@ public final /* synthetic */ class p4 implements Runnable {
             case 20:
                 ((zu0) this.q).a0((Typeface) this.r);
                 return;
-            case 21:
-                SdkProperties.lambda$notifyInitializationFailed$1((InitializationListener) this.q, (String) this.r);
-                return;
-            case 22:
-                SdkProperties.lambda$notifyInitializationFailed$2((IUnityAdsInitializationListener) this.q, (String) this.r);
-                return;
             case 23:
                 SettingsActivity settingsActivity = (SettingsActivity) this.q;
                 ms msVar2 = (ms) this.r;
@@ -241,9 +230,6 @@ public final /* synthetic */ class p4 implements Runnable {
                 TapeeApp.v.R(str2);
                 settingsActivity2.i();
                 return;
-            case 25:
-                ((lc1) this.q).a("dismiss: ".concat(((PaywallResult) this.r).getClass().getSimpleName()));
-                return;
             case 26:
                 lc1 lc1Var = (lc1) this.q;
                 String str3 = "error: " + ((Throwable) this.r).getMessage();
@@ -251,14 +237,6 @@ public final /* synthetic */ class p4 implements Runnable {
                     runnable.run();
                 }
                 lc1Var.a(str3);
-                return;
-            case 27:
-                lc1 lc1Var2 = (lc1) this.q;
-                String concat = "skip: ".concat(((PaywallSkippedReason) this.r).getClass().getSimpleName());
-                if (!lc1Var2.g && !lc1Var2.i && (runnable2 = lc1Var2.c) != null) {
-                    runnable2.run();
-                }
-                lc1Var2.a(concat);
                 return;
             case 28:
                 ((fr1) ((y4) this.q).q).c((xa1) this.r, 3);

@@ -12,7 +12,7 @@ public final class ke1 {
     public final u70 a;
     public boolean c;
     public long d;
-    public int b = UnityAdsConstants.AdOperations.SHOW_TIMEOUT_MS;
+    public int b = 10000;
     public final ArrayList e = new ArrayList();
     public final ArrayList f = new ArrayList();
     public final ab g = new ab(this, 13);

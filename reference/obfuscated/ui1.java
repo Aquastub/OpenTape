@@ -11,8 +11,6 @@ import android.net.Uri;
 import android.os.ParcelFileDescriptor;
 import android.text.TextUtils;
 import android.util.Log;
-import com.unity3d.ads.core.data.datasource.AndroidDynamicDeviceInfoDataSource;
-import com.unity3d.ads.gatewayclient.CommonGatewayClient;
 import java.io.IOException;
 import java.util.List;
 import java.util.Objects;
@@ -21,7 +19,7 @@ import java.util.Objects;
 /* loaded from: classes.dex */
 public class ui1 extends qd {
     public static Font K(FontFamily fontFamily, int i) {
-        FontStyle fontStyle = new FontStyle((i & 1) != 0 ? 700 : CommonGatewayClient.CODE_400, (i & 2) != 0 ? 1 : 0);
+        FontStyle fontStyle = new FontStyle((i & 1) != 0 ? 700 : 400, (i & 2) != 0 ? 1 : 0);
         Font font = fontFamily.getFont(0);
         int N = N(fontStyle, font.getStyle());
         for (int i2 = 1; i2 < fontFamily.getSize(); i2++) {
@@ -51,7 +49,7 @@ public class ui1 extends qd {
                 try {
                     Uri uri = y50Var.a;
                     str = y50Var.e;
-                    openFileDescriptor = contentResolver.openFileDescriptor(uri, AndroidDynamicDeviceInfoDataSource.DIRECTORY_MODE_READ, null);
+                    openFileDescriptor = contentResolver.openFileDescriptor(uri, "r", null);
                 } catch (IOException e) {
                     Log.w("TypefaceCompatApi29Impl", "Font load failed", e);
                 }

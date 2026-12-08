@@ -29,7 +29,6 @@
     <uses-permission android:name="com.android.vending.BILLING"/>
     <uses-permission android:name="com.google.android.gms.permission.AD_ID"/>
     <uses-permission android:name="android.permission.POST_NOTIFICATIONS"/>
-    <uses-permission android:name="com.android.vending.CHECK_LICENSE"/>
     <uses-permission android:name="android.permission.ACCESS_ADSERVICES_AD_ID"/>
     <uses-permission android:name="android.permission.ACCESS_ADSERVICES_ATTRIBUTION"/>
     <uses-permission android:name="android.permission.ACCESS_ADSERVICES_TOPICS"/>
@@ -70,9 +69,7 @@
         </intent>
         <intent>
             <action android:name="com.google.android.apps.play.billingtestcompanion.BillingOverrideService.BIND"/>
-        </intent>
-        <package android:name="com.facebook.katana"/>
-    </queries>
+        </intent>    </queries>
     <uses-permission android:name="android.permission.WAKE_LOCK"/>
     <uses-permission android:name="com.google.android.finsky.permission.BIND_GET_INSTALL_REFERRER_SERVICE"/>
     <uses-permission android:name="android.permission.FOREGROUND_SERVICE"/>
@@ -158,48 +155,12 @@
             android:screenOrientation="unspecified"
             android:configChanges="fontScale|layoutDirection|screenSize|uiMode|screenLayout|orientation|keyboardHidden|keyboard|locale|mnc|mcc"/>
         <activity
-            android:theme="@style/Theme.Paywall"
-            android:name="com.superwall.sdk.paywall.view.SuperwallPaywallActivity"
-            android:screenOrientation="portrait"
-            android:configChanges="smallestScreenSize|screenSize|screenLayout|orientation|keyboardHidden"/>
-        <activity android:name="com.superwall.sdk.debug.DebugViewActivity"/>
-        <activity android:name="com.superwall.sdk.debug.localizations.SWLocalizationActivity"/>
-        <activity android:name="com.superwall.sdk.debug.SWConsoleActivity"/>
-        <activity
             android:theme="@android:style/Theme.Translucent"
             android:name="com.google.android.gms.ads.AdActivity"
             android:exported="false"
             android:screenOrientation="behind"
             android:configChanges="smallestScreenSize|screenSize|uiMode|screenLayout|orientation|keyboardHidden|keyboard"
             android:enableOnBackInvokedCallback="false"/>
-        <activity
-            android:theme="@android:style/Theme.NoTitleBar.Fullscreen"
-            android:name="com.unity3d.ads.adplayer.FullScreenWebViewDisplay"
-            android:exported="false"
-            android:screenOrientation="behind"
-            android:configChanges="fontScale|smallestScreenSize|screenSize|uiMode|screenLayout|orientation|navigation|keyboardHidden|keyboard|touchscreen|locale|mnc|mcc"
-            android:hardwareAccelerated="true"
-            android:enableOnBackInvokedCallback="false"/>
-        <activity
-            android:theme="@android:style/Theme.Translucent.NoTitleBar"
-            android:name="com.facebook.ads.AudienceNetworkActivity"
-            android:exported="false"
-            android:screenOrientation="behind"
-            android:configChanges="smallestScreenSize|screenSize|screenLayout|orientation|keyboardHidden"/>
-        <activity
-            android:theme="@style/Theme.Superwall.CustomerCenter"
-            android:name="com.superwall.sdk.customercenter.CustomerCenterActivity"
-            android:exported="false"
-            android:configChanges="smallestScreenSize|screenSize|screenLayout|orientation|keyboardHidden"/>
-        <activity
-            android:theme="@style/Theme.Superwall.PermissionRequest"
-            android:name="com.superwall.sdk.permissions.PermissionRequestActivity"
-            android:exported="false"
-            android:excludeFromRecents="true"
-            android:configChanges="density|smallestScreenSize|screenSize|uiMode|screenLayout|orientation|navigation|keyboardHidden|keyboard"/>
-        <activity
-            android:theme="@style/PiracyCheckerStyle"
-            android:name="com.github.javiersantos.piracychecker.activities.LicenseActivity"/>
         <provider
             android:name="com.google.android.gms.ads.MobileAdsInitProvider"
             android:exported="false"
@@ -280,181 +241,6 @@
             <meta-data
                 android:name="com.google.firebase.components:com.google.firebase.datatransport.TransportRegistrar"
                 android:value="com.google.firebase.components.ComponentRegistrar"/>
-        </service>
-        <service
-            android:name="com.unity3d.ads.adplayer.AdTaskRemovalDetectionService"
-            android:exported="false"
-            android:stopWithTask="false"/>
-        <provider
-            android:name="androidx.startup.InitializationProvider"
-            android:exported="false"
-            android:authorities="com.owner.tapee.androidx-startup">
-            <meta-data
-                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
-                android:value="androidx.startup"/>
-            <meta-data
-                android:name="com.unity3d.services.core.configuration.AdsSdkInitializer"
-                android:value="androidx.startup"/>
-            <meta-data
-                android:name="androidx.emoji2.text.EmojiCompatInitializer"
-                android:value="androidx.startup"/>
-            <meta-data
-                android:name="androidx.work.WorkManagerInitializer"
-                android:value="androidx.startup"/>
-            <meta-data
-                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
-                android:value="androidx.startup"/>
-        </provider>
-        <meta-data
-            android:name="com.google.android.play.billingclient.version"
-            android:value="9.1.0"/>
-        <activity
-            android:theme="@android:style/Theme.Translucent.NoTitleBar"
-            android:name="com.android.billingclient.api.ProxyBillingActivity"
-            android:exported="false"
-            android:configChanges="screenSize|screenLayout|orientation|keyboardHidden|keyboard"/>
-        <activity
-            android:theme="@android:style/Theme.Translucent.NoTitleBar"
-            android:name="com.android.billingclient.api.ProxyBillingActivityV2"
-            android:exported="false"
-            android:configChanges="screenSize|screenLayout|orientation|keyboardHidden|keyboard"/>
-        <receiver
-            android:name="com.google.android.gms.measurement.AppMeasurementReceiver"
-            android:enabled="true"
-            android:exported="false"/>
-        <service
-            android:name="com.google.android.gms.measurement.AppMeasurementService"
-            android:enabled="true"
-            android:exported="false"/>
-        <service
-            android:name="com.google.android.gms.measurement.AppMeasurementJobService"
-            android:permission="android.permission.BIND_JOB_SERVICE"
-            android:enabled="true"
-            android:exported="false"/>
-        <provider
-            android:name="com.facebook.ads.AudienceNetworkContentProvider"
-            android:exported="false"
-            android:authorities="com.owner.tapee.AudienceNetworkContentProvider"/>
-        <activity
-            android:theme="@android:style/Theme.Translucent.NoTitleBar"
-            android:name="com.google.android.gms.common.api.GoogleApiActivity"
-            android:exported="false"/>
-        <service
-            android:name="com.google.firebase.sessions.SessionLifecycleService"
-            android:enabled="false"
-            android:exported="false"/>
-        <provider
-            android:name="com.google.firebase.provider.FirebaseInitProvider"
-            android:exported="false"
-            android:authorities="com.owner.tapee.firebaseinitprovider"
-            android:initOrder="100"
-            android:directBootAware="true"/>
-        <service
-            android:name="androidx.room.MultiInstanceInvalidationService"
-            android:exported="false"
-            android:directBootAware="true"/>
-        <service
-            android:name="androidx.work.impl.background.systemalarm.SystemAlarmService"
-            android:enabled="@bool/enable_system_alarm_service_default"
-            android:exported="false"
-            android:directBootAware="false"/>
-        <service
-            android:name="androidx.work.impl.background.systemjob.SystemJobService"
-            android:permission="android.permission.BIND_JOB_SERVICE"
-            android:enabled="@bool/enable_system_job_service_default"
-            android:exported="true"
-            android:directBootAware="false"/>
-        <service
-            android:name="androidx.work.impl.foreground.SystemForegroundService"
-            android:enabled="@bool/enable_system_foreground_service_default"
-            android:exported="false"
-            android:directBootAware="false"/>
-        <receiver
-            android:name="androidx.work.impl.utils.ForceStopRunnable$BroadcastReceiver"
-            android:enabled="true"
-            android:exported="false"
-            android:directBootAware="false"/>
-        <receiver
-            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryChargingProxy"
-            android:enabled="false"
-            android:exported="false"
-            android:directBootAware="false">
-            <intent-filter>
-                <action android:name="android.intent.action.ACTION_POWER_CONNECTED"/>
-                <action android:name="android.intent.action.ACTION_POWER_DISCONNECTED"/>
-            </intent-filter>
-        </receiver>
-        <receiver
-            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy"
-            android:enabled="false"
-            android:exported="false"
-            android:directBootAware="false">
-            <intent-filter>
-                <action android:name="android.intent.action.BATTERY_OKAY"/>
-                <action android:name="android.intent.action.BATTERY_LOW"/>
-            </intent-filter>
-        </receiver>
-        <receiver
-            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy"
-            android:enabled="false"
-            android:exported="false"
-            android:directBootAware="false">
-            <intent-filter>
-                <action android:name="android.intent.action.DEVICE_STORAGE_LOW"/>
-                <action android:name="android.intent.action.DEVICE_STORAGE_OK"/>
-            </intent-filter>
-        </receiver>
-        <receiver
-            android:name="androidx.work.impl.background.systemalarm.ConstraintProxy$NetworkStateProxy"
-            android:enabled="false"
-            android:exported="false"
-            android:directBootAware="false">
-            <intent-filter>
-                <action android:name="android.net.conn.CONNECTIVITY_CHANGE"/>
-            </intent-filter>
-        </receiver>
-        <receiver
-            android:name="androidx.work.impl.background.systemalarm.RescheduleReceiver"
-            android:enabled="false"
-            android:exported="false"
-            android:directBootAware="false">
-            <intent-filter>
-                <action android:name="android.intent.action.BOOT_COMPLETED"/>
-                <action android:name="android.intent.action.TIME_SET"/>
-                <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
-            </intent-filter>
-        </receiver>
-        <receiver
-            android:name="androidx.work.impl.background.systemalarm.ConstraintProxyUpdateReceiver"
-            android:enabled="@bool/enable_system_alarm_service_default"
-            android:exported="false"
-            android:directBootAware="false">
-            <intent-filter>
-                <action android:name="androidx.work.impl.background.systemalarm.UpdateProxies"/>
-            </intent-filter>
-        </receiver>
-        <receiver
-            android:name="androidx.work.impl.diagnostics.DiagnosticsReceiver"
-            android:permission="android.permission.DUMP"
-            android:enabled="true"
-            android:exported="true"
-            android:directBootAware="false">
-            <intent-filter>
-                <action android:name="androidx.work.diagnostics.REQUEST_DIAGNOSTICS"/>
-            </intent-filter>
-        </receiver>
-        <uses-library
-            android:name="android.ext.adservices"
-            android:required="false"/>
-        <meta-data
-            android:name="com.google.android.gms.version"
-            android:value="@integer/google_play_services_version"/>
-        <service
-            android:name="com.google.android.datatransport.runtime.backends.TransportBackendDiscovery"
-            android:exported="false">
-            <meta-data
-                android:name="backend:com.google.android.datatransport.cct.CctBackendFactory"
-                android:value="cct"/>
         </service>
         <service
             android:name="com.google.android.datatransport.runtime.scheduling.jobscheduling.JobInfoSchedulerService"

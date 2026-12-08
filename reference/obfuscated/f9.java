@@ -5,7 +5,6 @@ import android.graphics.Typeface;
 import android.graphics.fonts.FontVariationAxis;
 import android.text.TextUtils;
 import android.widget.TextView;
-import com.unity3d.ads.gatewayclient.CommonGatewayClient;
 import java.util.Objects;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
@@ -54,7 +53,7 @@ public abstract class f9 {
                 FontVariationAxis[] fontVariationAxisArr2 = new FontVariationAxis[fontVariationAxisArr.length + 1];
                 System.arraycopy(fontVariationAxisArr, 0, fontVariationAxisArr2, 0, fontVariationAxisArr.length);
                 int length = fontVariationAxisArr.length;
-                float f = i + CommonGatewayClient.CODE_400;
+                float f = i + 400;
                 fontVariationAxisArr2[length] = new FontVariationAxis("wght", f >= 1.0f ? Math.min(f, 1000.0f) : 1.0f);
                 fontVariationAxisArr = fontVariationAxisArr2;
             }

@@ -32,7 +32,6 @@ import android.widget.Toast;
 import androidx.work.impl.WorkDatabase;
 import com.owner.tapee.MainActivity;
 import com.owner.tapee.R;
-import com.unity3d.ads.core.domain.WebViewScreenCapture;
 import java.lang.ref.WeakReference;
 import java.nio.ByteBuffer;
 import java.nio.ByteOrder;
@@ -287,7 +286,7 @@ public abstract class kr1 {
         textView.announceForAccessibility(str);
         frameLayout.setAlpha(0.0f);
         frameLayout.animate().alpha(1.0f).setDuration(150L);
-        frameLayout.postDelayed(new jv0(frameLayout, 1), z ? 3500L : WebViewScreenCapture.CACHE_TTL_MS);
+        frameLayout.postDelayed(new jv0(frameLayout, 1), z ? 3500L : 60000L);
     }
 
     /* JADX WARN: Multi-variable type inference failed */

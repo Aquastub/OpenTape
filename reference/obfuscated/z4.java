@@ -19,7 +19,6 @@ import com.google.android.gms.internal.consent_sdk.zza;
 import com.google.android.gms.internal.consent_sdk.zzj;
 import com.google.android.ump.ConsentRequestParameters;
 import com.owner.tapee.TapeeApp;
-import com.superwall.sdk.customercenter.CatalogueCache;
 import java.util.ArrayList;
 import java.util.Map;
 import java.util.concurrent.atomic.AtomicBoolean;
@@ -50,7 +49,7 @@ public abstract class z4 {
     public static void a(String str, LoadAdError loadAdError, int i2, Runnable runnable) {
         int i3 = loadAdError.a;
         if ((i3 == 3 || i3 == 9 || i3 == 2 || i3 == 0) && i2 <= 6) {
-            long min = Math.min(CatalogueCache.TTL_MS, 5000 << (i2 - 1));
+            long min = Math.min(60000L, 5000 << (i2 - 1));
             StringBuilder w = ev.w(str, ": nuovo tentativo fra ");
             w.append(min / 1000);
             w.append(" s (");

@@ -15,8 +15,6 @@ import android.view.ViewGroup;
 import android.view.ViewParent;
 import android.view.WindowManager;
 import com.owner.tapee.R;
-import com.superwall.sdk.billing.GoogleBillingWrapperKt;
-import com.unity3d.ads.core.data.datasource.AndroidStaticDeviceInfoDataSource;
 import java.lang.reflect.Method;
 import java.util.WeakHashMap;
 
@@ -207,7 +205,7 @@ public final class rg1 implements View.OnLongClickListener, View.OnHoverListener
                     i5 = 1;
                     i2 = i6;
                     i3 = i;
-                    int identifier = resources.getIdentifier("status_bar_height", "dimen", AndroidStaticDeviceInfoDataSource.PLATFORM_ANDROID);
+                    int identifier = resources.getIdentifier("status_bar_height", "dimen", "android");
                     int dimensionPixelSize = identifier != 0 ? resources.getDimensionPixelSize(identifier) : 0;
                     DisplayMetrics displayMetrics = resources.getDisplayMetrics();
                     i4 = 0;
@@ -250,7 +248,7 @@ public final class rg1 implements View.OnLongClickListener, View.OnHoverListener
                     j = 3000;
                 } else {
                     longPressTimeout = ViewConfiguration.getLongPressTimeout();
-                    j = GoogleBillingWrapperKt.PRODUCTS_QUERY_TIMEOUT_MS;
+                    j = 10000L;
                 }
                 j2 = j - longPressTimeout;
             }

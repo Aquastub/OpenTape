@@ -2,7 +2,7 @@ package defpackage;
 
 import android.os.Handler;
 import android.os.Looper;
-import cn.ezandroid.lib.ezfilter.core.environment.SurfaceFitView;
+import com.owner.tapee.render.TapeePreviewSurface;
 import java.util.ArrayList;
 import java.util.Iterator;
 
@@ -15,11 +15,11 @@ public abstract class kx {
     public final ArrayList a = new ArrayList();
     public final Handler e = new Handler(Looper.getMainLooper());
 
-    public abstract float a(SurfaceFitView surfaceFitView);
+    public abstract float a(TapeePreviewSurface surfaceFitView);
 
-    public abstract t00 b(SurfaceFitView surfaceFitView);
+    public abstract t00 b(TapeePreviewSurface surfaceFitView);
 
-    public final h21 c(SurfaceFitView surfaceFitView) {
+    public final h21 c(TapeePreviewSurface surfaceFitView) {
         h21 renderPipeline = surfaceFitView.getRenderPipeline();
         int i = 0;
         if (renderPipeline != null) {

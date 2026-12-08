@@ -7,8 +7,6 @@ import android.util.Log;
 import com.google.android.gms.ads.LoadAdError;
 import com.google.android.gms.ads.rewarded.RewardedAd;
 import com.google.android.gms.ads.rewarded.RewardedAdLoadCallback;
-import com.superwall.sdk.billing.GoogleBillingWrapperKt;
-import com.unity3d.ads.core.domain.WebViewScreenCapture;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes2.dex */
@@ -24,7 +22,7 @@ public final class v4 extends RewardedAdLoadCallback {
         z4.k = false;
         z4.b = null;
         Log.w("AdsManager", "Rewarded load failed: " + loadAdError.b);
-        z4.r = Math.min(GoogleBillingWrapperKt.RECONNECT_TIMER_MAX_TIME_MILLISECONDS, WebViewScreenCapture.CACHE_TTL_MS << Math.min(z4.q, 3)) + SystemClock.elapsedRealtime();
+        z4.r = Math.min(18000000L, 60000L << Math.min(z4.q, 3)) + SystemClock.elapsedRealtime();
         z4.q = z4.q + 1;
         y4 y4Var = z4.i;
         if (y4Var != null) {

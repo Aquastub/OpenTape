@@ -2,8 +2,6 @@ package defpackage;
 
 import android.graphics.Path;
 import android.util.Log;
-import com.google.ads.mediation.facebook.FacebookMediationAdapter;
-
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes.dex */
 public final class bw0 {
@@ -159,7 +157,7 @@ public final class bw0 {
                     break;
                 case DIAGNOSTIC_EVENT_TYPE_NATIVE_MODULE_INIT_PARAMS_STARTED_VALUE:
                 case 'V':
-                case FacebookMediationAdapter.ERROR_FACEBOOK_INITIALIZATION /* 104 */:
+                case 104 /* 104 */:
                 case 'v':
                     i = 1;
                     break;

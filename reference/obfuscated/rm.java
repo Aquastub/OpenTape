@@ -14,7 +14,6 @@ import android.view.View;
 import android.view.ViewGroup;
 import androidx.constraintlayout.widget.Barrier;
 import androidx.constraintlayout.widget.ConstraintLayout;
-import com.google.ads.mediation.facebook.FacebookMediationAdapter;
 import com.owner.tapee.R;
 import java.io.IOException;
 import java.lang.reflect.InvocationTargetException;
@@ -51,8 +50,8 @@ public final class rm {
         sparseIntArray.append(58, 1);
         sparseIntArray.append(60, 91);
         sparseIntArray.append(59, 92);
-        sparseIntArray.append(FacebookMediationAdapter.ERROR_INVALID_SERVER_PARAMETERS, 6);
-        sparseIntArray.append(FacebookMediationAdapter.ERROR_BANNER_SIZE_MISMATCH, 7);
+        sparseIntArray.append(101, 6);
+        sparseIntArray.append(102, 7);
         sparseIntArray.append(70, 17);
         sparseIntArray.append(71, 18);
         sparseIntArray.append(72, 19);
@@ -62,12 +61,12 @@ public final class rm {
         sparseIntArray.append(88, 33);
         sparseIntArray.append(69, 10);
         sparseIntArray.append(68, 9);
-        sparseIntArray.append(FacebookMediationAdapter.ERROR_WRONG_NATIVE_TYPE, 13);
-        sparseIntArray.append(FacebookMediationAdapter.ERROR_CREATE_NATIVE_AD_FROM_BID_PAYLOAD, 16);
-        sparseIntArray.append(FacebookMediationAdapter.ERROR_NULL_CONTEXT, 14);
-        sparseIntArray.append(FacebookMediationAdapter.ERROR_FACEBOOK_INITIALIZATION, 11);
-        sparseIntArray.append(FacebookMediationAdapter.ERROR_MAPPING_NATIVE_ASSETS, 15);
-        sparseIntArray.append(FacebookMediationAdapter.ERROR_REQUIRES_UNIFIED_NATIVE_ADS, 12);
+        sparseIntArray.append(106, 13);
+        sparseIntArray.append(109, 16);
+        sparseIntArray.append(107, 14);
+        sparseIntArray.append(104, 11);
+        sparseIntArray.append(108, 15);
+        sparseIntArray.append(105, 12);
         sparseIntArray.append(95, 40);
         sparseIntArray.append(80, 39);
         sparseIntArray.append(79, 41);
@@ -121,7 +120,7 @@ public final class rm {
         sparseIntArray.append(112, 68);
         sparseIntArray.append(100, 69);
         sparseIntArray.append(77, 70);
-        sparseIntArray.append(FacebookMediationAdapter.ERROR_ADVIEW_CONSTRUCTOR_EXCEPTION, 97);
+        sparseIntArray.append(111, 97);
         sparseIntArray.append(32, 71);
         sparseIntArray.append(30, 72);
         sparseIntArray.append(31, 73);
@@ -190,9 +189,9 @@ public final class rm {
         sparseIntArray2.append(59, 62);
         sparseIntArray2.append(58, 63);
         sparseIntArray2.append(28, 64);
-        sparseIntArray2.append(FacebookMediationAdapter.ERROR_REQUIRES_UNIFIED_NATIVE_ADS, 65);
+        sparseIntArray2.append(105, 65);
         sparseIntArray2.append(34, 66);
-        sparseIntArray2.append(FacebookMediationAdapter.ERROR_WRONG_NATIVE_TYPE, 67);
+        sparseIntArray2.append(106, 67);
         sparseIntArray2.append(96, 79);
         sparseIntArray2.append(1, 38);
         sparseIntArray2.append(97, 98);
@@ -206,14 +205,14 @@ public final class rm {
         sparseIntArray2.append(29, 75);
         sparseIntArray2.append(98, 76);
         sparseIntArray2.append(74, 77);
-        sparseIntArray2.append(FacebookMediationAdapter.ERROR_NULL_CONTEXT, 78);
+        sparseIntArray2.append(107, 78);
         sparseIntArray2.append(55, 80);
         sparseIntArray2.append(54, 81);
         sparseIntArray2.append(100, 82);
-        sparseIntArray2.append(FacebookMediationAdapter.ERROR_FACEBOOK_INITIALIZATION, 83);
-        sparseIntArray2.append(FacebookMediationAdapter.ERROR_REQUIRES_ACTIVITY_CONTEXT, 84);
-        sparseIntArray2.append(FacebookMediationAdapter.ERROR_BANNER_SIZE_MISMATCH, 85);
-        sparseIntArray2.append(FacebookMediationAdapter.ERROR_INVALID_SERVER_PARAMETERS, 86);
+        sparseIntArray2.append(104, 83);
+        sparseIntArray2.append(103, 84);
+        sparseIntArray2.append(102, 85);
+        sparseIntArray2.append(101, 86);
         sparseIntArray2.append(94, 97);
     }
 
@@ -233,7 +232,7 @@ public final class rm {
                 i = 0;
             }
             if (i == 0) {
-                i = context.getResources().getIdentifier(trim, FacebookMediationAdapter.KEY_ID, context.getPackageName());
+                i = context.getResources().getIdentifier(trim, "id", context.getPackageName());
             }
             if (i == 0 && barrier.isInEditMode() && (barrier.getParent() instanceof ConstraintLayout) && (designInformation = ((ConstraintLayout) barrier.getParent()).getDesignInformation(0, trim)) != null && (designInformation instanceof Integer)) {
                 i = ((Integer) designInformation).intValue();

@@ -14,7 +14,6 @@ import com.google.protobuf.CodedOutputStream;
 import com.owner.tapee.MainActivity;
 import com.owner.tapee.R;
 import com.owner.tapee.TapeeApp;
-import com.unity3d.ads.gatewayclient.CommonGatewayClient;
 import java.util.Collections;
 import java.util.HashMap;
 import java.util.Iterator;
@@ -133,7 +132,7 @@ public final /* synthetic */ class o20 implements View.OnClickListener {
                     linearLayout.setPadding(linearLayout.getPaddingLeft(), linearLayout.getPaddingTop(), linearLayout.getPaddingRight(), (int) (8.0f * f3));
                     lv0 lv0Var = new lv0(d);
                     lv0Var.e("Camcorder title");
-                    int h = nv0.h(d, CommonGatewayClient.CODE_400, nv0.e(d));
+                    int h = nv0.h(d, 400, nv0.e(d));
                     nv0 nv0Var = new nv0(c, lv0Var.a, h, h);
                     lv0Var.a(linearLayout);
                     lv0Var.c("Cancel", new o4(nv0Var, 24), "Save", new p4(5, nv0Var, p4Var));

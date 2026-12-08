@@ -14,7 +14,6 @@ import android.util.Log;
 import android.view.View;
 import android.view.Window;
 import com.google.protobuf.DescriptorProtos;
-import com.unity3d.ads.core.data.datasource.AndroidDynamicDeviceInfoDataSource;
 import java.io.ByteArrayInputStream;
 import java.io.File;
 import java.io.FileInputStream;
@@ -504,7 +503,7 @@ public abstract class vs implements te1, hn1 {
     public static MappedByteBuffer W(Context context, Uri uri) {
         ParcelFileDescriptor openFileDescriptor;
         try {
-            openFileDescriptor = context.getContentResolver().openFileDescriptor(uri, AndroidDynamicDeviceInfoDataSource.DIRECTORY_MODE_READ, null);
+            openFileDescriptor = context.getContentResolver().openFileDescriptor(uri, "r", null);
         } catch (IOException unused) {
         }
         if (openFileDescriptor == null) {

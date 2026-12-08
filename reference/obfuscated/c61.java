@@ -1,6 +1,5 @@
 package defpackage;
 
-import com.unity3d.ads.core.domain.HandleInvocationsFromAdViewer;
 import java.util.List;
 import java.util.Map;
 
@@ -24,7 +23,7 @@ public final /* synthetic */ class c61 implements o80 {
         switch (i) {
             case 0:
                 giVar.getClass();
-                giVar.a(HandleInvocationsFromAdViewer.KEY_AD_TYPE, mb1.b, false);
+                giVar.a("adType", mb1.b, false);
                 giVar.a("value", ef0.M("kotlinx.serialization.Sealed<" + d61Var.a.c() + '>', e71.s, new a71[0], new c61(d61Var, 1)), false);
                 List list = d61Var.b;
                 list.getClass();

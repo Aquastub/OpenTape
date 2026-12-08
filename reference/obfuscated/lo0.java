@@ -2,7 +2,6 @@ package defpackage;
 
 import android.media.MediaCodec;
 import android.util.Log;
-import com.superwall.sdk.paywall.view.webview.messaging.PaywallMessageHandlerKt;
 import java.lang.ref.WeakReference;
 import java.nio.ByteBuffer;
 
@@ -92,10 +91,10 @@ public abstract class lo0 implements Runnable {
         if (!this.q || mediaCodec == null) {
             return;
         }
-        long j2 = PaywallMessageHandlerKt.TEMPLATE_OPEN_WAIT_MS;
+        long j2 = 1000L;
         if (byteBuffer == null || i2 <= 0) {
             while (this.q) {
-                int dequeueInputBuffer = mediaCodec.dequeueInputBuffer(PaywallMessageHandlerKt.TEMPLATE_OPEN_WAIT_MS);
+                int dequeueInputBuffer = mediaCodec.dequeueInputBuffer(1000L);
                 if (dequeueInputBuffer >= 0) {
                     ByteBuffer inputBuffer = mediaCodec.getInputBuffer(dequeueInputBuffer);
                     inputBuffer.clear();
@@ -132,7 +131,7 @@ public abstract class lo0 implements Runnable {
                 inputBuffer2.put(duplicate);
                 mediaCodec.queueInputBuffer(dequeueInputBuffer2, 0, min2, a > 0 ? (((i3 - position) * 1000000) / a) + j : j, 0);
                 i3 = i4;
-                j2 = PaywallMessageHandlerKt.TEMPLATE_OPEN_WAIT_MS;
+                j2 = 1000L;
             }
         }
     }

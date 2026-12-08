@@ -1,7 +1,6 @@
 package defpackage;
 
 import androidx.appcompat.widget.ActionMenuView;
-import com.google.ads.mediation.facebook.FacebookMediationAdapter;
 import com.google.android.datatransport.Event;
 import com.google.android.datatransport.Transport;
 import com.google.android.gms.internal.play_billing.zzc;
@@ -38,7 +37,7 @@ public class uk implements cq0 {
                 i2Var.i.dismiss();
             }
         }
-        mg1Var.b.onPanelClosed(FacebookMediationAdapter.ERROR_MAPPING_NATIVE_ASSETS, mp0Var);
+        mg1Var.b.onPanelClosed(108, mp0Var);
         this.p = false;
     }
 
@@ -173,7 +172,7 @@ public class uk implements cq0 {
 
     @Override // defpackage.cq0
     public boolean k(mp0 mp0Var) {
-        ((mg1) this.q).b.onMenuOpened(FacebookMediationAdapter.ERROR_MAPPING_NATIVE_ASSETS, mp0Var);
+        ((mg1) this.q).b.onMenuOpened(108, mp0Var);
         return true;
     }
 

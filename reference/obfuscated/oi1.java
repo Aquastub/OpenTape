@@ -17,7 +17,6 @@ import android.view.inputmethod.EditorInfo;
 import android.webkit.WebView;
 import androidx.work.impl.WorkDatabase;
 import androidx.work.impl.WorkDatabase_Impl;
-import com.google.ads.mediation.facebook.FacebookMediationAdapter;
 import com.google.firebase.FirebaseApp;
 import com.google.firebase.crashlytics.FirebaseCrashlytics;
 import com.google.firebase.crashlytics.internal.Logger;
@@ -26,8 +25,6 @@ import com.google.firebase.crashlytics.internal.concurrency.CrashlyticsWorkers;
 import com.google.firebase.crashlytics.internal.metadata.EventMetadata;
 import com.google.protobuf.DescriptorProtos;
 import com.sun.jna.Function;
-import com.unity3d.ads.metadata.MediationMetaData;
-import com.unity3d.services.core.device.MimeTypes;
 import java.lang.reflect.Field;
 import java.lang.reflect.InvocationHandler;
 import java.lang.reflect.InvocationTargetException;
@@ -311,7 +308,7 @@ public abstract class oi1 {
     }
 
     public static final List Q(Cursor cursor) {
-        int columnIndex = cursor.getColumnIndex(FacebookMediationAdapter.KEY_ID);
+        int columnIndex = cursor.getColumnIndex("id");
         int columnIndex2 = cursor.getColumnIndex("seq");
         int columnIndex3 = cursor.getColumnIndex("from");
         int columnIndex4 = cursor.getColumnIndex("to");
@@ -333,7 +330,7 @@ public abstract class oi1 {
         try {
             int columnIndex = q0.getColumnIndex("seqno");
             int columnIndex2 = q0.getColumnIndex("cid");
-            int columnIndex3 = q0.getColumnIndex(MediationMetaData.KEY_NAME);
+            int columnIndex3 = q0.getColumnIndex("name");
             int columnIndex4 = q0.getColumnIndex("desc");
             if (columnIndex != -1 && columnIndex2 != -1 && columnIndex3 != -1 && columnIndex4 != -1) {
                 TreeMap treeMap = new TreeMap();
@@ -965,7 +962,7 @@ public abstract class oi1 {
                 S = bitrateRange.clamp(Integer.valueOf(S)).intValue();
             }
         }
-        MediaFormat createVideoFormat = MediaFormat.createVideoFormat(MimeTypes.VIDEO_H264, d2, d3);
+        MediaFormat createVideoFormat = MediaFormat.createVideoFormat("video/avc", d2, d3);
         createVideoFormat.setInteger("color-format", 2130708361);
         createVideoFormat.setInteger("bitrate", S);
         createVideoFormat.setInteger("frame-rate", i4);

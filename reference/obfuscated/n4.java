@@ -8,12 +8,8 @@ import android.os.Build;
 import android.os.Bundle;
 import android.os.Parcelable;
 import android.util.Log;
-import android.view.View;
 import com.android.billingclient.api.AcknowledgePurchaseResponseListener;
 import com.android.billingclient.api.BillingResult;
-import com.android.billingclient.api.ConsumeResponseListener;
-import com.android.billingclient.api.ProductDetailsResponseListener;
-import com.android.billingclient.api.QueryProductDetailsResult;
 import com.google.android.datatransport.runtime.TransportContext;
 import com.google.android.datatransport.runtime.scheduling.jobscheduling.Uploader;
 import com.google.android.datatransport.runtime.scheduling.jobscheduling.WorkInitializer;
@@ -58,12 +54,6 @@ import com.google.firebase.sessions.api.FirebaseSessionsDependencies;
 import com.owner.tapee.Onboarding.OnboardingActivity;
 import com.owner.tapee.SettingsActivity;
 import com.owner.tapee.TapeeApp;
-import com.superwall.sdk.billing.BillingClientUseCase;
-import com.superwall.sdk.billing.ConsumePurchaseUseCase;
-import com.superwall.sdk.billing.QueryProductDetailsUseCase;
-import com.superwall.sdk.customercenter.CustomerCenterActivity;
-import com.superwall.sdk.paywall.view.PaywallView;
-import com.unity3d.ads.adplayer.AndroidWebViewContainer;
 import java.io.IOException;
 import java.util.ArrayList;
 import java.util.HashSet;
@@ -76,7 +66,7 @@ import java.util.concurrent.atomic.AtomicBoolean;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes2.dex */
-public final /* synthetic */ class n4 implements OnUserEarnedRewardListener, OnSuccessListener, bu0, AcknowledgePurchaseResponseListener, v1, SuccessContinuation, ConsumeResponseListener, Deferred.DeferredHandler, ComponentFactory, Continuation, rh, a3, ProductDetailsResponseListener, th, SynchronizationGuard.CriticalSection, vc1 {
+public final /* synthetic */ class n4 implements OnUserEarnedRewardListener, OnSuccessListener,  AcknowledgePurchaseResponseListener, v1, SuccessContinuation, Deferred.DeferredHandler, ComponentFactory, Continuation, rh, a3, th, SynchronizationGuard.CriticalSection, vc1 {
     public final /* synthetic */ int p;
     public final /* synthetic */ Object q;
 
@@ -439,39 +429,12 @@ public final /* synthetic */ class n4 implements OnUserEarnedRewardListener, OnS
                 }
                 break;
             default:
-                ((PaywallView) obj2).onCheckoutClosed$superwall_release(((Integer) obj).intValue());
                 break;
         }
     }
 
-    @Override // com.android.billingclient.api.ConsumeResponseListener
-    public void onConsumeResponse(BillingResult billingResult, String str) {
-        ConsumePurchaseUseCase.executeAsync$lambda$1$lambda$0((ConsumePurchaseUseCase) this.q, billingResult, str);
-    }
-
-    @Override // com.android.billingclient.api.ProductDetailsResponseListener
-    public void onProductDetailsResponse(BillingResult billingResult, QueryProductDetailsResult queryProductDetailsResult) {
-        BillingClientUseCase.processResult$default((QueryProductDetailsUseCase) this.q, billingResult, queryProductDetailsResult, null, null, 12, null);
-    }
-
     @Override // com.google.android.gms.tasks.OnSuccessListener
     public void onSuccess(Object obj) {
-        ((c) this.q).invoke(obj);
-    }
-
-    @Override // defpackage.bu0
-    public hq1 q(View view, hq1 hq1Var) {
-        hq1 applySafeAreaInsets$lambda$6;
-        hq1 buildLayout$lambda$7;
-        int i = this.p;
-        Object obj = this.q;
-        switch (i) {
-            case 2:
-                applySafeAreaInsets$lambda$6 = AndroidWebViewContainer.applySafeAreaInsets$lambda$6((AndroidWebViewContainer) obj, view, hq1Var);
-                return applySafeAreaInsets$lambda$6;
-            default:
-                buildLayout$lambda$7 = CustomerCenterActivity.buildLayout$lambda$7((CustomerCenterActivity) obj, view, hq1Var);
-                return buildLayout$lambda$7;
-        }
+        ((o80) this.q).invoke(obj);
     }
 }

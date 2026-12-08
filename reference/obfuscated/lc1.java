@@ -30,7 +30,7 @@ public final class lc1 {
         this.i = true;
         mc1.b.removeCallbacks(this.f);
         mc1.c = false;
-        Log.d("SuperwallManager", "Paywall " + this.a + " → " + str);
+        Log.d("PaywallManager", "Paywall " + this.a + " → " + str);
         Runnable runnable = this.e;
         if (runnable != null) {
             runnable.run();

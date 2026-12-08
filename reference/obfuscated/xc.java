@@ -16,8 +16,6 @@ import android.util.Xml;
 import android.view.View;
 import android.view.ViewGroup;
 import android.view.Window;
-import com.superwall.sdk.billing.BillingClientUseCaseKt;
-import com.unity3d.ads.gatewayclient.CommonGatewayClient;
 import java.io.BufferedReader;
 import java.io.ByteArrayInputStream;
 import java.io.ByteArrayOutputStream;
@@ -285,7 +283,7 @@ public abstract class xc {
         int resourceId = obtainAttributes.getResourceId(1, 0);
         int i6 = 3;
         int integer = obtainAttributes.getInteger(3, 1);
-        int integer2 = obtainAttributes.getInteger(4, UnityAdsConstants.RequestPolicy.RETRY_WAIT_BASE);
+        int integer2 = obtainAttributes.getInteger(4, 500);
         String string5 = obtainAttributes.getString(7);
         obtainAttributes.recycle();
         if (string == null || string2 == null) {
@@ -294,7 +292,7 @@ public abstract class xc {
                 if (xmlResourceParser.getEventType() == 2) {
                     if (xmlResourceParser.getName().equals("font")) {
                         TypedArray obtainAttributes2 = resources.obtainAttributes(Xml.asAttributeSet(xmlResourceParser), nz0.c);
-                        int i7 = obtainAttributes2.getInt(obtainAttributes2.hasValue(8) ? 8 : 1, CommonGatewayClient.CODE_400);
+                        int i7 = obtainAttributes2.getInt(obtainAttributes2.hasValue(8) ? 8 : 1, 400);
                         boolean z = 1 == obtainAttributes2.getInt(obtainAttributes2.hasValue(6) ? 6 : 2, 0);
                         int i8 = obtainAttributes2.hasValue(9) ? 9 : 3;
                         String string6 = obtainAttributes2.getString(obtainAttributes2.hasValue(7) ? 7 : 4);
@@ -1289,7 +1287,7 @@ public abstract class xc {
         }
         if (j7 != Long.MAX_VALUE && z2) {
             if (i4 != 0) {
-                long j8 = j3 + BillingClientUseCaseKt.RETRY_TIMER_MAX_TIME_MILLISECONDS;
+                long j8 = j3 + 18000000L;
                 if (j7 < j8) {
                     return j8;
                 }

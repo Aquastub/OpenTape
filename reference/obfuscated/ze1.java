@@ -2,7 +2,6 @@ package defpackage;
 
 import android.content.Context;
 import android.opengl.GLES20;
-import com.superwall.sdk.paywall.view.webview.messaging.PaywallMessageHandlerKt;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.HashSet;
@@ -500,9 +499,9 @@ public final class ze1 extends b30 {
         long j = this.B0;
         long j2 = currentTimeMillis - j;
         this.C0 = j2;
-        if (j2 > PaywallMessageHandlerKt.TEMPLATE_OPEN_WAIT_MS) {
-            this.B0 = j + PaywallMessageHandlerKt.TEMPLATE_OPEN_WAIT_MS;
-            this.C0 = j2 - PaywallMessageHandlerKt.TEMPLATE_OPEN_WAIT_MS;
+        if (j2 > 1000L) {
+            this.B0 = j + 1000L;
+            this.C0 = j2 - 1000L;
         }
         this.A0 = ((this.C0 + 1000) / 1000.0f) * 6.28318f * 0.55f;
         if (this.D0) {

@@ -31,7 +31,6 @@ import android.widget.FrameLayout;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 import com.owner.tapee.Controls.CamKey;
-import com.unity3d.ads.gatewayclient.CommonGatewayClient;
 import defpackage.b91;
 import defpackage.e31;
 import defpackage.fo;
@@ -382,7 +381,7 @@ public class ProCtaButton extends FrameLayout {
         yx0Var.c = fArr[0];
         yx0Var.d = fArr[1];
         yx0Var.e = 0.0f;
-        yx0Var.f = j + random.nextInt(CommonGatewayClient.CODE_400);
+        yx0Var.f = j + random.nextInt(400);
         yx0Var.g = random.nextInt(800) + 1400;
         yx0Var.h = (c(1.5f) * random.nextFloat()) + c(2.5f);
         yx0Var.i = random.nextFloat() * 45.0f;
