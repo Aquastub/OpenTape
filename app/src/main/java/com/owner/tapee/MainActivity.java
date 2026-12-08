@@ -1159,7 +1159,7 @@ public class MainActivity extends g7 implements hc, mv0 {
         this.L = i2;
         boolean z2 = i2 == 1;
         boolean z3 = i2 == 2;
-        ?? r6 = (z2 || z3) ? 1 : 0;
+        int r6 = (z2 || z3) ? 1 : 0;
         this.I.a(this.H);
         if (z2) {
             this.J.a(this.H);
@@ -1194,7 +1194,7 @@ public class MainActivity extends g7 implements hc, mv0 {
         ((QuarterTurnFrame) findViewById(R.id.amount_hint_frame)).setTurn(f);
         o00 o00Var = this.C0;
         ProCtaButton proCtaButton = o00Var.p;
-        o00Var.t = r6;
+        o00Var.t = r6 != 0;
         LinearLayout linearLayout = (LinearLayout) o00Var.m;
         linearLayout.setOrientation(r6);
         linearLayout.setGravity(r6 != 0 ? 1 : 16);

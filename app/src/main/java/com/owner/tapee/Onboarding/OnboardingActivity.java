@@ -623,7 +623,6 @@ public class OnboardingActivity extends g7 {
         int color = getColor(com.owner.tapee.R.color.onboardingPermInk);
         ArrayList arrayList = this.F;
         int size = arrayList.size();
-        ?? r5 = 0;
         int i2 = 0;
         while (i2 < size) {
             Object obj = arrayList.get(i2);
@@ -632,9 +631,9 @@ public class OnboardingActivity extends g7 {
             String str = wu0Var.a;
             String str2 = wu0Var.b;
             ImageView imageView = wu0Var.c;
-            boolean z2 = kr1.k(this, str) == 0 ? true : r5;
-            boolean z3 = (z2 || !this.G.contains(str)) ? r5 : true;
-            boolean z4 = (z2 || !this.H.contains(str)) ? r5 : true;
+            boolean z2 = kr1.k(this, str) == 0 ? true : false;
+            boolean z3 = (z2 || !this.G.contains(str)) ? false : true;
+            boolean z4 = (z2 || !this.H.contains(str)) ? false : true;
             imageView.setActivated(z2);
             imageView.setSelected(z3);
             imageView.setImageTintList(ColorStateList.valueOf(z2 ? color : z3 ? -19533 : -1));
@@ -642,7 +641,7 @@ public class OnboardingActivity extends g7 {
             if (imageView.getTranslationZ() != f) {
                 Property property = View.TRANSLATION_Z;
                 float[] fArr = new float[1];
-                fArr[r5] = f;
+                fArr[0] = f;
                 i = i3;
                 ObjectAnimator.ofFloat(imageView, (Property<ImageView, Float>) property, fArr).setDuration(280L).start();
             } else {
@@ -651,7 +650,7 @@ public class OnboardingActivity extends g7 {
             StringBuilder w = ev.w(Character.toUpperCase(str2.charAt(0)) + str2.substring(1), ", ");
             w.append(z2 ? "allowed" : z4 ? "blocked, opens Settings" : "tap to allow");
             imageView.setContentDescription(w.toString());
-            if (set != 0) {
+            if (set != null) {
                 if (z2 && !wu0Var.d) {
                     q(imageView);
                     imageView.performHapticFeedback(Build.VERSION.SDK_INT >= 30 ? 16 : 1);
@@ -662,13 +661,11 @@ public class OnboardingActivity extends g7 {
                     z = false;
                     imageView.animate().translationX(-f2).setDuration(50L).setInterpolator(new DecelerateInterpolator()).withEndAction(new ru0(imageView, f2, 0)).start();
                     wu0Var.d = z2;
-                    r5 = z;
                     i2 = i;
                 }
             }
             z = false;
             wu0Var.d = z2;
-            r5 = z;
             i2 = i;
         }
     }
