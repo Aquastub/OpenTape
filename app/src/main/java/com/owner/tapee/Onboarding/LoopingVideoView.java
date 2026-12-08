@@ -10,7 +10,6 @@ import android.util.Log;
 import android.view.Surface;
 import android.view.TextureView;
 import com.owner.tapee.Onboarding.LoopingVideoView;
-import com.unity3d.services.UnityAdsConstants;
 import defpackage.km0;
 import defpackage.mm0;
 
@@ -81,7 +80,7 @@ public class LoopingVideoView extends TextureView implements TextureView.Surface
             mediaPlayer.setDataSource(getContext(), Uri.parse("android.resource://" + getContext().getPackageName() + "/" + this.p));
             mediaPlayer.setSurface(this.s);
             mediaPlayer.setLooping(true);
-            mediaPlayer.setVolume(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+            mediaPlayer.setVolume(0.0f, 0.0f);
             mediaPlayer.setOnVideoSizeChangedListener(new MediaPlayer.OnVideoSizeChangedListener() { // from class: jm0
                 @Override // android.media.MediaPlayer.OnVideoSizeChangedListener
                 public final void onVideoSizeChanged(MediaPlayer mediaPlayer2, int i, int i2) {

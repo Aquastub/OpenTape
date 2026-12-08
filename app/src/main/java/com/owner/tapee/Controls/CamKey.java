@@ -11,7 +11,6 @@ import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 import com.owner.tapee.R;
-import com.unity3d.services.UnityAdsConstants;
 import defpackage.e31;
 import defpackage.mi;
 import defpackage.rz0;
@@ -85,7 +84,7 @@ public class CamKey extends LinearLayout {
         textView.setLetterSpacing(0.08f);
         textView.setTextColor(-1381648);
         float f = context.getResources().getDisplayMetrics().density;
-        textView.setShadowLayer(0.5f * f, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, f, -16777216);
+        textView.setShadowLayer(0.5f * f, 0.0f, f, -16777216);
         textView.setIncludeFontPadding(false);
         textView.setImportantForAccessibility(2);
         LinearLayout.LayoutParams layoutParams = new LinearLayout.LayoutParams(-2, -2);

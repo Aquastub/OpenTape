@@ -14,7 +14,6 @@ import android.view.animation.DecelerateInterpolator;
 import android.view.animation.LinearInterpolator;
 import android.widget.Button;
 import com.owner.tapee.R;
-import com.unity3d.services.UnityAdsConstants;
 import defpackage.fo;
 import defpackage.fv0;
 
@@ -84,14 +83,14 @@ public class OptionsTab extends View {
     }
 
     public final void a() {
-        if (!isAttachedToWindow() || !isShown() || !isEnabled() || this.B || Settings.Global.getFloat(getContext().getContentResolver(), "animator_duration_scale", 1.0f) <= UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+        if (!isAttachedToWindow() || !isShown() || !isEnabled() || this.B || Settings.Global.getFloat(getContext().getContentResolver(), "animator_duration_scale", 1.0f) <= 0.0f) {
             ValueAnimator valueAnimator = this.G;
             if (valueAnimator != null) {
                 valueAnimator.cancel();
                 this.G = null;
             }
-            if (this.E != UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
-                this.E = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+            if (this.E != 0.0f) {
+                this.E = 0.0f;
                 invalidate();
                 return;
             }
@@ -100,7 +99,7 @@ public class OptionsTab extends View {
         if (this.G != null) {
             return;
         }
-        ValueAnimator ofFloat = ValueAnimator.ofFloat(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 1.0f);
+        ValueAnimator ofFloat = ValueAnimator.ofFloat(0.0f, 1.0f);
         this.G = ofFloat;
         ofFloat.setDuration(1600L);
         this.G.setRepeatCount(-1);
@@ -127,8 +126,8 @@ public class OptionsTab extends View {
             valueAnimator.cancel();
             this.G = null;
         }
-        if (this.E != UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
-            this.E = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        if (this.E != 0.0f) {
+            this.E = 0.0f;
             invalidate();
         }
         ValueAnimator valueAnimator2 = this.F;
@@ -149,9 +148,9 @@ public class OptionsTab extends View {
         RectF rectF = this.y;
         rectF.set(max, f2, width - max, (height - f2) - f3);
         float min = Math.min(rectF.width(), rectF.height()) / 2.0f;
-        rectF.offset(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, f3);
+        rectF.offset(0.0f, f3);
         canvas.drawRoundRect(rectF, min, min, this.s);
-        rectF.offset(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, -f3);
+        rectF.offset(0.0f, -f3);
         canvas.drawRoundRect(rectF, min, min, this.q);
         canvas.drawRoundRect(rectF, min, min, this.r);
         float centerX = rectF.centerX();
@@ -186,7 +185,7 @@ public class OptionsTab extends View {
         path.reset();
         float f13 = 0.7f * f10;
         path.moveTo(f13, -f11);
-        path.lineTo(-f10, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+        path.lineTo(-f10, 0.0f);
         path.lineTo(f13, f11);
         canvas.drawPath(path, this.u);
         canvas.restore();
@@ -229,7 +228,7 @@ public class OptionsTab extends View {
         if (valueAnimator != null) {
             valueAnimator.cancel();
         }
-        ValueAnimator ofFloat = ValueAnimator.ofFloat(this.D, z ? 1.0f : UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+        ValueAnimator ofFloat = ValueAnimator.ofFloat(this.D, z ? 1.0f : 0.0f);
         this.F = ofFloat;
         ofFloat.setDuration(220L);
         this.F.setInterpolator(new DecelerateInterpolator(1.6f));

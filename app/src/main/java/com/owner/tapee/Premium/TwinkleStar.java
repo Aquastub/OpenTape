@@ -9,7 +9,6 @@ import android.graphics.RadialGradient;
 import android.graphics.Shader;
 import android.util.AttributeSet;
 import android.view.View;
-import com.unity3d.services.UnityAdsConstants;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes2.dex */
@@ -35,16 +34,16 @@ public class TwinkleStar extends View {
         setImportantForAccessibility(2);
         this.t = getResources().getDisplayMetrics().density * 9.0f;
         b(path);
-        setAlpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+        setAlpha(0.0f);
     }
 
     public static void b(Path path) {
         path.reset();
-        path.moveTo(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, -1.0f);
-        path.quadTo(0.13f, -0.13f, 1.0f, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
-        path.quadTo(0.13f, 0.13f, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 1.0f);
-        path.quadTo(-0.13f, 0.13f, -1.0f, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
-        path.quadTo(-0.13f, -0.13f, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, -1.0f);
+        path.moveTo(0.0f, -1.0f);
+        path.quadTo(0.13f, -0.13f, 1.0f, 0.0f);
+        path.quadTo(0.13f, 0.13f, 0.0f, 1.0f);
+        path.quadTo(-0.13f, 0.13f, -1.0f, 0.0f);
+        path.quadTo(-0.13f, -0.13f, 0.0f, -1.0f);
         path.close();
     }
 
@@ -52,7 +51,7 @@ public class TwinkleStar extends View {
         canvas.save();
         float f2 = 1.9f * f;
         canvas.scale(f2, f2);
-        canvas.drawCircle(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 1.0f, paint);
+        canvas.drawCircle(0.0f, 0.0f, 1.0f, paint);
         canvas.restore();
         canvas.save();
         canvas.scale(f, f);
@@ -62,7 +61,7 @@ public class TwinkleStar extends View {
 
     public static Paint d() {
         Paint paint = new Paint(1);
-        paint.setShader(new RadialGradient(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 1.0f, new int[]{-1711276033, 16777215}, (float[]) null, Shader.TileMode.CLAMP));
+        paint.setShader(new RadialGradient(0.0f, 0.0f, 1.0f, new int[]{-1711276033, 16777215}, (float[]) null, Shader.TileMode.CLAMP));
         return paint;
     }
 
@@ -94,7 +93,7 @@ public class TwinkleStar extends View {
     }
 
     public final void a(long j) {
-        float width = ((View) getParent()) != null ? r0.getWidth() : UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        float width = ((View) getParent()) != null ? r0.getWidth() : 0.0f;
         float[] fArr = this.s;
         e(j, fArr);
         setTranslationX(width * fArr[0]);
@@ -111,7 +110,7 @@ public class TwinkleStar extends View {
             valueAnimator.cancel();
             this.u = null;
         }
-        setAlpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+        setAlpha(0.0f);
         super.onDetachedFromWindow();
     }
 
@@ -137,6 +136,6 @@ public class TwinkleStar extends View {
             valueAnimator.cancel();
             this.u = null;
         }
-        setAlpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+        setAlpha(0.0f);
     }
 }

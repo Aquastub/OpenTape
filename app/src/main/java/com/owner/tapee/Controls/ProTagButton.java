@@ -12,7 +12,6 @@ import android.widget.Button;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 import com.owner.tapee.R;
-import com.unity3d.services.UnityAdsConstants;
 import defpackage.b91;
 import defpackage.e31;
 import defpackage.m9;
@@ -40,7 +39,7 @@ public class ProTagButton extends m9 {
         int ceil = (int) Math.ceil(r2.e * 1.9f);
         this.z = ceil;
         float f2 = getResources().getConfiguration().fontScale;
-        if (f2 > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+        if (f2 > 0.0f) {
             setTextSize(0, CamKey.d(context, getTextSize() / (f2 * f)));
         }
         paint.setTypeface(e31.a(context, R.font.montserrat_w700));
@@ -48,7 +47,7 @@ public class ProTagButton extends m9 {
         paint.setTextAlign(Paint.Align.CENTER);
         paint.setLetterSpacing(0.02f);
         paint.setColor(-1381648);
-        paint.setShadowLayer(0.5f * f, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, f, -16777216);
+        paint.setShadowLayer(0.5f * f, 0.0f, f, -16777216);
         int round = Math.round(66.0f * f);
         TextView c = CamKey.c(context);
         c.setText("SWITCH");

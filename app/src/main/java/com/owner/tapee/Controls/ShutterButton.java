@@ -13,7 +13,6 @@ import android.graphics.drawable.LayerDrawable;
 import android.util.AttributeSet;
 import android.view.View;
 import android.view.animation.DecelerateInterpolator;
-import com.unity3d.services.UnityAdsConstants;
 import defpackage.us1;
 import defpackage.wb;
 
@@ -55,7 +54,7 @@ public class ShutterButton extends View {
     }
 
     public final RadialGradient a(float f, int[] iArr) {
-        RadialGradient radialGradient = new RadialGradient(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 1.0f, iArr, new float[]{UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 0.55f, 1.0f}, Shader.TileMode.CLAMP);
+        RadialGradient radialGradient = new RadialGradient(0.0f, 0.0f, 1.0f, iArr, new float[]{0.0f, 0.55f, 1.0f}, Shader.TileMode.CLAMP);
         Matrix matrix = new Matrix();
         matrix.setScale(1.1f * f, 0.95f * f);
         matrix.postTranslate(this.z, (f * 0.2f) + (this.A - (f / 2.0f)));
@@ -158,7 +157,7 @@ public class ShutterButton extends View {
             return;
         }
         this.u = i;
-        float f = i == 1 ? 1.0f : UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        float f = i == 1 ? 1.0f : 0.0f;
         boolean z = (i2 == 0 || i2 == 1) && (i == 0 || i == 1) && isAttachedToWindow();
         ValueAnimator valueAnimator = this.w;
         if (valueAnimator != null) {

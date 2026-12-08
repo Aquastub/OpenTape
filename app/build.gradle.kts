@@ -3,6 +3,9 @@ plugins { id("com.android.application") }
 android {
     namespace = "com.owner.tapee"
     compileSdk = 37
+    sourceSets {
+        getByName("main").java.srcDir("../reference/obfuscated")
+    }
     defaultConfig {
         applicationId = "com.owner.tapee"
         minSdk = 24
@@ -25,5 +28,10 @@ dependencies {
     implementation("com.google.android.gms:play-services-ads:25.5.0")
     implementation("com.google.android.ump:user-messaging-platform:4.0.0")
     implementation("com.google.android.play:review:2.0.2")
-    // Still missing: Superwall, Unity Ads, Facebook Audience Network and others.
+    implementation("com.google.firebase:firebase-analytics:24.0.0")
+    implementation("com.superwall.sdk:superwall-android:2.10.2")
+    implementation("com.unity3d.ads:unity-ads:4.22.0")
+    implementation("com.github.javiersantos:PiracyChecker:1.2.8")
+    // EZFilter is still required for SurfaceFitView; its exact artifact coordinate
+    // could not be verified from the recovered project metadata.
 }

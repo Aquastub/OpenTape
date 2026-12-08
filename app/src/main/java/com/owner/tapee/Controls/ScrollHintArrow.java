@@ -13,10 +13,7 @@ import android.view.ViewParent;
 import android.view.ViewTreeObserver;
 import android.view.animation.LinearInterpolator;
 import com.owner.tapee.Controls.ScrollHintArrow;
-import com.unity3d.services.UnityAdsConstants;
 import defpackage.wb;
-import defpackage.x51;
-import defpackage.y51;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes2.dex */
@@ -28,8 +25,8 @@ public class ScrollHintArrow extends View {
     public boolean s;
     public float t;
     public ValueAnimator u;
-    public final x51 v;
-    public final y51 w;
+    public final ViewTreeObserver.OnScrollChangedListener v;
+    public final ViewTreeObserver.OnGlobalLayoutListener w;
 
     /* JADX WARN: Type inference failed for: r3v3, types: [x51] */
     /* JADX WARN: Type inference failed for: r3v4, types: [y51] */
@@ -62,7 +59,7 @@ public class ScrollHintArrow extends View {
         paint.setStrokeCap(Paint.Cap.ROUND);
         paint.setStrokeJoin(Paint.Join.ROUND);
         paint.setColor(-854792);
-        setAlpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+        setAlpha(0.0f);
     }
 
     public final void a() {
@@ -89,19 +86,19 @@ public class ScrollHintArrow extends View {
         }
         this.s = z;
         animate().cancel();
-        animate().alpha(z ? 1.0f : UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT).setDuration(160L).start();
+        animate().alpha(z ? 1.0f : 0.0f).setDuration(160L).start();
         b();
     }
 
     public final void b() {
-        if (!this.s || !isAttachedToWindow() || !isShown() || Settings.Global.getFloat(getContext().getContentResolver(), "animator_duration_scale", 1.0f) <= UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+        if (!this.s || !isAttachedToWindow() || !isShown() || Settings.Global.getFloat(getContext().getContentResolver(), "animator_duration_scale", 1.0f) <= 0.0f) {
             ValueAnimator valueAnimator = this.u;
             if (valueAnimator != null) {
                 valueAnimator.cancel();
                 this.u = null;
             }
-            if (this.t != UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
-                this.t = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+            if (this.t != 0.0f) {
+                this.t = 0.0f;
                 invalidate();
                 return;
             }
@@ -110,7 +107,7 @@ public class ScrollHintArrow extends View {
         if (this.u != null) {
             return;
         }
-        ValueAnimator ofFloat = ValueAnimator.ofFloat(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 1.0f);
+        ValueAnimator ofFloat = ValueAnimator.ofFloat(0.0f, 1.0f);
         this.u = ofFloat;
         ofFloat.setDuration(1600L);
         this.u.setRepeatCount(-1);
@@ -138,8 +135,8 @@ public class ScrollHintArrow extends View {
             valueAnimator.cancel();
             this.u = null;
         }
-        if (this.t != UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
-            this.t = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        if (this.t != 0.0f) {
+            this.t = 0.0f;
             invalidate();
         }
         animate().cancel();
@@ -154,7 +151,7 @@ public class ScrollHintArrow extends View {
         float width = getWidth() / 2.0f;
         float height = (getHeight() / 2.0f) - ((f * 3.0f) / 2.0f);
         float f4 = this.t;
-        float cos = (f * 3.0f * ((float) (0.5d - (Math.cos((f4 < 0.28f ? f4 / 0.28f : f4 < 0.55f ? 1.0f - ((f4 - 0.28f) / 0.27f) : UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) * 3.141592653589793d) * 0.5d)))) + height;
+        float cos = (f * 3.0f * ((float) (0.5d - (Math.cos((f4 < 0.28f ? f4 / 0.28f : f4 < 0.55f ? 1.0f - ((f4 - 0.28f) / 0.27f) : 0.0f) * 3.141592653589793d) * 0.5d)))) + height;
         Path path = this.r;
         path.reset();
         float f5 = cos - (0.7f * f2);

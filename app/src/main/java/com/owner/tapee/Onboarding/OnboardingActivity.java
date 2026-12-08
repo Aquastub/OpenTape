@@ -26,11 +26,9 @@ import android.view.View;
 import android.view.animation.DecelerateInterpolator;
 import android.widget.ImageView;
 import android.widget.TextView;
-import com.google.android.gms.internal.ads.zzbtp;
 import com.owner.tapee.MainActivity;
 import com.owner.tapee.Onboarding.OnboardingActivity;
 import com.owner.tapee.TapeeApp;
-import com.unity3d.services.UnityAdsConstants;
 import defpackage.a5;
 import defpackage.d3;
 import defpackage.e3;
@@ -109,7 +107,6 @@ public class OnboardingActivity extends g7 {
 
     public static void p(Activity activity) {
         try {
-            zzbtp zzbtpVar = z4.a;
             z4.o = SystemClock.elapsedRealtime();
             activity.startActivity(new Intent("android.settings.APPLICATION_DETAILS_SETTINGS", Uri.fromParts("package", activity.getPackageName(), null)));
         } catch (Exception e) {
@@ -131,7 +128,7 @@ public class OnboardingActivity extends g7 {
     public static void v(LoopingVideoView loopingVideoView, boolean z) {
         int i;
         if (!z || (i = loopingVideoView.p) == 0) {
-            loopingVideoView.animate().alpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT).setDuration(280L).withEndAction(new o4(loopingVideoView, 21)).start();
+            loopingVideoView.animate().alpha(0.0f).setDuration(280L).withEndAction(new o4(loopingVideoView, 21)).start();
             return;
         }
         loopingVideoView.q = true;
@@ -234,7 +231,7 @@ public class OnboardingActivity extends g7 {
         boolean isEmpty = arrayList.isEmpty();
         TextView textView = this.C;
         if (isEmpty) {
-            textView.animate().alpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT).setDuration(120L).withEndAction(new qu0(this, 1)).start();
+            textView.animate().alpha(0.0f).setDuration(120L).withEndAction(new qu0(this, 1)).start();
             return;
         }
         textView.setText("Open settings");
@@ -266,8 +263,8 @@ public class OnboardingActivity extends g7 {
 
     public final void k() {
         float f = this.K;
-        float f2 = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
-        if (f == UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+        float f2 = 0.0f;
+        if (f == 0.0f) {
             this.K = this.z.getTextSize();
         }
         View view = (View) this.z.getParent();
@@ -398,20 +395,20 @@ public class OnboardingActivity extends g7 {
         Shape R = us1.R(f);
         RoundRectShape R2 = us1.R(f - ((getResources().getDisplayMetrics().density * 1.2f) / 2.0f));
         float f2 = getResources().getDisplayMetrics().density * 1.2f;
-        ShapeDrawable i0 = us1.i0(R, new int[]{-14003, -739520, -1861090}, new float[]{UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 0.55f, 1.0f});
+        ShapeDrawable i0 = us1.i0(R, new int[]{-14003, -739520, -1861090}, new float[]{0.0f, 0.55f, 1.0f});
         try {
             shape = R.clone();
         } catch (CloneNotSupportedException unused) {
             shape = R;
         }
         int i5 = 2;
-        ShapeDrawable i02 = us1.i0(shape, new int[]{1392508927, 0}, new float[]{UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 0.5f});
+        ShapeDrawable i02 = us1.i0(shape, new int[]{1392508927, 0}, new float[]{0.0f, 0.5f});
         try {
             R = R.clone();
         } catch (CloneNotSupportedException unused2) {
         }
         ShapeDrawable i03 = us1.i0(R, new int[]{0, 947406336}, new float[]{0.6f, 1.0f});
-        ShapeDrawable i04 = us1.i0(R2, new int[]{-1711276033, 0, 0, 1081624064}, new float[]{UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 0.4f, 0.7f, 1.0f});
+        ShapeDrawable i04 = us1.i0(R2, new int[]{-1711276033, 0, 0, 1081624064}, new float[]{0.0f, 0.4f, 0.7f, 1.0f});
         i04.getPaint().setStyle(Paint.Style.STROKE);
         i04.getPaint().setStrokeWidth(f2);
         LayerDrawable layerDrawable = new LayerDrawable(new Drawable[]{i0, i02, i03, i04});
@@ -435,7 +432,7 @@ public class OnboardingActivity extends g7 {
         qu0 qu0Var3 = new qu0(this, 6);
         loopingVideoView3.p = identifier3;
         loopingVideoView3.t = qu0Var3;
-        this.v.setCornerRadiusDp(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+        this.v.setCornerRadiusDp(0.0f);
         if (this.t.p == 0) {
             final int identifier4 = getResources().getIdentifier("onb_before", "drawable", getPackageName());
             final int identifier5 = getResources().getIdentifier("onb_after", "drawable", getPackageName());
@@ -637,7 +634,7 @@ public class OnboardingActivity extends g7 {
             imageView.setActivated(z2);
             imageView.setSelected(z3);
             imageView.setImageTintList(ColorStateList.valueOf(z2 ? color : z3 ? -19533 : -1));
-            float f = z2 ? 10.0f * getResources().getDisplayMetrics().density : UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+            float f = z2 ? 10.0f * getResources().getDisplayMetrics().density : 0.0f;
             if (imageView.getTranslationZ() != f) {
                 Property property = View.TRANSLATION_Z;
                 float[] fArr = new float[1];
@@ -657,7 +654,7 @@ public class OnboardingActivity extends g7 {
                 } else if (!z2 && set.contains(str)) {
                     float f2 = 6.0f * getResources().getDisplayMetrics().density;
                     imageView.animate().cancel();
-                    imageView.setTranslationX(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+                    imageView.setTranslationX(0.0f);
                     z = false;
                     imageView.animate().translationX(-f2).setDuration(50L).setInterpolator(new DecelerateInterpolator()).withEndAction(new ru0(imageView, f2, 0)).start();
                     wu0Var.d = z2;
@@ -690,9 +687,9 @@ public class OnboardingActivity extends g7 {
         final float f = 14.0f * getResources().getDisplayMetrics().density;
         this.y.animate().cancel();
         float f2 = -f;
-        this.y.animate().alpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT).translationX(f2).setDuration(140L).start();
+        this.y.animate().alpha(0.0f).translationX(f2).setDuration(140L).start();
         this.x.animate().cancel();
-        this.x.animate().alpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT).translationX(f2).setDuration(140L).withEndAction(new Runnable() { // from class: su0
+        this.x.animate().alpha(0.0f).translationX(f2).setDuration(140L).withEndAction(new Runnable() { // from class: su0
             @Override // java.lang.Runnable
             public final void run() {
                 int i2 = OnboardingActivity.L;
@@ -702,7 +699,7 @@ public class OnboardingActivity extends g7 {
                 for (int i3 = 0; i3 < 2; i3++) {
                     View view = viewArr[i3];
                     view.setTranslationX(f);
-                    view.animate().alpha(1.0f).translationX(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT).setDuration(280L).setInterpolator(new DecelerateInterpolator()).start();
+                    view.animate().alpha(1.0f).translationX(0.0f).setDuration(280L).setInterpolator(new DecelerateInterpolator()).start();
                 }
             }
         }).start();
@@ -717,7 +714,7 @@ public class OnboardingActivity extends g7 {
         if (vu0Var != vu0Var2 || !this.w) {
             if (this.v.getVisibility() == 0) {
                 this.v.f();
-                this.v.animate().alpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT).setDuration(280L).withEndAction(new qu0(this, 0)).start();
+                this.v.animate().alpha(0.0f).setDuration(280L).withEndAction(new qu0(this, 0)).start();
                 return;
             }
             return;

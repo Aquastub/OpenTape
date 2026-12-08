@@ -12,7 +12,6 @@ import android.view.View;
 import android.view.ViewConfiguration;
 import android.view.accessibility.AccessibilityNodeInfo;
 import android.widget.SeekBar;
-import com.unity3d.services.UnityAdsConstants;
 import defpackage.ki1;
 import defpackage.x20;
 
@@ -72,7 +71,7 @@ public class TweakSlider extends View {
     }
 
     public static float b(float f) {
-        return Math.round(Math.max(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, Math.min(1.0f, f)) * 100.0f) / 100.0f;
+        return Math.round(Math.max(0.0f, Math.min(1.0f, f)) * 100.0f) / 100.0f;
     }
 
     private void setThumbScale(float f) {
@@ -118,8 +117,8 @@ public class TweakSlider extends View {
             return;
         }
         float f5 = this.D;
-        if (f5 >= UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
-            if ((b - f5) * (f4 - f5) < UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT || b == f5) {
+        if (f5 >= 0.0f) {
+            if ((b - f5) * (f4 - f5) < 0.0f || b == f5) {
                 performHapticFeedback(4);
             }
         }
@@ -181,7 +180,7 @@ public class TweakSlider extends View {
             canvas.drawRoundRect(rectF, f8, f8, paint);
         }
         float f11 = this.D;
-        if (f11 >= UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+        if (f11 >= 0.0f) {
             float f12 = (f4 * f11) + f2;
             float f13 = (getResources().getDisplayMetrics().density * 2.5f) + f3;
             paint.setColor(1946157055);
@@ -203,9 +202,9 @@ public class TweakSlider extends View {
     @Override // android.view.View
     public final void onInitializeAccessibilityNodeInfo(AccessibilityNodeInfo accessibilityNodeInfo) {
         super.onInitializeAccessibilityNodeInfo(accessibilityNodeInfo);
-        accessibilityNodeInfo.setRangeInfo(AccessibilityNodeInfo.RangeInfo.obtain(2, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 100.0f, this.C * 100.0f));
+        accessibilityNodeInfo.setRangeInfo(AccessibilityNodeInfo.RangeInfo.obtain(2, 0.0f, 100.0f, this.C * 100.0f));
         if (isEnabled()) {
-            if (this.C > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+            if (this.C > 0.0f) {
                 accessibilityNodeInfo.addAction(AccessibilityNodeInfo.AccessibilityAction.ACTION_SCROLL_BACKWARD);
             }
             if (this.C < 1.0f) {
@@ -351,7 +350,7 @@ public class TweakSlider extends View {
     }
 
     public void setDefaultFraction(float f) {
-        this.D = f < UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT ? -1.0f : b(f);
+        this.D = f < 0.0f ? -1.0f : b(f);
         invalidate();
     }
 

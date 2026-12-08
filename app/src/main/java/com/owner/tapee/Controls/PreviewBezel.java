@@ -9,7 +9,6 @@ import android.graphics.RectF;
 import android.graphics.drawable.LayerDrawable;
 import android.util.AttributeSet;
 import android.view.View;
-import com.unity3d.services.UnityAdsConstants;
 import defpackage.us1;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
@@ -56,6 +55,6 @@ public class PreviewBezel extends View {
         int i5 = (int) this.s;
         int i6 = -i5;
         P.setBounds(i6, i6, i + i5, i5 + i2);
-        this.q.set(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, i, i2);
+        this.q.set(0.0f, 0.0f, i, i2);
     }
 }

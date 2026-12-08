@@ -14,7 +14,6 @@ import com.google.android.gms.ads.initialization.InitializationStatus;
 import com.google.android.gms.ads.initialization.OnInitializationCompleteListener;
 import com.google.android.gms.ads.interstitial.InterstitialAd;
 import com.google.android.gms.ads.rewarded.RewardedAd;
-import com.google.android.gms.internal.ads.zzbtp;
 import com.google.android.gms.internal.consent_sdk.zza;
 import com.google.android.gms.internal.consent_sdk.zzj;
 import com.google.android.ump.ConsentRequestParameters;
@@ -27,7 +26,7 @@ import java.util.concurrent.atomic.AtomicBoolean;
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes2.dex */
 public abstract class z4 {
-    public static zzbtp a;
+    public static Object a;
     public static RewardedAd b;
     public static boolean c;
     public static boolean d;

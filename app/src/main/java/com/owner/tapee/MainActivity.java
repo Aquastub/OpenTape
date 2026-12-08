@@ -37,11 +37,9 @@ import androidx.constraintlayout.widget.ConstraintLayout;
 import androidx.recyclerview.widget.GridLayoutManager;
 import androidx.recyclerview.widget.LinearLayoutManager;
 import androidx.recyclerview.widget.RecyclerView;
-import androidx.recyclerview.widget.e;
 import cn.ezandroid.lib.ezfilter.core.environment.SurfaceFitView;
 import com.github.javiersantos.piracychecker.PiracyChecker;
 import com.github.javiersantos.piracychecker.PiracyCheckerDialog;
-import com.google.android.gms.internal.ads.zzbtp;
 import com.owner.tapee.Controls.AmountHintView;
 import com.owner.tapee.Controls.CamKey;
 import com.owner.tapee.Controls.ModeSwitch;
@@ -53,7 +51,6 @@ import com.owner.tapee.MainActivity;
 import com.owner.tapee.Onboarding.OnboardingActivity;
 import com.owner.tapee.Premium.ProCtaButton;
 import com.owner.tapee.Premium.TwinkleStar;
-import com.unity3d.services.UnityAdsConstants;
 import defpackage.a30;
 import defpackage.ab;
 import defpackage.af;
@@ -348,7 +345,7 @@ public class MainActivity extends g7 implements hc, mv0 {
 
     public static int w(float f, float f2) {
         float f3 = f2 * 0.95f;
-        if (f <= UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+        if (f <= 0.0f) {
             return 100;
         }
         if (f >= f3) {
@@ -378,7 +375,6 @@ public class MainActivity extends g7 implements hc, mv0 {
         a0();
         ((SharedPreferences) TapeeApp.v.q).edit().putBoolean("instaunlock", true).apply();
         TapeeApp.u.b(null, "follow_instagram");
-        zzbtp zzbtpVar = z4.a;
         z4.o = SystemClock.elapsedRealtime();
         Intent intent = new Intent("android.intent.action.VIEW", Uri.parse("https://www.instagram.com/glitchee.android/"));
         intent.setPackage("com.instagram.android");
@@ -436,7 +432,7 @@ public class MainActivity extends g7 implements hc, mv0 {
         if (z) {
             amountHintView2.setVisibility(8);
         } else {
-            amountHintView2.animate().alpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT).setDuration(160L).withEndAction(new bf(this, 24));
+            amountHintView2.animate().alpha(0.0f).setDuration(160L).withEndAction(new bf(this, 24));
         }
     }
 
@@ -499,11 +495,11 @@ public class MainActivity extends g7 implements hc, mv0 {
             this.O1 = false;
             this.P1 = false;
             this.T.animate().cancel();
-            this.T.animate().alpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT).setDuration(180L).withEndAction(new bf(this, 28));
+            this.T.animate().alpha(0.0f).setDuration(180L).withEndAction(new bf(this, 28));
             if (z) {
                 View[] viewArr = {this.O, this.M};
                 for (int i = 0; i < 2; i++) {
-                    viewArr[i].animate().translationX(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT).translationY(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT).setDuration(220L).setInterpolator(new DecelerateInterpolator());
+                    viewArr[i].animate().translationX(0.0f).translationY(0.0f).setDuration(220L).setInterpolator(new DecelerateInterpolator());
                 }
             }
         }
@@ -515,7 +511,7 @@ public class MainActivity extends g7 implements hc, mv0 {
         }
         this.s0 = false;
         float[] X = X(24.0f);
-        this.r0.animate().translationX(X[0]).translationY(X[1]).alpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT).setDuration(146L).setInterpolator(new DecelerateInterpolator()).withEndAction(new bf(this, 26));
+        this.r0.animate().translationX(X[0]).translationY(X[1]).alpha(0.0f).setDuration(146L).setInterpolator(new DecelerateInterpolator()).withEndAction(new bf(this, 26));
         f(null, true);
         this.w0.b.setVisibility(0);
         this.x0.setVisibility(0);
@@ -623,7 +619,7 @@ public class MainActivity extends g7 implements hc, mv0 {
     public final void Q(float f, float f2, int i, int i2) {
         af O;
         ImageView imageView;
-        if (this.I0 || i <= 0 || i2 <= 0 || (O = O()) == null || !O.O(Math.min(Math.max(f / i, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT), 1.0f), Math.min(Math.max(f2 / i2, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT), 1.0f)) || (imageView = this.p0) == null) {
+        if (this.I0 || i <= 0 || i2 <= 0 || (O = O()) == null || !O.O(Math.min(Math.max(f / i, 0.0f), 1.0f), Math.min(Math.max(f2 / i2, 0.0f), 1.0f)) || (imageView = this.p0) == null) {
             return;
         }
         bf bfVar = this.q0;
@@ -749,7 +745,7 @@ public class MainActivity extends g7 implements hc, mv0 {
         if (iv0Var != null) {
             hv0 hv0Var = iv0Var.o0;
             Handler handler = iv0Var.c0;
-            iv0Var.j0 = Math.max(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, Math.min(1.0f, f));
+            iv0Var.j0 = Math.max(0.0f, Math.min(1.0f, f));
             iv0Var.k0 = SystemClock.elapsedRealtime();
             if (iv0.A(iv0Var.b) && iv0Var.e && iv0Var.z() && ((SharedPreferences) TapeeApp.v.q).getBoolean("osd_zoom", true)) {
                 if (!iv0Var.m0) {
@@ -777,8 +773,8 @@ public class MainActivity extends g7 implements hc, mv0 {
         dfVar.g(false);
         dfVar.g = false;
         dfVar.m = 15.0f;
-        dfVar.j = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
-        dfVar.k = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        dfVar.j = 0.0f;
+        dfVar.k = 0.0f;
         dfVar.g(true);
         MainActivity mainActivity = dfVar.a;
         if (dfVar.b == null) {
@@ -846,7 +842,7 @@ public class MainActivity extends g7 implements hc, mv0 {
 
     public final float[] X(float f) {
         float f2 = f * getResources().getDisplayMetrics().density;
-        return this.L == 2 ? new float[]{UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, f2} : new float[]{f2, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT};
+        return this.L == 2 ? new float[]{0.0f, f2} : new float[]{f2, 0.0f};
     }
 
     public final void Y() {
@@ -990,9 +986,9 @@ public class MainActivity extends g7 implements hc, mv0 {
         }
         this.P1 = this.O1;
         l0(true);
-        this.S.setAlpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+        this.S.setAlpha(0.0f);
         this.S.animate().alpha(1.0f).setDuration(250L);
-        (this.M.getVisibility() == 0 ? this.M : this.O).setAlpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+        (this.M.getVisibility() == 0 ? this.M : this.O).setAlpha(0.0f);
         this.R.getViewTreeObserver().addOnPreDrawListener(new ao(this, 1));
     }
 
@@ -1032,12 +1028,12 @@ public class MainActivity extends g7 implements hc, mv0 {
             }
             float f4 = height - paddingBottom;
             float min2 = Math.min(1.0f, Math.min((f3 - paddingLeft) / findViewById.getWidth(), (f4 - paddingTop) / findViewById.getHeight()));
-            r1 = min2 > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT ? min2 : 1.0f;
+            r1 = min2 > 0.0f ? min2 : 1.0f;
             f = ((paddingLeft + f3) / 2.0f) - (((findViewById.getRight() + findViewById.getLeft()) / 2.0f) * r1);
             f2 = ((paddingTop + f4) / 2.0f) - (((findViewById.getBottom() + findViewById.getTop()) / 2.0f) * r1);
         }
-        this.t0.setPivotX(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
-        this.t0.setPivotY(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+        this.t0.setPivotX(0.0f);
+        this.t0.setPivotY(0.0f);
         this.t0.animate().cancel();
         View view3 = this.t0;
         if (z) {
@@ -1095,7 +1091,7 @@ public class MainActivity extends g7 implements hc, mv0 {
         if (O != null) {
             O.U(x());
             final float f = z ? 0.5625f : this.A1;
-            if (f > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+            if (f > 0.0f) {
                 Runnable runnable = new Runnable() { // from class: te
                     @Override // java.lang.Runnable
                     public final void run() {
@@ -1168,19 +1164,19 @@ public class MainActivity extends g7 implements hc, mv0 {
             this.K.a(this.H);
         }
         o();
-        float f = z2 ? -90.0f : UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        float f = z2 ? -90.0f : 0.0f;
         int i3 = 1;
         View[] viewArr = {this.C, this.F, this.A, this.z, this.y, this.Q, this.G, this.B, this.A0};
         for (int i4 = 0; i4 < 9; i4++) {
             viewArr[i4].setRotation(f);
         }
-        float f2 = z3 ? 90.0f : UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        float f2 = z3 ? 90.0f : 0.0f;
         findViewById(R.id.zoom_pill).setRotation(f2);
         findViewById(R.id.filter_options).setRotation(f2);
         this.x0.setRotation(f2);
         this.y0.setRotation(f2);
         this.z0.setRotation(f2);
-        float f3 = r6 != 0 ? -90.0f : UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        float f3 = r6 != 0 ? -90.0f : 0.0f;
         this.D.setRotation(f3);
         this.E.setRotation(f3);
         this.o0.setBackgroundResource(z3 ? R.drawable.rec_horizontal : R.drawable.rec);
@@ -1348,7 +1344,7 @@ public class MainActivity extends g7 implements hc, mv0 {
         fl1 fl1Var = this.c1;
         ze1 ze1Var = this.d1;
         f20 c = j20.c(str);
-        float f = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        float f = 0.0f;
         if (c != null) {
             ArrayList arrayList = c.t;
             int size = arrayList.size();
@@ -1365,7 +1361,7 @@ public class MainActivity extends g7 implements hc, mv0 {
                     ze1Var.S(str2, c2);
                 }
                 i2++;
-                f = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+                f = 0.0f;
             }
         }
         vn1 vn1Var = this.N0;
@@ -1374,7 +1370,7 @@ public class MainActivity extends g7 implements hc, mv0 {
         if (Float.isNaN(f5)) {
             return;
         }
-        vn1Var.b = Math.max(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, Math.min(1.0f, f5));
+        vn1Var.b = Math.max(0.0f, Math.min(1.0f, f5));
     }
 
     /* JADX WARN: Removed duplicated region for block: B:25:0x0091 A[Catch: all -> 0x004d, LOOP:1: B:24:0x008f->B:25:0x0091, LOOP_END, TryCatch #4 {all -> 0x004d, blocks: (B:7:0x0006, B:9:0x000d, B:11:0x0015, B:14:0x001f, B:15:0x002c, B:23:0x0088, B:25:0x0091, B:27:0x009d, B:28:0x00a4, B:43:0x00c3, B:48:0x004c, B:49:0x0050, B:50:0x006a, B:61:0x00c5, B:62:0x00c6, B:30:0x00a5, B:32:0x00b1, B:34:0x00b5, B:36:0x00bb, B:38:0x00bc, B:39:0x00c1, B:52:0x006b, B:54:0x0074, B:56:0x0087, B:17:0x002d, B:19:0x0036, B:21:0x0049), top: B:6:0x0006, outer: #0, inners: #1, #2, #3 }] */
@@ -1459,8 +1455,8 @@ public class MainActivity extends g7 implements hc, mv0 {
             view.setScaleX(1.0f);
             view.setScaleY(1.0f);
             if (!this.P1) {
-                view.setTranslationX(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
-                view.setTranslationY(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+                view.setTranslationX(0.0f);
+                view.setTranslationY(0.0f);
             }
         }
         this.R.setVisibility(i);
@@ -1605,9 +1601,9 @@ public class MainActivity extends g7 implements hc, mv0 {
             Objects.requireNonNull(twinkleStar);
             twinkleStar.postDelayed(new o4(twinkleStar, 19), 160L);
         }
-        this.T.setTranslationX(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
-        this.T.setTranslationY(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
-        this.T.setAlpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+        this.T.setTranslationX(0.0f);
+        this.T.setTranslationY(0.0f);
+        this.T.setAlpha(0.0f);
         this.T.setScaleX(0.92f);
         this.T.setScaleY(0.92f);
         this.T.setVisibility(0);
@@ -1720,7 +1716,6 @@ public class MainActivity extends g7 implements hc, mv0 {
         o01 o01Var = this.q1;
         if (o01Var != null && o01Var.D()) {
             this.q1.E();
-            zzbtp zzbtpVar = z4.a;
             if (fz.e() && z4.c) {
                 z4.g(getApplicationContext());
             }
@@ -1741,8 +1736,8 @@ public class MainActivity extends g7 implements hc, mv0 {
                 ii1Var.setClickable(false);
                 ci1 ci1Var = new ci1(ii1Var, i);
                 if (ii1Var.O && ii1Var.isAttachedToWindow()) {
-                    ii1Var.v.animate().alpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT).setDuration(150L).start();
-                    ii1Var.animate().alpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT).setDuration(150L).withEndAction(ci1Var).start();
+                    ii1Var.v.animate().alpha(0.0f).setDuration(150L).start();
+                    ii1Var.animate().alpha(0.0f).setDuration(150L).withEndAction(ci1Var).start();
                 } else {
                     ci1Var.run();
                 }
@@ -1833,7 +1828,6 @@ public class MainActivity extends g7 implements hc, mv0 {
         o01 o01Var = this.q1;
         if (o01Var != null && o01Var.D()) {
             this.q1.E();
-            zzbtp zzbtpVar = z4.a;
             if (fz.e() && z4.c) {
                 z4.g(getApplicationContext());
             }
@@ -2188,7 +2182,7 @@ public class MainActivity extends g7 implements hc, mv0 {
             view.setTranslationY(f5 * cos);
             view.setScaleX(0.85f);
             view.setScaleY(0.85f);
-            view.setAlpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+            view.setAlpha(0.0f);
             view.animate().translationX(f3 * height2).translationY(height2 * cos).alpha(1.0f).scaleX(1.0f).scaleY(1.0f).setStartDelay(z2 ? 120L : 0L).setDuration(380L).setInterpolator(new OvershootInterpolator(1.2f));
             return;
         }
@@ -2479,7 +2473,7 @@ public class MainActivity extends g7 implements hc, mv0 {
         QuickPill quickPill2 = this.z0;
         String b = !equals ? TapeeApp.b(D) : "HD";
         if (!quickPill2.B || !b.equals(quickPill2.z)) {
-            quickPill2.y = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+            quickPill2.y = 0.0f;
             quickPill2.B = true;
             quickPill2.z = b;
             quickPill2.A = "";
@@ -2524,8 +2518,8 @@ public class MainActivity extends g7 implements hc, mv0 {
         int intValue = range != null ? ((Integer) range.getUpper()).intValue() : 30;
         QuickPill quickPill6 = this.y0;
         String num = Integer.toString(intValue);
-        if (quickPill6.y != UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT || quickPill6.B || !num.equals(quickPill6.z) || !"FPS".equals(quickPill6.A)) {
-            quickPill6.y = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        if (quickPill6.y != 0.0f || quickPill6.B || !num.equals(quickPill6.z) || !"FPS".equals(quickPill6.A)) {
+            quickPill6.y = 0.0f;
             quickPill6.B = false;
             quickPill6.z = num;
             quickPill6.A = "FPS";
@@ -2629,11 +2623,11 @@ public class MainActivity extends g7 implements hc, mv0 {
         this.u0.g0(this.U0);
         this.r0.animate().cancel();
         this.r0.setVisibility(0);
-        this.r0.setAlpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+        this.r0.setAlpha(0.0f);
         float[] X = X(24.0f);
         this.r0.setTranslationX(X[0]);
         this.r0.setTranslationY(X[1]);
-        this.r0.animate().translationX(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT).translationY(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT).alpha(1.0f).setDuration(220L).setInterpolator(new DecelerateInterpolator(1.6f)).withEndAction(null);
+        this.r0.animate().translationX(0.0f).translationY(0.0f).alpha(1.0f).setDuration(220L).setInterpolator(new DecelerateInterpolator(1.6f)).withEndAction(null);
         f(findViewById(R.id.filter_panel_frame), true);
         this.w0.m();
         this.w0.b.setVisibility(4);

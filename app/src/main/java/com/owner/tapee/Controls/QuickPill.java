@@ -11,7 +11,6 @@ import android.view.MotionEvent;
 import android.view.View;
 import android.widget.Button;
 import com.owner.tapee.R;
-import com.unity3d.services.UnityAdsConstants;
 import defpackage.b91;
 import defpackage.e31;
 import defpackage.ni1;
@@ -117,9 +116,9 @@ public class QuickPill extends View {
         a(rectF);
         float width = rectF.width();
         float f3 = f * 12.0f;
-        rectF.offset(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, f2);
+        rectF.offset(0.0f, f2);
         canvas.drawRoundRect(rectF, f3, f3, this.s);
-        rectF.offset(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, -f2);
+        rectF.offset(0.0f, -f2);
         canvas.drawRoundRect(rectF, f3, f3, this.q);
         canvas.drawRoundRect(rectF, f3, f3, this.r);
         float centerX = rectF.centerX();
@@ -143,7 +142,7 @@ public class QuickPill extends View {
             canvas.restore();
         } else {
             float f6 = this.y;
-            if (f6 > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+            if (f6 > 0.0f) {
                 float f7 = f * 18.0f;
                 float f8 = f7 / f6;
                 if (f8 > f3) {

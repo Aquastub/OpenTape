@@ -173,14 +173,6 @@
             android:configChanges="smallestScreenSize|screenSize|uiMode|screenLayout|orientation|keyboardHidden|keyboard"
             android:enableOnBackInvokedCallback="false"/>
         <activity
-            android:theme="@android:style/Theme.NoTitleBar.Fullscreen"
-            android:name="com.unity3d.ads.adplayer.FullScreenWebViewDisplay"
-            android:exported="false"
-            android:screenOrientation="behind"
-            android:configChanges="fontScale|smallestScreenSize|screenSize|uiMode|screenLayout|orientation|navigation|keyboardHidden|keyboard|touchscreen|locale|mnc|mcc"
-            android:hardwareAccelerated="true"
-            android:enableOnBackInvokedCallback="false"/>
-        <activity
             android:theme="@android:style/Theme.Translucent.NoTitleBar"
             android:name="com.facebook.ads.AudienceNetworkActivity"
             android:exported="false"

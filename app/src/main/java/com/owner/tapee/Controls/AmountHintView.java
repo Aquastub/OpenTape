@@ -13,15 +13,14 @@ import android.graphics.Shader;
 import android.util.AttributeSet;
 import android.view.View;
 import com.owner.tapee.R;
-import com.unity3d.services.UnityAdsConstants;
 import defpackage.n5;
 import defpackage.o5;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes2.dex */
 public class AmountHintView extends View {
-    public static final float[] F = {UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 0.25f, 0.6f, 1.0f};
-    public static final float[] G = {1.0f, 0.7f, 0.28f, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT};
+    public static final float[] F = {0.0f, 0.25f, 0.6f, 1.0f};
+    public static final float[] G = {1.0f, 0.7f, 0.28f, 0.0f};
     public long A;
     public int B;
     public o5 C;
@@ -58,7 +57,7 @@ public class AmountHintView extends View {
         for (int i = 0; i < 4; i++) {
             iArr[i] = (16777215 & color) | (Math.round(G[i] * 255.0f) << 24);
         }
-        LinearGradient linearGradient = new LinearGradient(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 1.0f, iArr, F, Shader.TileMode.CLAMP);
+        LinearGradient linearGradient = new LinearGradient(0.0f, 0.0f, 0.0f, 1.0f, iArr, F, Shader.TileMode.CLAMP);
         this.w = linearGradient;
         this.v.setShader(linearGradient);
         this.y.setStyle(Paint.Style.STROKE);
@@ -71,8 +70,8 @@ public class AmountHintView extends View {
     }
 
     public static float a(float f) {
-        if (f < UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
-            return UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        if (f < 0.0f) {
+            return 0.0f;
         }
         if (f > 1.0f) {
             return 1.0f;

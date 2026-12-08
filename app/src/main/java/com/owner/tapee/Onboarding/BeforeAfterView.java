@@ -14,7 +14,6 @@ import android.view.MotionEvent;
 import android.view.View;
 import android.view.animation.AccelerateDecelerateInterpolator;
 import com.owner.tapee.R;
-import com.unity3d.services.UnityAdsConstants;
 import defpackage.e31;
 import defpackage.o4;
 import defpackage.wb;
@@ -70,7 +69,7 @@ public class BeforeAfterView extends View {
         float f2 = 2.0f * f;
         paint.setStrokeWidth(f2);
         paint2.setColor(-1);
-        paint2.setShadowLayer(6.0f * f, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, f2, 1711276032);
+        paint2.setShadowLayer(6.0f * f, 0.0f, f2, 1711276032);
         paint3.setColor(-16777216);
         paint3.setStyle(Paint.Style.STROKE);
         paint3.setStrokeWidth(2.2f * f);
@@ -90,7 +89,7 @@ public class BeforeAfterView extends View {
 
     /* JADX INFO: Access modifiers changed from: private */
     public void setPos(float f) {
-        this.D = Math.max(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, Math.min(1.0f, f));
+        this.D = Math.max(0.0f, Math.min(1.0f, f));
         invalidate();
     }
 
@@ -108,7 +107,7 @@ public class BeforeAfterView extends View {
     }
 
     public final void d(Canvas canvas, String str, float f, float f2, boolean z, float f3) {
-        if (f3 <= UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+        if (f3 <= 0.0f) {
             return;
         }
         float f4 = this.B;
@@ -182,7 +181,7 @@ public class BeforeAfterView extends View {
         canvas.drawBitmap(bitmap, matrix, paint);
         int save = canvas.save();
         float f3 = height;
-        canvas.clipRect(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, f2, f3);
+        canvas.clipRect(0.0f, 0.0f, f2, f3);
         canvas.drawBitmap(this.p, this.r, paint);
         canvas.restoreToCount(save);
         float f4 = this.B;
@@ -190,7 +189,7 @@ public class BeforeAfterView extends View {
         float f6 = f * 0.2f;
         d(canvas, "PHONE", f5, f5, false, Math.min(1.0f, (f2 - f5) / f6));
         d(canvas, "TAPEE", f - f5, f5, true, Math.min(1.0f, ((f - f2) - f5) / f6));
-        canvas.drawLine(f2, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, f2, f3, this.u);
+        canvas.drawLine(f2, 0.0f, f2, f3, this.u);
         float f7 = f3 / 2.0f;
         canvas.drawCircle(f2, f7, f4 * 18.0f, this.v);
         int save2 = canvas.save();
@@ -208,16 +207,16 @@ public class BeforeAfterView extends View {
         Path path = this.z;
         path.reset();
         float f2 = (3.0f * f) / 2.0f;
-        float f3 = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT - f2;
+        float f3 = 0.0f - f2;
         float f4 = f3 + f;
         float f5 = -f;
         path.moveTo(f4, f5);
-        path.lineTo(f3, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+        path.lineTo(f3, 0.0f);
         path.lineTo(f4, f);
-        float f6 = f2 + UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        float f6 = f2 + 0.0f;
         float f7 = f6 - f;
         path.moveTo(f7, f5);
-        path.lineTo(f6, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+        path.lineTo(f6, 0.0f);
         path.lineTo(f7, f);
     }
 

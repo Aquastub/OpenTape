@@ -12,7 +12,6 @@ import android.util.SizeF;
 import android.widget.RemoteViews;
 import com.owner.tapee.R;
 import com.owner.tapee.SplashActivity;
-import com.unity3d.services.UnityAdsConstants;
 import defpackage.h6;
 import java.util.ArrayList;
 
@@ -20,7 +19,7 @@ import java.util.ArrayList;
 /* loaded from: classes2.dex */
 public class TapeeWidgetProvider extends AppWidgetProvider {
     public static int a(float f, float f2) {
-        return (f > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT || f2 > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) ? (f < 130.0f || f < 1.25f * f2) ? f2 >= 100.0f ? R.layout.widget_vertical : R.layout.widget_rec : R.layout.widget_horizontal : R.layout.widget_horizontal;
+        return (f > 0.0f || f2 > 0.0f) ? (f < 130.0f || f < 1.25f * f2) ? f2 >= 100.0f ? R.layout.widget_vertical : R.layout.widget_rec : R.layout.widget_horizontal : R.layout.widget_horizontal;
     }
 
     public static void b(Context context, AppWidgetManager appWidgetManager, int i) {

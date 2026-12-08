@@ -31,8 +31,6 @@ import android.widget.FrameLayout;
 import android.widget.LinearLayout;
 import android.widget.TextView;
 import com.owner.tapee.Controls.CamKey;
-import com.unity3d.ads.gatewayclient.CommonGatewayClient;
-import com.unity3d.services.UnityAdsConstants;
 import defpackage.b91;
 import defpackage.e31;
 import defpackage.fo;
@@ -110,7 +108,7 @@ public class ProCtaButton extends FrameLayout {
         if (getBackground() == null) {
             float f = 12.0f * context.getResources().getDisplayMetrics().density;
             int[] iArr = uh.n;
-            float[] fArr = {UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 0.5f, 0.5f, 1.0f};
+            float[] fArr = {0.0f, 0.5f, 0.5f, 1.0f};
             ShapeDrawable shapeDrawable = new ShapeDrawable(new RoundRectShape(new float[]{f, f, f, f, f, f, f, f}, null, null));
             shapeDrawable.setShaderFactory(new ki(iArr, fArr, 1));
             float f2 = context.getResources().getDisplayMetrics().density * 2.5f;
@@ -165,7 +163,7 @@ public class ProCtaButton extends FrameLayout {
         addView(textView, layoutParams);
         paint.setStyle(Paint.Style.FILL);
         TwinkleStar.b(path);
-        paint2.setShader(new RadialGradient(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 1.0f, new int[]{1728053247, 16777215}, (float[]) null, Shader.TileMode.CLAMP));
+        paint2.setShader(new RadialGradient(0.0f, 0.0f, 1.0f, new int[]{1728053247, 16777215}, (float[]) null, Shader.TileMode.CLAMP));
     }
 
     public static float e(float f) {
@@ -202,7 +200,7 @@ public class ProCtaButton extends FrameLayout {
         float f4 = c * 0.25f;
         paint.setMaskFilter(new BlurMaskFilter(Math.max(0.5f, 0.7f * f4), BlurMaskFilter.Blur.NORMAL));
         uh uhVar = this.t;
-        float max = (Math.max(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, uhVar.k - (uhVar.d * 4.0f)) + f4) * 0.25f;
+        float max = (Math.max(0.0f, uhVar.k - (uhVar.d * 4.0f)) + f4) * 0.25f;
         float f5 = (c - f4) * 0.25f;
         float f6 = f + c;
         float f7 = f3 + c;
@@ -247,7 +245,7 @@ public class ProCtaButton extends FrameLayout {
                 float width = getWidth() * 0.28f;
                 Matrix matrix = this.x;
                 matrix.setRotate(20.0f);
-                matrix.postTranslate((((width * 4.0f) + getWidth()) * e) + ((-width) * 2.0f), UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+                matrix.postTranslate((((width * 4.0f) + getWidth()) * e) + ((-width) * 2.0f), 0.0f);
                 this.y.setLocalMatrix(matrix);
                 canvas.save();
                 canvas.clipPath(this.s);
@@ -288,8 +286,8 @@ public class ProCtaButton extends FrameLayout {
                             pow = 1.0f - ((float) Math.pow((f3 - 0.18f) / 0.82f, 1.6d));
                         }
                         float f5 = (yx0Var.l / 255.0f) * f * pow;
-                        float max = (1.0f - (Math.max(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, (f3 - 0.5f) / 0.5f) * 0.25f)) * ((f * 0.65f) + 0.35f) * yx0Var.h;
-                        float f6 = (UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT * f2) + yx0Var.c;
+                        float max = (1.0f - (Math.max(0.0f, (f3 - 0.5f) / 0.5f) * 0.25f)) * ((f * 0.65f) + 0.35f) * yx0Var.h;
+                        float f6 = (0.0f * f2) + yx0Var.c;
                         float f7 = (yx0Var.e * f2) + yx0Var.d;
                         canvas.save();
                         canvas.translate(f6, f7);
@@ -300,7 +298,7 @@ public class ProCtaButton extends FrameLayout {
                         int i3 = (int) (f5 * 255.0f);
                         Paint paint = this.D;
                         paint.setAlpha(i3);
-                        canvas.drawCircle(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 1.0f, paint);
+                        canvas.drawCircle(0.0f, 0.0f, 1.0f, paint);
                         canvas.restore();
                         canvas.scale(max, max);
                         int i4 = yx0Var.k;
@@ -382,8 +380,8 @@ public class ProCtaButton extends FrameLayout {
         yx0Var.b = true;
         yx0Var.c = fArr[0];
         yx0Var.d = fArr[1];
-        yx0Var.e = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
-        yx0Var.f = j + random.nextInt(CommonGatewayClient.CODE_400);
+        yx0Var.e = 0.0f;
+        yx0Var.f = j + random.nextInt(400);
         yx0Var.g = random.nextInt(800) + 1400;
         yx0Var.h = (c(1.5f) * random.nextFloat()) + c(2.5f);
         yx0Var.i = random.nextFloat() * 45.0f;
@@ -397,7 +395,7 @@ public class ProCtaButton extends FrameLayout {
             this.K = System.currentTimeMillis();
             this.L = -1L;
             this.M = -1L;
-            ValueAnimator ofFloat = ValueAnimator.ofFloat(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 1.0f);
+            ValueAnimator ofFloat = ValueAnimator.ofFloat(0.0f, 1.0f);
             this.J = ofFloat;
             ofFloat.setDuration(1000L);
             this.J.setRepeatCount(-1);
@@ -471,8 +469,8 @@ public class ProCtaButton extends FrameLayout {
         textView.setTextSize(0, CamKey.d(getContext(), f2));
         textView.setTypeface(e31.a(getContext(), com.owner.tapee.R.font.montserrat_black));
         textView.setLetterSpacing(0.02f);
-        textView.setLineSpacing(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 0.9f);
-        textView.setShadowLayer(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 0);
+        textView.setLineSpacing(0.0f, 0.9f);
+        textView.setShadowLayer(0.0f, 0.0f, 0.0f, 0);
         textView.setSingleLine(false);
         textView.addOnLayoutChangeListener(new yf(textView, 3));
         requestLayout();
@@ -560,14 +558,14 @@ public class ProCtaButton extends FrameLayout {
         float f = i;
         float f2 = i2;
         RectF rectF = this.w;
-        rectF.set(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, f, f2);
+        rectF.set(0.0f, 0.0f, f, f2);
         Path path = this.s;
         path.reset();
         uh uhVar = this.t;
         if (uhVar != null) {
             uhVar.setBounds(0, 0, i, i2);
             uh uhVar2 = this.t;
-            d = Math.max(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, uhVar2.k - (uhVar2.d * 4.0f));
+            d = Math.max(0.0f, uhVar2.k - (uhVar2.d * 4.0f));
             a(i, i2);
             int round = Math.round((getResources().getDisplayMetrics().density * 20.0f) + (f2 * 0.3f * 0.6f));
             if (this.p.getPaddingLeft() != round) {
@@ -577,7 +575,7 @@ public class ProCtaButton extends FrameLayout {
             d = d(12);
         }
         path.addRoundRect(rectF, d, d, Path.Direction.CW);
-        LinearGradient linearGradient = new LinearGradient(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, Math.max(1.0f, f * 0.28f), UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, new int[]{16777215, 1728053247, 16777215}, (float[]) null, Shader.TileMode.CLAMP);
+        LinearGradient linearGradient = new LinearGradient(0.0f, 0.0f, Math.max(1.0f, f * 0.28f), 0.0f, new int[]{16777215, 1728053247, 16777215}, (float[]) null, Shader.TileMode.CLAMP);
         this.y = linearGradient;
         this.r.setShader(linearGradient);
     }
