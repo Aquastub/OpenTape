@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="aspect_entries">
+        <item>Square</item>
+        <item>4:3</item>
+        <item>Landscape</item>
+    </array>
+    <array name="aspect_values">
+        <item>1.0</item>
+        <item>1.333333</item>
+        <item>1.777778</item>
+    </array>
+    <array name="imported_aspect_entries">
+        <item>Original</item>
+        <item>1:1</item>
+        <item>4:3</item>
+        <item>9:16</item>
+    </array>
+    <array name="imported_aspect_values">
+        <item>original</item>
+        <item>1.0</item>
+        <item>1.333333</item>
+        <item>0.5625</item>
+    </array>
+    <array name="osd_names">
+        <item>VHS-C</item>
+        <item>Camcorder</item>
+        <item>Minimal</item>
+        <item>MiniDV</item>
+        <item>Digital8</item>
+        <item>Hi8</item>
+        <item>Video8</item>
+        <item>S-VHS</item>
+        <item>Classic</item>
+        <item>PAL</item>
+        <item>Timecode</item>
+        <item>Clean</item>
+        <item>Stamp</item>
+    </array>
+    <array name="osd_values">
+        <item>vhs8</item>
+        <item>vhs2</item>
+        <item>vhs3</item>
+        <item>vhs10</item>
+        <item>vhs12</item>
+        <item>vhs9</item>
+        <item>vhs7</item>
+        <item>vhs15</item>
+        <item>vhs1</item>
+        <item>vhs13</item>
+        <item>vhs14</item>
+        <item>gen1</item>
+        <item>gen2</item>
+    </array>
+</resources>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="superwall_customer_center_background">#000000</color>
+    <color name="superwall_customer_center_badge_gray">#aeaeb2</color>
+    <color name="superwall_customer_center_badge_green">#30d158</color>
+    <color name="superwall_customer_center_badge_orange">#ff9f0a</color>
+    <color name="superwall_customer_center_badge_red">#ff453a</color>
+    <color name="superwall_customer_center_card">#1c1c1e</color>
+    <color name="superwall_customer_center_icon">#e6e1e5</color>
+</resources>
