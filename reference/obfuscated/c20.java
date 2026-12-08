@@ -1,6 +1,5 @@
 package defpackage;
 
-import com.unity3d.services.UnityAdsConstants;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes2.dex */
@@ -20,6 +19,6 @@ public final class c20 {
     }
 
     public c20(String str, float f, float f2, boolean z) {
-        this(str, f, f2, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, z);
+        this(str, f, f2, 0.0f, z);
     }
 }

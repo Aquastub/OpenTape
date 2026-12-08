@@ -1,7 +1,6 @@
 package defpackage;
 
 import android.view.ViewGroup;
-import com.unity3d.services.UnityAdsConstants;
 import java.util.Arrays;
 import java.util.HashMap;
 
@@ -59,7 +58,7 @@ public final class mm {
         nmVar.y = null;
         nmVar.z = -1;
         nmVar.A = 0;
-        nmVar.B = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        nmVar.B = 0.0f;
         nmVar.C = -1;
         nmVar.D = -1;
         nmVar.E = -1;
@@ -98,19 +97,19 @@ public final class mm {
         nmVar.o0 = 0;
         this.d = nmVar;
         qm qmVar = new qm();
-        qmVar.a = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
-        qmVar.b = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
-        qmVar.c = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        qmVar.a = 0.0f;
+        qmVar.b = 0.0f;
+        qmVar.c = 0.0f;
         qmVar.d = 1.0f;
         qmVar.e = 1.0f;
         qmVar.f = Float.NaN;
         qmVar.g = Float.NaN;
         qmVar.h = -1;
-        qmVar.i = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
-        qmVar.j = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
-        qmVar.k = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        qmVar.i = 0.0f;
+        qmVar.j = 0.0f;
+        qmVar.k = 0.0f;
         qmVar.l = false;
-        qmVar.m = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        qmVar.m = 0.0f;
         this.e = qmVar;
         this.f = new HashMap();
     }

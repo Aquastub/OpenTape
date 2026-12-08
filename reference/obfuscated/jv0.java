@@ -2,7 +2,6 @@ package defpackage;
 
 import android.view.ViewGroup;
 import android.widget.FrameLayout;
-import com.unity3d.services.UnityAdsConstants;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes2.dex */
@@ -28,7 +27,7 @@ public final /* synthetic */ class jv0 implements Runnable {
                 }
                 break;
             case 1:
-                frameLayout.animate().alpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT).setDuration(200L).withEndAction(new jv0(frameLayout, 2));
+                frameLayout.animate().alpha(0.0f).setDuration(200L).withEndAction(new jv0(frameLayout, 2));
                 break;
             default:
                 ViewGroup viewGroup2 = (ViewGroup) frameLayout.getParent();

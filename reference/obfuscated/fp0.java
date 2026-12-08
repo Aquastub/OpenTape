@@ -8,7 +8,6 @@ import android.media.MediaFormat;
 import android.net.Uri;
 import android.util.Log;
 import android.view.Surface;
-import com.unity3d.services.UnityAdsConstants;
 import java.io.IOException;
 import java.nio.ByteBuffer;
 import java.nio.ByteOrder;
@@ -65,7 +64,7 @@ public final class fp0 extends lo0 {
         int i5 = (i / (max * 2)) / i4;
         int i6 = 0;
         for (int i7 = 0; i7 < i5; i7++) {
-            float f = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+            float f = 0.0f;
             float f2 = 0.0f;
             for (int i8 = 0; i8 < i4; i8++) {
                 int i9 = ((i7 * i4) + i8) * max * 2;

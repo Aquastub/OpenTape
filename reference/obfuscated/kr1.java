@@ -33,7 +33,6 @@ import androidx.work.impl.WorkDatabase;
 import com.owner.tapee.MainActivity;
 import com.owner.tapee.R;
 import com.unity3d.ads.core.domain.WebViewScreenCapture;
-import com.unity3d.services.UnityAdsConstants;
 import java.lang.ref.WeakReference;
 import java.nio.ByteBuffer;
 import java.nio.ByteOrder;
@@ -286,7 +285,7 @@ public abstract class kr1 {
         viewGroup.addView(frameLayout, new FrameLayout.LayoutParams(-1, -1));
         f = new WeakReference(frameLayout);
         textView.announceForAccessibility(str);
-        frameLayout.setAlpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+        frameLayout.setAlpha(0.0f);
         frameLayout.animate().alpha(1.0f).setDuration(150L);
         frameLayout.postDelayed(new jv0(frameLayout, 1), z ? 3500L : WebViewScreenCapture.CACHE_TTL_MS);
     }
@@ -323,7 +322,7 @@ public abstract class kr1 {
         final nv0 nv0Var = new nv0(c2, lv0Var.a, h, h);
         LinearLayout linearLayout = new LinearLayout(d2);
         linearLayout.setOrientation(1);
-        ?? r5 = 0;
+        var r5 = 0;
         final int i3 = 0;
         while (i3 < charSequenceArr2.length) {
             LinearLayout linearLayout2 = new LinearLayout(d2);

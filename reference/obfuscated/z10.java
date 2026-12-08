@@ -3,7 +3,6 @@ package defpackage;
 import android.util.Log;
 import android.util.SizeF;
 import com.owner.tapee.MainActivity;
-import com.unity3d.services.UnityAdsConstants;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes2.dex */
@@ -108,7 +107,7 @@ public final /* synthetic */ class z10 implements h20, d20, g20, i20, e20 {
                 fl1Var5.K();
                 fl1Var5.S();
                 fl1Var5.N();
-                fl1Var5.C(0.05f, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+                fl1Var5.C(0.05f, 0.0f);
                 fl1Var5.b0();
                 return fl1Var5;
             case 12:
@@ -140,11 +139,11 @@ public final /* synthetic */ class z10 implements h20, d20, g20, i20, e20 {
                 fl1Var7.E(0.019444f, 0.006944f, 13);
                 fl1Var7.R();
                 fl1Var7.J("cam_yiq", "$E$t45K/IgyRzAV8dKcK5v20lWi6RxnDaCpT/kIU47kxi6o/0d0neQ5yI+wHN9ILj+uVs0DX4StiyKHh9SRlOB8EF0Kg8MOO5dFBcF/J69XAzch7431TVE7SjKEPKqTZhnx+xiYo4fCrhbhM/QQtCU53m9Q7lk8dLW662g09L6cUIyHrccQc5v8SyPkaMe/BQTNZLTtKdWftNOKy3XXDnzXZB1xTH/p/a3YjOF+0ASjxwJtuHVHpz8asfTxyu02cCyaMXHAKgfi8LoWA8XCrQTCPg==");
-                fl1Var7.V("smearAmount", UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+                fl1Var7.V("smearAmount", 0.0f);
                 fl1Var7.Z.a("$E$v0XVisW5wah7BVOtqjpLhSmp+eagFOp6X1YakBv3KUeQvb1tW5aTOmfKo6MRKxsXX2ljtp9T8Qik0bIzH+AOBK5fDhF25xWzQo3sVSz1JeOS5wOuE7dx5fPo/Ze5psFjbeWHXDlEDjBKHRuY07e6HR7OYoa1Lepnn9AzXN9R0vj0ig4gNsSf3+6xtdjV1W8xVgiTNZE8FHXdmS11ZyM2ycv5QivpLkLnL7iInaEZskcfVqDKV7W0IbftyV6P9a7tW+Y/BwLYLr3+UnxCvLvZzEc9TIK68eaarNNphmIjdYHrL6Td76zPbW84n0Ge/TAt2yH1VyYdf64iopaDAuo/39Hv2cdveRq9c6RGKHgf4RKBC0WpC0bz/mKFYHFuQSe6avrdHch+0uNKgM8ktM8k2ISqD4xr0vzpb0/u04eCmbaHzUi8RMCjZrE593UpfnqbzLSqNni1VKaoRX+zOmLt0901G9/co17U/N64pOHXfayKs4Fs4CWc4ZBvIwfO00mhDicXiWWZx/9ptik5V166I7TIgB7LTTFBtM8kEH3DE6VBxxoagFLIXyqwWp4z9X33gOlcyXyLVI03xeXDSBlrqt7mbaLE6YmqZ7qB6jIx2R2NjYWQ9/WL0nkzQxVPFRH2euQfkWRV5X192KbMTMhcagxCtNk2pfZBG7n34Fd34gSEgTMmSrDBBcdUnfCy5t8dmSa5wijWD//Lno9MUCfqY7e61ZtNdUne76Fvi540ElxmR1BtzebampQaUBFmMNqIckDokYBZwNR8mhj+0zs++v6eku6WARnmFVUKC43mhyJMOBCG7kr/OCy6cOXKcJ/YFF1mMK/pws1DFr6tlEuNfdxVRePcN8jzR/EAdH6FnSsh1wxe0MXKZFx6OxzoQdcniYKeLN+1lfJFfGzpfRjfCiWHT6BoBVCpxuccmQvmtxIeVsKSB7nlgktJvaulfYUw4GNZC6dyQX51+ziyJn54zkjOgEcADrlZ8anfpBq1eVgpRVndKZ2S2yYqnP1DQILuHju+ADBUdMd+DR8gej2GKy4IMjH6uSNEaHzX1U/ZbwuEAgzvwrKuKVZYgX1pvJXw5BVMukUq2x55xMmTHF06Pv8KmRUboHe1w2sMY/T6l5KG/+ohe29qI6NHqWjPULYy1Py8hPO41Zq7qdJiqdxzoINkNEgpO7dmWl73sZLLME1uP1zV1fcy9wnFph1BP6mRUBPWvy5rAwqjW0LRD1Nn0aigcEuBNIadVUqXb0xgOyMfnfM05pq3Sam2Pp1Z6nfhmyl8IqAe8VGbmsx4Lssyvd4qKnjZMELXf0ljjo0FJ9dv19bPtQCP6tvNd00FqWBVhcZNvVJw031H2OdZbze5BAcH0LF1xGbS+x3TnOvVggQTRJreVH7HDhbXKCoHiek5ysEZyr8OdOzANcrRTbPHjPuQCsRbas/LDf/n0LBPLCkJfmhJrDm+Z61jgbsSAXzkLMnZ+FsNKMVkiXj6FF4KyYBR1r9G+ZUMeyAencKOHJ0ZCDfYQOyX4iHsNnH3tTkmtkf1YOr64whQPRTVLA1fW6yNzy5Dp7qrrT+mMW2TCjQWkV6BI6o+PIO4Tsdt8bYJC+YqcKBMS25GPrEtNNsk0cHanZXnYrTokSCOBw76vab15P3D/DFUHaAQ1IDACQ0ikLLa5GrSebcMPC3X0eJrR/WJl4r8F87+pYFDowRirT4cfqw3Bztt9zMsvkSO+QqCG9KrxQUzIm9e/HW5Jdk0HaHstI0CvIaDvIaR7+jjYXBzugjC6p/SiicbviM8AXkUu/SUo951+bKoZBxpexiUVjZHAAhLALmZYT7C3+KPlqEloOX2hkkhs+z+rbSf2FveuLm/EJFxOOQBF4LqXtERVLPR0+TlQhZwUX8Z9lvNd9DNey/SiK54IVXIFKZ73BIr");
                 fl1Var7.R();
                 fl1Var7.J("luma", "$E$CcnIuWGW4+2V6ufEdq2oITNRPnq3l7IVWb8R70Zx+KKjwz1B1sTQkJZljhoOi4bUO/1HaOqly5TLni3RSlEUBSF1zOLSvmoYVIdtYId8SSkHzT178d2Yv701GIyNUXb3qzcp7pWB+kLi9jsSOigUJEGsdiH9zDN8vCsLdLj2O7o=");
-                fl1Var7.V("edgeDropoutAmount", UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+                fl1Var7.V("edgeDropoutAmount", 0.0f);
                 fl1Var7.Z.a("$E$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");
                 fl1Var7.C(0.07f, 0.06f);
                 fl1Var7.F(0.15f, 0.018056f, 0.002778f);
@@ -231,7 +230,7 @@ public final /* synthetic */ class z10 implements h20, d20, g20, i20, e20 {
                 fl1Var11.S();
                 fl1Var11.N();
                 fl1Var11.C(0.12f, 0.1f);
-                fl1Var11.I(new SizeF(0.9f, 0.93f), UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+                fl1Var11.I(new SizeF(0.9f, 0.93f), 0.0f);
                 fl1Var11.Q(new SizeF(1.0f, 3.0f));
                 fl1Var11.b0();
                 return fl1Var11;
@@ -301,8 +300,8 @@ public final /* synthetic */ class z10 implements h20, d20, g20, i20, e20 {
             case 1:
                 c30 c30Var = new c30(mainActivity, str);
                 c30Var.X("size", 0.45f, 1.4f, 0.87f);
-                c30Var.D0.g(new k20("motion", UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, true));
-                c30Var.X("motion_strength", UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 2.0f, 1.3f);
+                c30Var.D0.g(new k20("motion", 0.0f, 0.0f, 0.0f, true));
+                c30Var.X("motion_strength", 0.0f, 2.0f, 1.3f);
                 c30Var.K();
                 c30Var.R();
                 c30Var.W(n8Var);
@@ -344,7 +343,7 @@ public final /* synthetic */ class z10 implements h20, d20, g20, i20, e20 {
                 c30Var4.R();
                 c30Var4.W(xm0.c);
                 c30Var4.U();
-                c30Var4.I(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 1.0f, 0.1f);
+                c30Var4.I(0.0f, 0.0f, 1.0f, 0.1f);
                 c30Var4.H();
                 c30Var4.V();
                 return c30Var4;
@@ -364,7 +363,7 @@ public final /* synthetic */ class z10 implements h20, d20, g20, i20, e20 {
                 c30Var6.R();
                 c30Var6.W(xm0.h);
                 c30Var6.U();
-                c30Var6.I(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 1.0f, 0.1f);
+                c30Var6.I(0.0f, 0.0f, 1.0f, 0.1f);
                 c30Var6.H();
                 c30Var6.V();
                 return c30Var6;
@@ -377,7 +376,7 @@ public final /* synthetic */ class z10 implements h20, d20, g20, i20, e20 {
                 c30Var7.S("boostLevel", 2.0f);
                 c30Var7.L("v2random", "$E$O0WMRVQFfDp48diC3n0s+3f96IWLLeY1jwagU7nIX3PuxVhIIAMoXezp1DHHpoCt5fNLxCki9TNUqOKaGwUSKwoR/8iDbmqUzWGAX7zObHBT62g0NT/gfZ9RXmlsF3xl7zhGs7tqWp2R35G9ilC2Drz7Qle9XhADhsKpdBj+YEK69JZDu6dAfxU29Ahu2qWLbZZKOqa1onBgYSL1il8qV6pzmdHscXTkLBQ5HuDVwh4kB2QLT2VUnZ1RvYCR56/MmLLEqOWuHe/K+SlMGgwQIVS+tZ1cH5f2CqpjLgTuQ5Zb5myOkKlDK/ZLgf5pgZpDoUBP1+UMlMlY2lXUgMqMY+ULokhoiOiRQ6OpIYd0SLRHj/UrE/blpyodT6PpXyz6NTo9TiwWVAXR28vvJRZKKQdHF2hhOAkr4k0eSHaG4BB2t42nCiQGHlSEyL1EoOT4EoP8bQvpqTD+83S+7+iDJAavybEnWbaAcdeOPeWz5ofm1op27b/GGsuCAXMNuRzAf9PbYufsVg58oh4DQfa1bx3qNmiYSAOinx+D9VC2VBb4BDbG5iRt+NRBiq5tkR4Rpl2+3pE67RDKaKIHcprxmA9Q+KB8S7CkvpF0g4IjiM0=");
                 c30Var7.i0.a("$E$7ov/ppoyhLN1dmjYZ1fDc4EMo0BWEcwEEs+MtZB8Y97X4tNV1Lb0cBu3xAwrqSMi3XWiBQzDNgrA/WdhXQr4bkSQo+LhCw0kW+gykPSbIKGJr6kJzkr1ZiOXqxCf+HPhI5b/0ZHhnMh0kD603VFkh2f9G3aySdaKxl+zillPOzuHd9Af1bX4lTQFDZku02OECYAQRnY88WlE4m0zDM3hAZsfh+T5mIuMiry84CRHAti782bru6kFV3exmusMhiTXvTWiEwtCwDopgN7ZWl0+lgdEQjm9vCeC7OWRG//c4nCQzIOnby1uq7RCgF7wPHJ4N8Pu0mcDVGri5KQfKw/tZBz9FnbsJqf3/dRcF4UsLjBmK6v3I5UWUpwMi18UsCAQowvNJtv5/jdq4vlwe0WPnzqBEWMGGmQ7tT4fach7cfIrFDk1U0L2h3BZ6bFqL4GxmHK7GhyAtr0lHhn8Bcl9N1U9bXruIy8g0Ca4evbm0s3Q4CpPXbjFSoj8jiOoblkODneP1YpQQWIkIX8KIcApA1ho96DIjd8C7pCnRbHgIRNpcnNKqyIqIyM/k3Cqe2govCV1uEkdvk5hP7Bghq+QZEcqrlR67eyC4qwQRTsTm7bEwRXh39BJ16uiG53tpQ7u8OQzUgPcMkZVOxF+OJoD1/XhjCXdQtL3n0KZ7asJyVVJepQnDJit21Ku6tjnH3cIwfJvqQquEhzG1nx9tCq/KyYBgXqvuxTHtbY5WMuRE76S7/GhMUdvUpgQNv2SZnidvWqq/EK2d2Lin1E1rTx/3oFuvlL0DujGUsqHTH5i2tA=");
-                c30Var7.I(2.0f, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 0.1f, 0.6f);
+                c30Var7.I(2.0f, 0.0f, 0.1f, 0.6f);
                 c30Var7.H();
                 c30Var7.V();
                 return c30Var7;

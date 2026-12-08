@@ -8,8 +8,8 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 
-/* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
-/* loaded from: classes2.dex */
+/* JADX INFO: compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
+/* JADX INFO: loaded from: classes2.dex */
 public class qw0 implements a71, be {
     public final String a;
     public final z90 b;
@@ -47,22 +47,22 @@ public class qw0 implements a71, be {
 
             @Override // defpackage.d80
             public final Object invoke() {
-                vi0[] childSerializers;
+                vi0[] vi0VarArrChildSerializers;
                 ArrayList arrayList;
-                vi0[] typeParametersSerializers;
+                vi0[] vi0VarArrTypeParametersSerializers;
                 int i5 = i2;
                 qw0 qw0Var = this.q;
                 switch (i5) {
                     case 0:
                         z90 z90Var2 = qw0Var.b;
-                        return (z90Var2 == null || (childSerializers = z90Var2.childSerializers()) == null) ? fu1.c : childSerializers;
+                        return (z90Var2 == null || (vi0VarArrChildSerializers = z90Var2.childSerializers()) == null) ? fu1.c : vi0VarArrChildSerializers;
                     case 1:
                         z90 z90Var3 = qw0Var.b;
-                        if (z90Var3 == null || (typeParametersSerializers = z90Var3.typeParametersSerializers()) == null) {
+                        if (z90Var3 == null || (vi0VarArrTypeParametersSerializers = z90Var3.typeParametersSerializers()) == null) {
                             arrayList = null;
                         } else {
-                            arrayList = new ArrayList(typeParametersSerializers.length);
-                            for (vi0 vi0Var : typeParametersSerializers) {
+                            arrayList = new ArrayList(vi0VarArrTypeParametersSerializers.length);
+                            for (vi0 vi0Var : vi0VarArrTypeParametersSerializers) {
                                 arrayList.add(vi0Var.getDescriptor());
                             }
                         }
@@ -84,22 +84,22 @@ public class qw0 implements a71, be {
 
             @Override // defpackage.d80
             public final Object invoke() {
-                vi0[] childSerializers;
+                vi0[] vi0VarArrChildSerializers;
                 ArrayList arrayList;
-                vi0[] typeParametersSerializers;
-                int i52 = i5;
+                vi0[] vi0VarArrTypeParametersSerializers;
+                int i6 = i5;
                 qw0 qw0Var = this.q;
-                switch (i52) {
+                switch (i6) {
                     case 0:
                         z90 z90Var2 = qw0Var.b;
-                        return (z90Var2 == null || (childSerializers = z90Var2.childSerializers()) == null) ? fu1.c : childSerializers;
+                        return (z90Var2 == null || (vi0VarArrChildSerializers = z90Var2.childSerializers()) == null) ? fu1.c : vi0VarArrChildSerializers;
                     case 1:
                         z90 z90Var3 = qw0Var.b;
-                        if (z90Var3 == null || (typeParametersSerializers = z90Var3.typeParametersSerializers()) == null) {
+                        if (z90Var3 == null || (vi0VarArrTypeParametersSerializers = z90Var3.typeParametersSerializers()) == null) {
                             arrayList = null;
                         } else {
-                            arrayList = new ArrayList(typeParametersSerializers.length);
-                            for (vi0 vi0Var : typeParametersSerializers) {
+                            arrayList = new ArrayList(vi0VarArrTypeParametersSerializers.length);
+                            for (vi0 vi0Var : vi0VarArrTypeParametersSerializers) {
                                 arrayList.add(vi0Var.getDescriptor());
                             }
                         }
@@ -119,22 +119,22 @@ public class qw0 implements a71, be {
 
             @Override // defpackage.d80
             public final Object invoke() {
-                vi0[] childSerializers;
+                vi0[] vi0VarArrChildSerializers;
                 ArrayList arrayList;
-                vi0[] typeParametersSerializers;
-                int i52 = i6;
+                vi0[] vi0VarArrTypeParametersSerializers;
+                int i7 = i6;
                 qw0 qw0Var = this.q;
-                switch (i52) {
+                switch (i7) {
                     case 0:
                         z90 z90Var2 = qw0Var.b;
-                        return (z90Var2 == null || (childSerializers = z90Var2.childSerializers()) == null) ? fu1.c : childSerializers;
+                        return (z90Var2 == null || (vi0VarArrChildSerializers = z90Var2.childSerializers()) == null) ? fu1.c : vi0VarArrChildSerializers;
                     case 1:
                         z90 z90Var3 = qw0Var.b;
-                        if (z90Var3 == null || (typeParametersSerializers = z90Var3.typeParametersSerializers()) == null) {
+                        if (z90Var3 == null || (vi0VarArrTypeParametersSerializers = z90Var3.typeParametersSerializers()) == null) {
                             arrayList = null;
                         } else {
-                            arrayList = new ArrayList(typeParametersSerializers.length);
-                            for (vi0 vi0Var : typeParametersSerializers) {
+                            arrayList = new ArrayList(vi0VarArrTypeParametersSerializers.length);
+                            for (vi0 vi0Var : vi0VarArrTypeParametersSerializers) {
                                 arrayList.add(vi0Var.getDescriptor());
                             }
                         }
@@ -172,18 +172,18 @@ public class qw0 implements a71, be {
     }
 
     public boolean equals(Object obj) {
-        int i;
         if (this == obj) {
             return true;
         }
         if (obj instanceof qw0) {
             a71 a71Var = (a71) obj;
             if (this.a.equals(a71Var.h()) && Arrays.equals((a71[]) this.k.getValue(), (a71[]) ((qw0) obj).k.getValue())) {
-                int d = a71Var.d();
-                int i2 = this.c;
-                if (i2 == d) {
-                    for (0; i < i2; i + 1) {
-                        i = (ef0.J(g(i).h(), a71Var.g(i).h()) && ef0.J(g(i).getKind(), a71Var.g(i).getKind())) ? i + 1 : 0;
+                int iD = a71Var.d();
+                int i = this.c;
+                if (i == iD) {
+                    for (int i2 = 0; i2 < i; i2++) {
+                        if (ef0.J(g(i2).h(), a71Var.g(i2).h()) && ef0.J(g(i2).getKind(), a71Var.g(i2).getKind())) {
+                        }
                     }
                     return true;
                 }
@@ -237,12 +237,12 @@ public class qw0 implements a71, be {
         this.h[i] = z;
         this.f[i] = null;
         if (i == this.c - 1) {
-            HashMap hashMap = new HashMap();
+            HashMap map = new HashMap();
             int length = strArr.length;
             for (int i2 = 0; i2 < length; i2++) {
-                hashMap.put(strArr[i2], Integer.valueOf(i2));
+                map.put(strArr[i2], Integer.valueOf(i2));
             }
-            this.i = hashMap;
+            this.i = map;
         }
     }
 

@@ -20,8 +20,8 @@ import java.util.ArrayList;
 import java.util.Iterator;
 import java.util.List;
 
-/* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
-/* loaded from: classes2.dex */
+/* JADX INFO: compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
+/* JADX INFO: loaded from: classes2.dex */
 public final class gc {
     public final List a;
     public final ArrayList b = new ArrayList();
@@ -36,19 +36,19 @@ public final class gc {
             t0.o("Both productSubscriptions and productInAppPurchases missing. Define at least one of them.");
             throw null;
         }
-        BillingClient.Builder newBuilder = BillingClient.newBuilder(tapeeApp);
-        PendingPurchasesParams.Builder newBuilder2 = PendingPurchasesParams.newBuilder();
-        newBuilder2.getClass();
-        newBuilder2.enableOneTimeProducts();
-        newBuilder.enablePendingPurchases(newBuilder2.build());
-        newBuilder.enableAutoServiceReconnection();
-        BillingClient build = newBuilder.setListener(new PurchasesUpdatedListener() { // from class: cc
+        BillingClient.Builder builderNewBuilder = BillingClient.newBuilder(tapeeApp);
+        PendingPurchasesParams.Builder builderNewBuilder2 = PendingPurchasesParams.newBuilder();
+        builderNewBuilder2.getClass();
+        builderNewBuilder2.enableOneTimeProducts();
+        builderNewBuilder.enablePendingPurchases(builderNewBuilder2.build());
+        builderNewBuilder.enableAutoServiceReconnection();
+        BillingClient billingClientBuild = builderNewBuilder.setListener(new PurchasesUpdatedListener() { // from class: cc
             @Override // com.android.billingclient.api.PurchasesUpdatedListener
             public final void onPurchasesUpdated(BillingResult billingResult, List list2) {
                 bc bcVar;
                 billingResult.getClass();
                 int responseCode = billingResult.getResponseCode();
-                gc gcVar = gc.this;
+                gc gcVar = this.p;
                 if (responseCode != 0 || list2 == null) {
                     bcVar = billingResult.getResponseCode() == 1 ? bc.y : bc.x;
                 } else {
@@ -64,12 +64,12 @@ public final class gc {
                 new Handler(Looper.getMainLooper()).post(new dc(gcVar, bcVar, billingResult.getDebugMessage(), Integer.valueOf(billingResult.getResponseCode()), Integer.valueOf(billingResult.getOnPurchasesUpdatedSubResponseCode())));
             }
         }).build();
-        build.getClass();
-        this.f = build;
-        if (build.isReady()) {
+        billingClientBuild.getClass();
+        this.f = billingClientBuild;
+        if (billingClientBuild.isReady()) {
             f(this, bc.p, "BillingClient already connected, skipping.", null, 12);
         } else {
-            build.startConnection(new io1(this, 13));
+            billingClientBuild.startConnection(new io1(this, 13));
         }
     }
 
@@ -91,9 +91,9 @@ public final class gc {
         while (it.hasNext()) {
             Purchase purchase = (Purchase) it.next();
             if (!purchase.isAcknowledged() && purchase.getPurchaseState() == 1) {
-                AcknowledgePurchaseParams build = AcknowledgePurchaseParams.newBuilder().setPurchaseToken(purchase.getPurchaseToken()).build();
-                build.getClass();
-                billingClient.acknowledgePurchase(build, new n4(this, 3));
+                AcknowledgePurchaseParams acknowledgePurchaseParamsBuild = AcknowledgePurchaseParams.newBuilder().setPurchaseToken(purchase.getPurchaseToken()).build();
+                acknowledgePurchaseParamsBuild.getClass();
+                billingClient.acknowledgePurchase(acknowledgePurchaseParamsBuild, new n4(this, 3));
             }
         }
     }
@@ -137,15 +137,15 @@ public final class gc {
 
     public final void d(final ArrayList arrayList, final int i, final ArrayList arrayList2) {
         if (i != arrayList.size()) {
-            QueryPurchasesParams build = QueryPurchasesParams.newBuilder().setProductType((String) arrayList.get(i)).build();
-            build.getClass();
-            this.f.queryPurchasesAsync(build, new PurchasesResponseListener() { // from class: ec
+            QueryPurchasesParams queryPurchasesParamsBuild = QueryPurchasesParams.newBuilder().setProductType((String) arrayList.get(i)).build();
+            queryPurchasesParamsBuild.getClass();
+            this.f.queryPurchasesAsync(queryPurchasesParamsBuild, new PurchasesResponseListener() { // from class: ec
                 @Override // com.android.billingclient.api.PurchasesResponseListener
                 public final void onQueryPurchasesResponse(BillingResult billingResult, List list) {
                     billingResult.getClass();
                     list.getClass();
                     int responseCode = billingResult.getResponseCode();
-                    gc gcVar = gc.this;
+                    gc gcVar = this.p;
                     if (responseCode != 0) {
                         gc.f(gcVar, bc.v, billingResult.getDebugMessage(), Integer.valueOf(billingResult.getResponseCode()), 8);
                     } else {
@@ -170,8 +170,6 @@ public final class gc {
         f(this, bc.u, arrayList2.toString(), null, 12);
     }
 
-    /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r2v5, types: [java.util.List] */
     public final void e(final ArrayList arrayList, final int i, final ArrayList arrayList2, final ArrayList arrayList3) {
         if (i == arrayList.size()) {
             ArrayList arrayList4 = this.c;
@@ -185,21 +183,21 @@ public final class gc {
         }
         String str = (String) arrayList.get(i);
         ArrayList arrayList6 = new ArrayList();
-        boolean J = ef0.J(str, BillingClient.ProductType.INAPP);
-        xy xyVar = xy.p;
-        if (J) {
-            ?? r2 = this.a;
-            if (r2 != 0) {
-                xyVar = r2;
+        boolean zJ = ef0.J(str, BillingClient.ProductType.INAPP);
+        List list = xy.p;
+        if (zJ) {
+            List list2 = this.a;
+            if (list2 != null) {
+                list = list2;
             }
         } else {
             ef0.J(str, BillingClient.ProductType.SUBS);
         }
-        Iterator it = xyVar.iterator();
+        Iterator it = list.iterator();
         while (it.hasNext()) {
-            QueryProductDetailsParams.Product build = QueryProductDetailsParams.Product.newBuilder().setProductId((String) it.next()).setProductType(str).build();
-            build.getClass();
-            arrayList6.add(build);
+            QueryProductDetailsParams.Product productBuild = QueryProductDetailsParams.Product.newBuilder().setProductId((String) it.next()).setProductType(str).build();
+            productBuild.getClass();
+            arrayList6.add(productBuild);
         }
         QueryProductDetailsParams.Builder productList = QueryProductDetailsParams.newBuilder().setProductList(arrayList6);
         productList.getClass();
@@ -209,7 +207,7 @@ public final class gc {
                 billingResult.getClass();
                 queryProductDetailsResult.getClass();
                 int responseCode = billingResult.getResponseCode();
-                gc gcVar = gc.this;
+                gc gcVar = this.p;
                 if (responseCode != 0) {
                     gc.f(gcVar, bc.t, billingResult.getDebugMessage(), Integer.valueOf(billingResult.getResponseCode()), 8);
                     return;

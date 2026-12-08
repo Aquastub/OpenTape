@@ -15,8 +15,3 @@ Private study project reconstructed with jadx 1.5.1 from the original dex files 
 
 ## Docs
 See docs/ (class map, effect catalog, render pipeline, camera and recording, screen flow) and ROADMAP.md.
-
-
-## Build repair status
-
-The Gradle Java source set includes `reference/obfuscated` so recovered `defpackage` sources are compiled. Decompiled synthetic listener types in `ScrollHintArrow` were replaced with their Android listener interfaces, and Unity Ads internal constants used as numeric zeroes were replaced with `0.0f`. This is a source repair pass, not a verified successful build; remaining SDK/API and decompiler issues still need to be resolved.

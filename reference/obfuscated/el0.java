@@ -5,7 +5,6 @@ import android.view.View;
 import android.view.ViewConfiguration;
 import android.view.animation.AccelerateInterpolator;
 import android.view.animation.AnimationUtils;
-import com.unity3d.services.UnityAdsConstants;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes.dex */
@@ -36,13 +35,13 @@ public final class el0 implements View.OnTouchListener {
         zaVar.f = 0L;
         this.p = zaVar;
         this.q = new AccelerateInterpolator();
-        float[] fArr = {UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT};
+        float[] fArr = {0.0f, 0.0f};
         this.t = fArr;
         float[] fArr2 = {Float.MAX_VALUE, Float.MAX_VALUE};
         this.u = fArr2;
-        float[] fArr3 = {UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT};
+        float[] fArr3 = {0.0f, 0.0f};
         this.x = fArr3;
-        float[] fArr4 = {UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT};
+        float[] fArr4 = {0.0f, 0.0f};
         this.y = fArr4;
         float[] fArr5 = {Float.MAX_VALUE, Float.MAX_VALUE};
         this.z = fArr5;
@@ -136,22 +135,22 @@ public final class el0 implements View.OnTouchListener {
     }
 
     public final float c(float f, float f2) {
-        if (f2 != UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+        if (f2 != 0.0f) {
             int i = this.v;
             if (i == 0 || i == 1) {
                 if (f < f2) {
-                    if (f >= UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+                    if (f >= 0.0f) {
                         return 1.0f - (f / f2);
                     }
                     if (this.D && i == 1) {
                         return 1.0f;
                     }
                 }
-            } else if (i == 2 && f < UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+            } else if (i == 2 && f < 0.0f) {
                 return f / (-f2);
             }
         }
-        return UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        return 0.0f;
     }
 
     public final void f() {

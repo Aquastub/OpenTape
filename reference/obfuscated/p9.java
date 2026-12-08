@@ -12,7 +12,6 @@ import android.util.Log;
 import android.util.TypedValue;
 import android.widget.TextView;
 import com.google.protobuf.DescriptorProtos;
-import com.unity3d.services.UnityAdsConstants;
 import java.lang.reflect.Method;
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -242,13 +241,13 @@ public final class p9 {
     }
 
     public final void k(float f, float f2, float f3) {
-        if (f <= UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+        if (f <= 0.0f) {
             throw new IllegalArgumentException("Minimum auto-size text size (" + f + "px) is less or equal to (0px)");
         }
         if (f2 <= f) {
             throw new IllegalArgumentException("Maximum auto-size text size (" + f2 + "px) is less or equal to minimum auto-size text size (" + f + "px)");
         }
-        if (f3 <= UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+        if (f3 <= 0.0f) {
             throw new IllegalArgumentException("The auto-size step granularity (" + f3 + "px) is less or equal to (0px)");
         }
         this.a = 1;

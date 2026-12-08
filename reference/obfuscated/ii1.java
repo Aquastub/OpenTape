@@ -20,7 +20,6 @@ import android.widget.TextView;
 import androidx.constraintlayout.widget.ConstraintLayout;
 import com.owner.tapee.MainActivity;
 import com.owner.tapee.R;
-import com.unity3d.services.UnityAdsConstants;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes2.dex */
@@ -135,7 +134,7 @@ public final class ii1 extends FrameLayout {
                 }
             }
         });
-        inflate.setAlpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+        inflate.setAlpha(0.0f);
         addView(inflate);
         View inflate2 = LayoutInflater.from(mainActivity).inflate(R.layout.view_tutorial_caption, (ViewGroup) this, false);
         this.A = inflate2;
@@ -176,7 +175,7 @@ public final class ii1 extends FrameLayout {
                 }
             }
         });
-        inflate2.setAlpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+        inflate2.setAlpha(0.0f);
         inflate2.setVisibility(8);
         addView(inflate2);
         this.F = BitmapFactory.decodeResource(mainActivity.getResources(), R.drawable.amount_hand);
@@ -185,7 +184,7 @@ public final class ii1 extends FrameLayout {
         paint2.setColor(-1);
         paint2.setStrokeWidth(1.5f * f);
         setWillNotDraw(false);
-        boolean z2 = Settings.Global.getFloat(mainActivity.getContentResolver(), "animator_duration_scale", 1.0f) > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        boolean z2 = Settings.Global.getFloat(mainActivity.getContentResolver(), "animator_duration_scale", 1.0f) > 0.0f;
         this.O = z2;
         View view = new View(mainActivity);
         this.v = view;
@@ -193,7 +192,7 @@ public final class ii1 extends FrameLayout {
         view.setElevation(f * 45.0f);
         view.setOutlineProvider(null);
         view.setImportantForAccessibility(2);
-        view.setAlpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+        view.setAlpha(0.0f);
         if (viewGroup instanceof ConstraintLayout) {
             dm dmVar = new dm(0, 0);
             dmVar.i = 0;
@@ -227,7 +226,7 @@ public final class ii1 extends FrameLayout {
         if (parent instanceof View) {
             ((View) parent).getLocationInWindow(iArr);
         }
-        RectF rectF2 = new RectF(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, view.getWidth(), view.getHeight());
+        RectF rectF2 = new RectF(0.0f, 0.0f, view.getWidth(), view.getHeight());
         view.getMatrix().mapRect(rectF2);
         rectF2.offset((view.getLeft() + iArr[0]) - r1[0], (view.getTop() + iArr[1]) - r1[1]);
         float f = this.p * 2.0f;
@@ -260,8 +259,8 @@ public final class ii1 extends FrameLayout {
         long uptimeMillis = SystemClock.uptimeMillis();
         boolean z = this.O;
         long j = z ? (uptimeMillis - this.E) % 1500 : 520L;
-        float a = z ? a((uptimeMillis - this.E) / 220.0f, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 1.0f) : 1.0f;
-        float c = (1.0f - c(a((j - 650) / 250.0f, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 1.0f))) * c(a((j - 250) / 220.0f, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 1.0f));
+        float a = z ? a((uptimeMillis - this.E) / 220.0f, 0.0f, 1.0f) : 1.0f;
+        float c = (1.0f - c(a((j - 650) / 250.0f, 0.0f, 1.0f))) * c(a((j - 250) / 220.0f, 0.0f, 1.0f));
         float centerX = rectF.centerX();
         float centerY = rectF.centerY();
         boolean z2 = centerY > ((float) getHeight()) / 2.0f;
@@ -282,8 +281,8 @@ public final class ii1 extends FrameLayout {
         } else {
             f = a;
         }
-        float a2 = a((j - 430) / 470.0f, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 1.0f);
-        if (a2 > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT && a2 < 1.0f) {
+        float a2 = a((j - 430) / 470.0f, 0.0f, 1.0f);
+        if (a2 > 0.0f && a2 < 1.0f) {
             float f7 = 1.0f - a2;
             int round2 = Math.round(114.75f * f7 * f7 * f);
             Paint paint2 = this.J;
@@ -324,7 +323,7 @@ public final class ii1 extends FrameLayout {
 
     public final void e(View view) {
         view.animate().cancel();
-        view.setAlpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+        view.setAlpha(0.0f);
         view.setScaleX(0.92f);
         view.setScaleY(0.92f);
         requestLayout();
@@ -348,7 +347,7 @@ public final class ii1 extends FrameLayout {
         this.C = false;
         View view2 = this.A;
         view2.animate().cancel();
-        view2.setAlpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+        view2.setAlpha(0.0f);
         view2.setVisibility(8);
         View view3 = this.w;
         view3.setVisibility(0);
@@ -400,8 +399,8 @@ public final class ii1 extends FrameLayout {
             int round = Math.round(a(rectF.left + f6, f6, ((i3 - i) - f6) - measuredWidth));
             int round2 = Math.round(a(rectF.top + f6, f6, ((i4 - i2) - f6) - measuredHeight));
             view2.layout(round, round2, measuredWidth + round, measuredHeight + round2);
-            view2.setPivotX(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
-            view2.setPivotY(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+            view2.setPivotX(0.0f);
+            view2.setPivotY(0.0f);
             return;
         }
         View view3 = this.w;
@@ -465,12 +464,12 @@ public final class ii1 extends FrameLayout {
         gi1Var.invalidateSelf();
         int i10 = this.T;
         if (i10 == 4) {
-            view3.setPivotX(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
-            view3.setPivotY(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+            view3.setPivotX(0.0f);
+            view3.setPivotY(0.0f);
             return;
         }
         if (i10 == 1) {
-            f4 = a(f10, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, measuredWidth2);
+            f4 = a(f10, 0.0f, measuredWidth2);
         } else {
             if (i10 != 2) {
                 measuredWidth2 = 0;
@@ -478,7 +477,7 @@ public final class ii1 extends FrameLayout {
             f4 = measuredWidth2;
         }
         view3.setPivotX(f4);
-        view3.setPivotY(this.T == 1 ? measuredHeight2 : a(f10, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, measuredHeight2));
+        view3.setPivotY(this.T == 1 ? measuredHeight2 : a(f10, 0.0f, measuredHeight2));
     }
 
     @Override // android.widget.FrameLayout, android.view.View

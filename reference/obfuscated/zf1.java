@@ -3,7 +3,6 @@ package defpackage;
 import android.graphics.LinearGradient;
 import android.graphics.Paint;
 import android.graphics.Shader;
-import com.unity3d.services.UnityAdsConstants;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes2.dex */
@@ -31,7 +30,7 @@ public final class zf1 {
             paint.setColor(iArr[0]);
         } else {
             paint.setColor(-1);
-            paint.setShader(new LinearGradient(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, f, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, Math.max(f2, 1.0f + f), iArr, this.e, Shader.TileMode.CLAMP));
+            paint.setShader(new LinearGradient(0.0f, f, 0.0f, Math.max(f2, 1.0f + f), iArr, this.e, Shader.TileMode.CLAMP));
         }
     }
 }

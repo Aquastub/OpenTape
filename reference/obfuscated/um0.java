@@ -12,7 +12,6 @@ import com.google.android.datatransport.runtime.scheduling.jobscheduling.Uploade
 import com.google.android.datatransport.runtime.scheduling.persistence.EventStore;
 import com.google.android.datatransport.runtime.synchronization.SynchronizationException;
 import com.google.android.datatransport.runtime.synchronization.SynchronizationGuard;
-import com.unity3d.services.UnityAdsConstants;
 import java.util.Objects;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
@@ -97,7 +96,7 @@ public final /* synthetic */ class um0 implements Runnable {
                     view3.setScaleY(max2);
                     view3.setTranslationX(f);
                     view3.setTranslationY(f2);
-                    view3.animate().scaleX(1.0f).scaleY(1.0f).translationX(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT).translationY(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT).setDuration(220L).start();
+                    view3.animate().scaleX(1.0f).scaleY(1.0f).translationX(0.0f).translationY(0.0f).setDuration(220L).start();
                     i++;
                 }
                 view2.animate().alpha(1.0f).setDuration(220L).start();

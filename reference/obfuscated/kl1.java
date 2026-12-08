@@ -2,7 +2,6 @@ package defpackage;
 
 import android.graphics.Matrix;
 import android.graphics.Paint;
-import com.unity3d.services.UnityAdsConstants;
 import java.util.ArrayList;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
@@ -25,13 +24,13 @@ public final class kl1 extends ll1 {
         il1 il1Var;
         this.a = new Matrix();
         this.b = new ArrayList();
-        this.c = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
-        this.d = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
-        this.e = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        this.c = 0.0f;
+        this.d = 0.0f;
+        this.e = 0.0f;
         this.f = 1.0f;
         this.g = 1.0f;
-        this.h = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
-        this.i = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        this.h = 0.0f;
+        this.i = 0.0f;
         Matrix matrix = new Matrix();
         this.j = matrix;
         this.k = null;
@@ -57,12 +56,12 @@ public final class kl1 extends ll1 {
                 if (obj instanceof jl1) {
                     jl1 jl1Var = (jl1) obj;
                     jl1 jl1Var2 = new jl1(jl1Var);
-                    jl1Var2.e = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+                    jl1Var2.e = 0.0f;
                     jl1Var2.g = 1.0f;
                     jl1Var2.h = 1.0f;
-                    jl1Var2.i = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+                    jl1Var2.i = 0.0f;
                     jl1Var2.j = 1.0f;
-                    jl1Var2.k = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+                    jl1Var2.k = 0.0f;
                     jl1Var2.l = Paint.Cap.BUTT;
                     jl1Var2.m = Paint.Join.MITER;
                     jl1Var2.n = 4.0f;
@@ -129,7 +128,7 @@ public final class kl1 extends ll1 {
         matrix.reset();
         matrix.postTranslate(-this.d, -this.e);
         matrix.postScale(this.f, this.g);
-        matrix.postRotate(this.c, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+        matrix.postRotate(this.c, 0.0f, 0.0f);
         matrix.postTranslate(this.h + this.d, this.i + this.e);
     }
 
@@ -221,13 +220,13 @@ public final class kl1 extends ll1 {
     public kl1() {
         this.a = new Matrix();
         this.b = new ArrayList();
-        this.c = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
-        this.d = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
-        this.e = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        this.c = 0.0f;
+        this.d = 0.0f;
+        this.e = 0.0f;
         this.f = 1.0f;
         this.g = 1.0f;
-        this.h = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
-        this.i = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        this.h = 0.0f;
+        this.i = 0.0f;
         this.j = new Matrix();
         this.k = null;
     }

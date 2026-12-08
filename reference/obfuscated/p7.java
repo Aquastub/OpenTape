@@ -3,7 +3,6 @@ package defpackage;
 import android.view.ViewGroup;
 import com.google.ads.mediation.facebook.FacebookMediationAdapter;
 import com.google.protobuf.CodedOutputStream;
-import com.unity3d.services.UnityAdsConstants;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes.dex */
@@ -43,7 +42,7 @@ public final class p7 implements Runnable {
                     z7Var.K.setVisibility(0);
                     break;
                 } else {
-                    z7Var.K.setAlpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+                    z7Var.K.setAlpha(0.0f);
                     gn1 a = pm1.a(z7Var.K);
                     a.a(1.0f);
                     z7Var.N = a;

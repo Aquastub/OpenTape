@@ -4,7 +4,6 @@ import android.animation.Animator;
 import android.animation.AnimatorListenerAdapter;
 import android.view.View;
 import com.owner.tapee.R;
-import com.unity3d.services.UnityAdsConstants;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes.dex */
@@ -19,7 +18,7 @@ public final class u00 extends AnimatorListenerAdapter implements lh1 {
     @Override // defpackage.lh1
     public final void b() {
         View view = this.a;
-        view.setTag(R.id.transition_pause_alpha, Float.valueOf(view.getVisibility() == 0 ? jn1.a.m0(view) : UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT));
+        view.setTag(R.id.transition_pause_alpha, Float.valueOf(view.getVisibility() == 0 ? jn1.a.m0(view) : 0.0f));
     }
 
     @Override // defpackage.lh1

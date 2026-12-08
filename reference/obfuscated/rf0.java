@@ -2,7 +2,7 @@ package defpackage;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes2.dex */
-public enum rf0 extends sf0 {
+public final class rf0 extends sf0 {
     public rf0() {
         super("WEEK_BASED_YEAR", 3);
     }

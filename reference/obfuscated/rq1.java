@@ -13,6 +13,8 @@ jadx.core.utils.exceptions.JadxRuntimeException: Init of enum field 'EF2' uses e
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes.dex */
 public class rq1 {
+    private final String enumName;
+    private final int enumOrdinal;
     public static final nq1 r;
     public static final oq1 s;
     public static final pq1 t;
@@ -56,7 +58,8 @@ public class rq1 {
     }
 
     public static rq1 valueOf(String str) {
-        return (rq1) Enum.valueOf(rq1.class, str);
+        for (rq1 value : values()) if (value.name().equals(str)) return value;
+        throw new IllegalArgumentException("No enum constant " + str);
     }
 
     public static rq1[] values() {

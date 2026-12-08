@@ -14,7 +14,6 @@ import com.owner.tapee.MainActivity;
 import com.owner.tapee.Premium.ProCtaButton;
 import com.owner.tapee.R;
 import com.sun.jna.Function;
-import com.unity3d.services.UnityAdsConstants;
 import java.util.Collections;
 import java.util.List;
 
@@ -121,7 +120,7 @@ public final class o00 {
                                 xo0Var2.g = System.currentTimeMillis();
                                 xo0Var2.a.h0(true);
                                 view3.setVisibility(0);
-                                view3.setAlpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+                                view3.setAlpha(0.0f);
                                 int i4 = xo0Var2.k + 1;
                                 xo0Var2.k = i4;
                                 view3.post(new um0(xo0Var2, i4, bitmap, view2));
@@ -163,7 +162,7 @@ public final class o00 {
                                 xo0Var2.g = System.currentTimeMillis();
                                 xo0Var2.a.h0(true);
                                 view3.setVisibility(0);
-                                view3.setAlpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+                                view3.setAlpha(0.0f);
                                 int i4 = xo0Var2.k + 1;
                                 xo0Var2.k = i4;
                                 view3.post(new um0(xo0Var2, i4, bitmap, view2));
@@ -202,7 +201,7 @@ public final class o00 {
             this.a.f0(new l00(str, i));
         }
         if (z && view.getVisibility() == 0) {
-            view.animate().alpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT).setDuration(130L).withEndAction(new m00(this, 0)).start();
+            view.animate().alpha(0.0f).setDuration(130L).withEndAction(new m00(this, 0)).start();
         } else {
             c();
         }
@@ -216,8 +215,8 @@ public final class o00 {
                 ProCtaButton proCtaButton = this.p;
                 proCtaButton.animate().cancel();
                 proCtaButton.setAlpha(1.0f);
-                proCtaButton.setTranslationX(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
-                proCtaButton.setTranslationY(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+                proCtaButton.setTranslationX(0.0f);
+                proCtaButton.setTranslationY(0.0f);
                 return;
             }
             View childAt = linearLayout.getChildAt(i);

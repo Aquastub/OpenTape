@@ -11,7 +11,6 @@ import android.view.ViewGroup;
 import android.widget.FrameLayout;
 import com.owner.tapee.MainActivity;
 import com.owner.tapee.R;
-import com.unity3d.services.UnityAdsConstants;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes2.dex */
@@ -87,7 +86,7 @@ public final class nv0 {
         this.g = true;
         frameLayout.setOnClickListener(null);
         frameLayout.setClickable(false);
-        frameLayout.animate().alpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT).setDuration(93L).withEndAction(new jv0(frameLayout, 0));
+        frameLayout.animate().alpha(0.0f).setDuration(93L).withEndAction(new jv0(frameLayout, 0));
         Runnable runnable = this.f;
         if (runnable != null) {
             runnable.run();
@@ -116,7 +115,7 @@ public final class nv0 {
         layoutParams.bottomMargin = round;
         this.e.addView(view, layoutParams);
         viewGroup.addView(this.e, new FrameLayout.LayoutParams(-1, -1));
-        this.e.setAlpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+        this.e.setAlpha(0.0f);
         this.e.animate().alpha(1.0f).setDuration(140L);
         view.setScaleX(0.96f);
         view.setScaleY(0.96f);

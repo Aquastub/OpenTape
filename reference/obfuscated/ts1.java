@@ -1,6 +1,5 @@
 package defpackage;
 
-import com.unity3d.services.UnityAdsConstants;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes.dex */
@@ -24,7 +23,7 @@ public final class ts1 implements wn1 {
         float f = max;
         this.b = (float) Math.pow(10000.0d, 1.0d / Math.max(1.0d, (15.0f * f) / 1000.0d));
         this.c = (float) Math.pow(9.999999747378752E-5d, 1.0d / Math.max(1.0d, (20.0f * f) / 1000.0d));
-        a(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+        a(0.0f);
     }
 
     public static float[] c(int i2) {
@@ -132,11 +131,11 @@ public final class ts1 implements wn1 {
     @Override // defpackage.wn1
     public final void a(float f) {
         boolean isNaN = Float.isNaN(f);
-        float f2 = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        float f2 = 0.0f;
         if (isNaN) {
             f = 0.0f;
         }
-        if (f >= UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+        if (f >= 0.0f) {
             f2 = 1.0f;
             if (f <= 1.0f) {
                 f2 = f;
@@ -151,16 +150,16 @@ public final class ts1 implements wn1 {
         float f = this.f;
         if (i2 != 0) {
             this.f = Math.min(1.0f, Math.max(f, 1.0E-4f) * this.b);
-        } else if (f > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+        } else if (f > 0.0f) {
             float f2 = f * this.c;
             this.f = f2;
             if (f2 < 1.0E-4f) {
-                this.f = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+                this.f = 0.0f;
             }
         }
         float f3 = this.f;
-        if (f3 <= UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
-            return UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        if (f3 <= 0.0f) {
+            return 0.0f;
         }
         float[] fArr = this.a;
         int i3 = this.e;

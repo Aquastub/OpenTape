@@ -3,7 +3,6 @@ package defpackage;
 import android.graphics.Path;
 import android.util.Log;
 import com.google.ads.mediation.facebook.FacebookMediationAdapter;
-import com.unity3d.services.UnityAdsConstants;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes.dex */
@@ -96,7 +95,7 @@ public final class bw0 {
             double d40 = d35 - d34;
             double tan = Math.tan(d40 / 2.0d);
             double sqrt3 = ((Math.sqrt(((tan * 3.0d) * tan) + 4.0d) - 1.0d) * Math.sin(d40)) / 3.0d;
-            path.rLineTo(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+            path.rLineTo(0.0f, 0.0f);
             path.cubicTo((float) ((d27 * sqrt3) + d32), (float) ((d31 * sqrt3) + d33), (float) (d36 - (sqrt3 * d38)), (float) (d37 - (sqrt3 * d39)), (float) d36, (float) d37);
             i++;
             d33 = d37;
@@ -198,7 +197,7 @@ public final class bw0 {
                     c = c3;
                     int i8 = i2 + 5;
                     int i9 = i2 + 6;
-                    a(path, f21, f22, fArr[i8], fArr[i9], fArr[i2], fArr[i2 + 1], fArr[i2 + 2], fArr[i2 + 3] != UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT ? 1 : i6, fArr[i2 + 4] != UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT ? 1 : i6);
+                    a(path, f21, f22, fArr[i8], fArr[i9], fArr[i2], fArr[i2 + 1], fArr[i2 + 2], fArr[i2 + 3] != 0.0f ? 1 : i6, fArr[i2 + 4] != 0.0f ? 1 : i6);
                     f13 = fArr[i8];
                     f = fArr[i9];
                     f14 = f;
@@ -343,8 +342,8 @@ public final class bw0 {
                                                 f9 = f19 - f13;
                                                 f10 = f20 - f14;
                                             } else {
-                                                f10 = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
-                                                f9 = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+                                                f10 = 0.0f;
+                                                f9 = 0.0f;
                                             }
                                             int i24 = i7 + 1;
                                             path2.rQuadTo(f9, f10, fArr3[i7], fArr3[i24]);
@@ -365,8 +364,8 @@ public final class bw0 {
                                             f7 = f20 - f14;
                                             f8 = f19 - f13;
                                         } else {
-                                            f8 = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
-                                            f7 = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+                                            f8 = 0.0f;
+                                            f7 = 0.0f;
                                         }
                                         int i25 = i7;
                                         int i26 = i25 + 1;
@@ -406,7 +405,7 @@ public final class bw0 {
                             } else {
                                 fArr = fArr3;
                                 i2 = i7;
-                                path2.rLineTo(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, fArr[i2]);
+                                path2.rLineTo(0.0f, fArr[i2]);
                                 f6 = fArr[i2];
                             }
                             f20 += f6;
@@ -428,7 +427,7 @@ public final class bw0 {
                     } else {
                         fArr = fArr3;
                         i2 = i7;
-                        path2.rLineTo(fArr[i2], UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+                        path2.rLineTo(fArr[i2], 0.0f);
                         f19 += fArr[i2];
                     }
                     bw0Var = bw0Var3;
@@ -446,7 +445,7 @@ public final class bw0 {
                     float f40 = fArr[i2];
                     float f41 = fArr[i2 + 1];
                     float f42 = fArr[i2 + 2];
-                    if (fArr[i2 + 3] != UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+                    if (fArr[i2 + 3] != 0.0f) {
                         bw0Var2 = bw0Var3;
                         z = 1;
                     } else {
@@ -458,7 +457,7 @@ public final class bw0 {
                     c = c3;
                     float f44 = f20;
                     i3 = i5;
-                    a(path, f43, f44, f38, f39, f40, f41, f42, z, fArr[i2 + 4] != UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT ? 1 : i6);
+                    a(path, f43, f44, f38, f39, f40, f41, f42, z, fArr[i2 + 4] != 0.0f ? 1 : i6);
                     f2 = f43 + fArr[i35];
                     f = f44 + fArr[i36];
                     f13 = f2;

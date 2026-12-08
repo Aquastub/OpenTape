@@ -48,8 +48,8 @@ public final /* synthetic */ class t2 implements Runnable {
                     activity.recreate();
                     return;
                 }
-                ?? r5 = 27;
-                ?? r6 = 26;
+                var r5 = 27;
+                var r6 = 26;
                 if (((i2 != 26 && i2 != 27) || method != null) && (x2.e != null || x2.d != null)) {
                     try {
                         Object obj2 = x2.c.get(activity);

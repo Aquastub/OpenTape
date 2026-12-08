@@ -5,7 +5,6 @@ import android.animation.AnimatorListenerAdapter;
 import android.view.View;
 import android.view.ViewPropertyAnimator;
 import androidx.recyclerview.widget.g;
-import com.unity3d.services.UnityAdsConstants;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes.dex */
@@ -31,10 +30,10 @@ public final class ot extends AnimatorListenerAdapter {
         int i = this.b;
         View view = this.c;
         if (i != 0) {
-            view.setTranslationX(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+            view.setTranslationX(0.0f);
         }
         if (this.d != 0) {
-            view.setTranslationY(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+            view.setTranslationY(0.0f);
         }
     }
 

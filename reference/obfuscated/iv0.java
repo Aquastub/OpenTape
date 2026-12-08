@@ -21,7 +21,6 @@ import com.owner.tapee.MainActivity;
 import com.owner.tapee.R;
 import com.owner.tapee.TapeeApp;
 import com.sun.jna.Function;
-import com.unity3d.services.UnityAdsConstants;
 import java.nio.ByteBuffer;
 import java.util.Arrays;
 import java.util.Calendar;
@@ -110,8 +109,8 @@ public abstract class iv0 {
     public Bitmap z;
     public int z0;
     public String b = "vhs1";
-    public float c = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
-    public float d = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+    public float c = 0.0f;
+    public float d = 0.0f;
     public boolean e = true;
     public yf1 k = ag1.d("vcr");
     public zf1 l = ag1.a("white");
@@ -194,7 +193,7 @@ public abstract class iv0 {
             int i4 = i3 * i;
             iArr2[i3] = -1;
             iArr3[i3] = -1;
-            Arrays.fill(fArr2, i4, i4 + i, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+            Arrays.fill(fArr2, i4, i4 + i, 0.0f);
             if (zArr[i3]) {
                 int i5 = 0;
                 while (true) {
@@ -204,7 +203,7 @@ public abstract class iv0 {
                     }
                     int i7 = i5 + 1;
                     int i8 = iArr[i5];
-                    if (fArr[i5 + i4] == UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+                    if (fArr[i5 + i4] == 0.0f) {
                         i6 = 0;
                     }
                     iArr[i7] = i8 + i6;
@@ -230,7 +229,7 @@ public abstract class iv0 {
                                 }
                             }
                             fArr2[i4 + i9] = f;
-                            if (f != UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+                            if (f != 0.0f) {
                                 if (iArr2[i3] < 0) {
                                     iArr2[i3] = i9;
                                 }
@@ -368,7 +367,7 @@ public abstract class iv0 {
         int ceil = (int) Math.ceil(3.0f * f);
         int i = (ceil * 2) + 1;
         float[] fArr = new float[i];
-        float f2 = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        float f2 = 0.0f;
         for (int i2 = -ceil; i2 <= ceil; i2++) {
             float exp = (float) Math.exp(((-i2) * i2) / ((2.0f * f) * f));
             fArr[i2 + ceil] = exp;
@@ -457,7 +456,7 @@ public abstract class iv0 {
             bitmapArr[this.q] = bitmap;
         }
         Canvas canvas = new Canvas(bitmap);
-        canvas.drawBitmap(this.q0, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, (Paint) null);
+        canvas.drawBitmap(this.q0, 0.0f, 0.0f, (Paint) null);
         if (this.r0) {
             int width = bitmap.getWidth();
             int height = bitmap.getHeight();
@@ -651,9 +650,9 @@ public abstract class iv0 {
     public final void T(Path path, float f) {
         float f2 = this.M;
         float f3 = 0.6f * f2 * f;
-        float f4 = f2 * UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT * f;
+        float f4 = f2 * 0.0f * f;
         this.B.setStrokeWidth(f3 * 2.0f);
-        int max = f4 > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT ? Math.max(1, (int) Math.ceil(f4)) : 0;
+        int max = f4 > 0.0f ? Math.max(1, (int) Math.ceil(f4)) : 0;
         for (int i = 0; i <= max; i++) {
             float f5 = max == 0 ? 0.0f : (i * f4) / max;
             this.A.save();
@@ -667,9 +666,9 @@ public abstract class iv0 {
     public final void U(String str, int i, int i2, float f, float f2, float f3) {
         float f4 = this.M;
         float f5 = 0.6f * f4 * f3;
-        float f6 = f4 * UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT * f3;
+        float f6 = f4 * 0.0f * f3;
         this.B.setStrokeWidth(f5 * 2.0f);
-        int max = f6 > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT ? Math.max(1, (int) Math.ceil(f6)) : 0;
+        int max = f6 > 0.0f ? Math.max(1, (int) Math.ceil(f6)) : 0;
         for (int i3 = 0; i3 <= max; i3++) {
             float f7 = max == 0 ? 0.0f : (i3 * f6) / max;
             this.A.drawText(str, i, i2, f + f7, f2 + f7, this.B);
@@ -921,7 +920,7 @@ public abstract class iv0 {
                 this.F0 = -1.0f;
             } else {
                 float f2 = this.F0;
-                if (f2 < UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+                if (f2 < 0.0f) {
                     f = i;
                 } else {
                     f = (i * 0.4f) + (f2 * 0.6f);
@@ -1017,7 +1016,7 @@ public abstract class iv0 {
                         fArr = fArr4;
                     }
                 } else {
-                    Arrays.fill(fArr, i7, i7 + width, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+                    Arrays.fill(fArr, i7, i7 + width, 0.0f);
                     i2 = rowBytes;
                 }
                 i6++;
@@ -1064,7 +1063,7 @@ public abstract class iv0 {
                             int i20 = (i13 * width) + i18;
                             i = i17;
                             int i21 = 0;
-                            f = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+                            f = 0.0f;
                             while (i21 < fArr3.length) {
                                 f += fArr3[i21] * fArr8[i20];
                                 i21++;
@@ -1072,7 +1071,7 @@ public abstract class iv0 {
                             }
                         } else {
                             i = i17;
-                            f = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+                            f = 0.0f;
                             for (int i22 = -length; i22 <= length; i22++) {
                                 f = (fArr3[i22 + length] * fArr8[(Math.min(i14, Math.max(0, i16 + i22)) * width) + i18]) + f;
                             }
@@ -1086,7 +1085,7 @@ public abstract class iv0 {
                 fArr6 = fArr8;
             }
             this.z.copyPixelsFromBuffer(ByteBuffer.wrap(this.D));
-            canvas.drawBitmap(this.z, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, this.C);
+            canvas.drawBitmap(this.z, 0.0f, 0.0f, this.C);
         }
     }
 
@@ -1314,8 +1313,8 @@ public abstract class iv0 {
         float b = j.b(this.s.getTextSize());
         a();
         float f3 = this.F0;
-        float f4 = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
-        int max = f3 < UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT ? -1 : Math.max(1, Math.min(999, Math.round(f3)));
+        float f4 = 0.0f;
+        int max = f3 < 0.0f ? -1 : Math.max(1, Math.min(999, Math.round(f3)));
         String num = max >= 0 ? Integer.toString(max) : null;
         if (num != null) {
             float F = F(num);
@@ -1609,7 +1608,7 @@ public abstract class iv0 {
         }
         T(path, 1.0f);
         Paint paint2 = this.w;
-        if (f11 > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+        if (f11 > 0.0f) {
             paint2.setStrokeWidth(f11);
         }
         paint2.setTextSize(max2);
@@ -1688,7 +1687,7 @@ public abstract class iv0 {
 
     public final float w(String str) {
         float measureText = this.s.measureText("0");
-        float f = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        float f = 0.0f;
         for (int i = 0; i < str.length(); i++) {
             char charAt = str.charAt(i);
             f += (charAt < '0' || charAt > '9') ? E(str, i, i + 1) : measureText;

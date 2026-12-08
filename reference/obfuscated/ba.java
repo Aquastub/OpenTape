@@ -1,6 +1,5 @@
 package defpackage;
 
-import com.unity3d.services.UnityAdsConstants;
 import java.util.Arrays;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
@@ -58,7 +57,7 @@ public final class ba {
                         f2 = 0.0f;
                     }
                     fArr[i] = f2;
-                    if (f2 == UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+                    if (f2 == 0.0f) {
                         int i7 = this.h;
                         int[] iArr2 = this.f;
                         if (i == i7) {
@@ -167,7 +166,7 @@ public final class ba {
             }
             i = this.f[i];
         }
-        return UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        return 0.0f;
     }
 
     public final int d() {
@@ -193,11 +192,11 @@ public final class ba {
             }
             i2 = this.f[i2];
         }
-        return UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        return 0.0f;
     }
 
     public final void g(ba1 ba1Var, float f) {
-        if (f == UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+        if (f == 0.0f) {
             h(ba1Var, true);
             return;
         }
@@ -303,7 +302,7 @@ public final class ba {
     public final float h(ba1 ba1Var, boolean z) {
         int i = this.h;
         if (i == -1) {
-            return UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+            return 0.0f;
         }
         int i2 = 0;
         int i3 = -1;
@@ -331,7 +330,7 @@ public final class ba {
             i3 = i;
             i = this.f[i];
         }
-        return UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        return 0.0f;
     }
 
     public final String toString() {

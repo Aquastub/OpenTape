@@ -6,7 +6,6 @@ import android.view.View;
 import android.widget.TextView;
 import com.google.android.material.carousel.CarouselLayoutManager;
 import com.owner.tapee.Premium.ProCtaButton;
-import com.unity3d.services.UnityAdsConstants;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes.dex */
@@ -52,7 +51,7 @@ public final /* synthetic */ class yf implements View.OnLayoutChangeListener {
                 int i11 = i4 - i2;
                 if (i11 > 0) {
                     if (i11 != i8 - i6 || textView.getPaint().getShader() == null) {
-                        textView.getPaint().setShader(new LinearGradient(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, textView.getPaddingTop(), UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, i11 - textView.getPaddingBottom(), uh.n, uh.o, Shader.TileMode.CLAMP));
+                        textView.getPaint().setShader(new LinearGradient(0.0f, textView.getPaddingTop(), 0.0f, i11 - textView.getPaddingBottom(), uh.n, uh.o, Shader.TileMode.CLAMP));
                         textView.invalidate();
                         break;
                     }

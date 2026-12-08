@@ -3,7 +3,6 @@ package defpackage;
 import android.view.View;
 import android.view.ViewPropertyAnimator;
 import androidx.recyclerview.widget.g;
-import com.unity3d.services.UnityAdsConstants;
 import java.util.ArrayList;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
@@ -48,10 +47,10 @@ public final class mt implements Runnable {
                         int i7 = i5 - i3;
                         int i8 = i6 - i4;
                         if (i7 != 0) {
-                            view.animate().translationX(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+                            view.animate().translationX(0.0f);
                         }
                         if (i8 != 0) {
-                            view.animate().translationY(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+                            view.animate().translationY(0.0f);
                         }
                         ViewPropertyAnimator animate = view.animate();
                         stVar.p.add(gVar);
@@ -81,13 +80,13 @@ public final class mt implements Runnable {
                             arrayList2.add(qtVar.a);
                             duration.translationX(qtVar.e - qtVar.c);
                             duration.translationY(qtVar.f - qtVar.d);
-                            duration.alpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT).setListener(new pt(stVar2, qtVar, duration, view2, 0)).start();
+                            duration.alpha(0.0f).setListener(new pt(stVar2, qtVar, duration, view2, 0)).start();
                         }
                         if (view3 != null) {
                             ViewPropertyAnimator animate2 = view3.animate();
                             arrayList2.add(qtVar.b);
                             c = 0;
-                            animate2.translationX(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT).translationY(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT).setDuration(j).alpha(1.0f).setListener(new pt(stVar2, qtVar, animate2, view3, 1)).start();
+                            animate2.translationX(0.0f).translationY(0.0f).setDuration(j).alpha(1.0f).setListener(new pt(stVar2, qtVar, animate2, view3, 1)).start();
                         } else {
                             c = 0;
                         }

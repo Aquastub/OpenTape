@@ -6,7 +6,6 @@ import android.os.Build;
 import android.util.Log;
 import android.util.TypedValue;
 import android.view.ViewConfiguration;
-import com.unity3d.services.UnityAdsConstants;
 import java.lang.reflect.Method;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
@@ -34,6 +33,6 @@ public abstract class qm1 {
             }
         }
         TypedValue typedValue = new TypedValue();
-        return context.getTheme().resolveAttribute(R.attr.listPreferredItemHeight, typedValue, true) ? typedValue.getDimension(context.getResources().getDisplayMetrics()) : UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        return context.getTheme().resolveAttribute(R.attr.listPreferredItemHeight, typedValue, true) ? typedValue.getDimension(context.getResources().getDisplayMetrics()) : 0.0f;
     }
 }

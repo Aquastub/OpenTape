@@ -1,12 +1,11 @@
 package defpackage;
 
 import android.os.Handler;
-import com.unity3d.services.UnityAdsConstants;
 
 /* loaded from: classes2.dex */
 public final class ot1 implements ht1 {
     public static ot1 e;
-    public float a = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+    public float a = 0.0f;
     public final hz0 b;
     public kt1 c;
     public gt1 d;

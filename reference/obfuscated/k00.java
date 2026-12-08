@@ -8,7 +8,6 @@ import android.view.accessibility.AccessibilityManager;
 import android.view.accessibility.AccessibilityNodeInfo;
 import com.google.android.material.chip.Chip;
 import com.google.protobuf.DescriptorProtos;
-import com.unity3d.services.UnityAdsConstants;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.WeakHashMap;
@@ -130,7 +129,7 @@ public abstract class k00 extends x0 {
                     while (true) {
                         if (parent instanceof View) {
                             View view = (View) parent;
-                            if (view.getAlpha() <= UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT || view.getVisibility() != 0) {
+                            if (view.getAlpha() <= 0.0f || view.getVisibility() != 0) {
                                 break;
                             }
                             parent = view.getParent();

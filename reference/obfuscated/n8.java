@@ -57,7 +57,6 @@ import com.google.firebase.perf.metrics.FrameMetricsCalculator;
 import com.google.firebase.perf.metrics.Trace;
 import com.google.firebase.perf.util.Optional;
 import com.google.firebase.perf.util.ScreenTraceUtil;
-import com.unity3d.services.UnityAdsConstants;
 import java.util.AbstractMap;
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -696,7 +695,7 @@ public class n8 implements q2, uf, zu, ly, bx0, yc1 {
                 gn1Var.b();
             }
             gn1 a = pm1.a(z7Var.K);
-            a.a(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+            a.a(0.0f);
             z7Var.N = a;
             a.d(new r7(this, 2));
         }
@@ -1238,13 +1237,13 @@ public class n8 implements q2, uf, zu, ly, bx0, yc1 {
     public n8(int i, int i2) {
         this.p = 17;
         this.q = new int[]{i, i2};
-        this.r = new float[]{UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 1.0f};
+        this.r = new float[]{0.0f, 1.0f};
     }
 
     public n8(int i, int i2, int i3) {
         this.p = 17;
         this.q = new int[]{i, i2, i3};
-        this.r = new float[]{UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 0.5f, 1.0f};
+        this.r = new float[]{0.0f, 0.5f, 1.0f};
     }
 
     public /* synthetic */ n8(int i, Object obj, Object obj2) {

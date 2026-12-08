@@ -7,7 +7,6 @@ import android.content.res.TypedArray;
 import android.graphics.Color;
 import android.graphics.Rect;
 import android.widget.FrameLayout;
-import com.unity3d.services.UnityAdsConstants;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes.dex */
@@ -38,9 +37,9 @@ public abstract class xf extends FrameLayout {
             Color.colorToHSV(color, fArr);
             valueOf = ColorStateList.valueOf(fArr[2] > 0.5f ? getResources().getColor(com.owner.tapee.R.color.cardview_light_background) : getResources().getColor(com.owner.tapee.R.color.cardview_dark_background));
         }
-        float dimension = obtainStyledAttributes.getDimension(3, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
-        float dimension2 = obtainStyledAttributes.getDimension(4, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
-        float dimension3 = obtainStyledAttributes.getDimension(5, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+        float dimension = obtainStyledAttributes.getDimension(3, 0.0f);
+        float dimension2 = obtainStyledAttributes.getDimension(4, 0.0f);
+        float dimension3 = obtainStyledAttributes.getDimension(5, 0.0f);
         this.p = obtainStyledAttributes.getBoolean(7, false);
         this.q = obtainStyledAttributes.getBoolean(6, true);
         int dimensionPixelSize = obtainStyledAttributes.getDimensionPixelSize(8, 0);

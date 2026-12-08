@@ -12,17 +12,16 @@ import android.graphics.Rect;
 import android.graphics.RectF;
 import android.graphics.Shader;
 import android.graphics.drawable.Drawable;
-import com.unity3d.services.UnityAdsConstants;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes2.dex */
 public final class uh extends Drawable {
     public static final int[] l = {-1, -6643285, -854793, -8551281, -1644051};
-    public static final float[] m = {UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 0.3f, 0.5f, 0.7f, 1.0f};
+    public static final float[] m = {0.0f, 0.3f, 0.5f, 0.7f, 1.0f};
     public static final int[] n = {-1, -1775380, -4998461, -1644052};
-    public static final float[] o = {UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 0.5f, 0.5f, 1.0f};
+    public static final float[] o = {0.0f, 0.5f, 0.5f, 1.0f};
     public static final int[] p = {-686807, -2282885, -7718215, -11445292};
-    public static final float[] q = {UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 0.45f, 0.7f, 1.0f};
+    public static final float[] q = {0.0f, 0.45f, 0.7f, 1.0f};
     public final float a;
     public final int[] b;
     public final float[] c;
@@ -66,15 +65,15 @@ public final class uh extends Drawable {
         Paint paint = this.e;
         canvas.drawRoundRect(rectF, f4, f4, paint);
         rectF.inset(f2, f2);
-        float max = Math.max(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, this.k - f2);
+        float max = Math.max(0.0f, this.k - f2);
         canvas.drawRoundRect(rectF, max, max, this.f);
         rectF.inset(f3, f3);
-        float max2 = Math.max(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, max - f3);
+        float max2 = Math.max(0.0f, max - f3);
         float f5 = (0.5f * f2) + max2;
         canvas.drawRoundRect(rectF, f5, f5, paint);
         float f6 = f2 * 0.8f;
         rectF.inset(f6, f6);
-        float max3 = Math.max(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, max2 - f6);
+        float max3 = Math.max(0.0f, max2 - f6);
         canvas.drawRoundRect(rectF, max3, max3, this.g);
         canvas.drawPath(this.j, this.h);
     }
@@ -105,7 +104,7 @@ public final class uh extends Drawable {
         float f4 = rect.bottom;
         Shader.TileMode tileMode = Shader.TileMode.CLAMP;
         this.f.setShader(new LinearGradient(f, f2, f3, f4, this.b, this.c, tileMode));
-        this.g.setShader(new LinearGradient(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, rect.top, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, rect.bottom, -15329766, -16448250, tileMode));
+        this.g.setShader(new LinearGradient(0.0f, rect.top, 0.0f, rect.bottom, -15329766, -16448250, tileMode));
         float f5 = 0.3f * height;
         float f6 = f5 / 20.0f;
         Path k = fu1.k("M6.23,20.23l1.77,1.77l10,-10l-10,-10l-1.77,1.77l8.23,8.23z");
@@ -117,7 +116,7 @@ public final class uh extends Drawable {
         path.reset();
         k.transform(matrix, path);
         float f8 = rect.top + f7;
-        this.h.setShader(new LinearGradient(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, f8, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, f8 + f5, n, o, tileMode));
+        this.h.setShader(new LinearGradient(0.0f, f8, 0.0f, f8 + f5, n, o, tileMode));
     }
 
     @Override // android.graphics.drawable.Drawable

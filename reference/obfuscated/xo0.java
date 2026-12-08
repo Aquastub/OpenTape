@@ -10,7 +10,6 @@ import android.view.ViewGroup;
 import android.widget.ImageView;
 import com.owner.tapee.MainActivity;
 import com.owner.tapee.R;
-import com.unity3d.services.UnityAdsConstants;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes2.dex */
@@ -93,7 +92,7 @@ public final class xo0 {
         if (c()) {
             this.k++;
             d();
-            this.b.animate().alpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT).setDuration(220L).withEndAction(new to0(this, 0)).start();
+            this.b.animate().alpha(0.0f).setDuration(220L).withEndAction(new to0(this, 0)).start();
             this.a.h0(false);
         }
     }

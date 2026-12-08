@@ -13,7 +13,6 @@ import android.graphics.RectF;
 import android.graphics.Shader;
 import android.graphics.drawable.Drawable;
 import com.sun.jna.Function;
-import com.unity3d.services.UnityAdsConstants;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes2.dex */
@@ -54,7 +53,7 @@ public final class ni extends Drawable {
         path.reset();
         RectF rectF2 = this.i;
         rectF2.set(rectF);
-        rectF2.offset(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, f);
+        rectF2.offset(0.0f, f);
         float f2 = this.m;
         path.addRoundRect(rectF2, f2, f2, Path.Direction.CW);
     }
@@ -102,7 +101,7 @@ public final class ni extends Drawable {
             rectF2.set(rectF);
             float f5 = this.d / 2.0f;
             rectF2.inset(f5, f5);
-            float max = Math.max(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, this.m - f5);
+            float max = Math.max(0.0f, this.m - f5);
             canvas.drawRoundRect(rectF2, max, max, paint3);
         }
     }
@@ -125,16 +124,16 @@ public final class ni extends Drawable {
         rectF.set(f + f2, rect.top + f2, rect.right - f2, rect.bottom - f2);
         float max = Math.max(1.0f, rectF.width());
         float max2 = Math.max(1.0f, rectF.height());
-        this.m = Math.max(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, this.b - f2);
+        this.m = Math.max(0.0f, this.b - f2);
         mi miVar = this.a;
-        RadialGradient radialGradient = new RadialGradient(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 1.0f, new int[]{miVar.a, miVar.b, miVar.c}, new float[]{UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 0.55f, 1.0f}, Shader.TileMode.CLAMP);
+        RadialGradient radialGradient = new RadialGradient(0.0f, 0.0f, 1.0f, new int[]{miVar.a, miVar.b, miVar.c}, new float[]{0.0f, 0.55f, 1.0f}, Shader.TileMode.CLAMP);
         Matrix matrix = new Matrix();
         matrix.setScale(max * 1.2f, 0.95f * max2);
         matrix.postTranslate(rectF.centerX(), (max2 * 0.18f) + rectF.top);
         radialGradient.setLocalMatrix(matrix);
         this.f.setShader(radialGradient);
         Path path = this.j;
-        a(path, rectF, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+        a(path, rectF, 0.0f);
         Path path2 = new Path();
         float f3 = this.d;
         a(path2, rectF, f3);

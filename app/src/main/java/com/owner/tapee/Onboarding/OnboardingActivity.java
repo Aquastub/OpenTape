@@ -26,6 +26,7 @@ import android.view.View;
 import android.view.animation.DecelerateInterpolator;
 import android.widget.ImageView;
 import android.widget.TextView;
+import com.google.android.gms.internal.ads.zzbtp;
 import com.owner.tapee.MainActivity;
 import com.owner.tapee.Onboarding.OnboardingActivity;
 import com.owner.tapee.TapeeApp;
@@ -107,6 +108,7 @@ public class OnboardingActivity extends g7 {
 
     public static void p(Activity activity) {
         try {
+            zzbtp zzbtpVar = z4.a;
             z4.o = SystemClock.elapsedRealtime();
             activity.startActivity(new Intent("android.settings.APPLICATION_DETAILS_SETTINGS", Uri.fromParts("package", activity.getPackageName(), null)));
         } catch (Exception e) {

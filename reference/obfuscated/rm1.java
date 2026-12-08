@@ -9,7 +9,6 @@ import android.view.ViewConfiguration;
 import android.view.ViewParent;
 import android.widget.OverScroller;
 import androidx.coordinatorlayout.widget.CoordinatorLayout;
-import com.unity3d.services.UnityAdsConstants;
 import java.util.Arrays;
 import java.util.WeakHashMap;
 
@@ -58,10 +57,10 @@ public final class rm1 {
         this.c = -1;
         float[] fArr = this.d;
         if (fArr != null) {
-            Arrays.fill(fArr, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
-            Arrays.fill(this.e, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
-            Arrays.fill(this.f, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
-            Arrays.fill(this.g, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+            Arrays.fill(fArr, 0.0f);
+            Arrays.fill(this.e, 0.0f);
+            Arrays.fill(this.f, 0.0f);
+            Arrays.fill(this.g, 0.0f);
             Arrays.fill(this.h, 0);
             Arrays.fill(this.i, 0);
             Arrays.fill(this.j, 0);
@@ -319,7 +318,7 @@ public final class rm1 {
             if (actionMasked == 3) {
                 if (this.a == 1) {
                     this.s = true;
-                    scVar.O(this.r, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+                    scVar.O(this.r, 0.0f, 0.0f);
                     this.s = false;
                     if (this.a == 1) {
                         n(0);
@@ -454,7 +453,7 @@ public final class rm1 {
         if (abs < f2) {
             xVelocity = 0.0f;
         } else if (abs > f) {
-            xVelocity = xVelocity > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT ? f : -f;
+            xVelocity = xVelocity > 0.0f ? f : -f;
         }
         float yVelocity = this.l.getYVelocity(this.c);
         float abs2 = Math.abs(yVelocity);
@@ -462,7 +461,7 @@ public final class rm1 {
             f = 0.0f;
         } else if (abs2 <= f) {
             f = yVelocity;
-        } else if (yVelocity <= UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+        } else if (yVelocity <= 0.0f) {
             f = -f;
         }
         this.s = true;

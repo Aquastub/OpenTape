@@ -8,7 +8,6 @@ import android.graphics.drawable.StateListDrawable;
 import androidx.recyclerview.widget.RecyclerView;
 import androidx.recyclerview.widget.e;
 import com.sun.jna.Function;
-import com.unity3d.services.UnityAdsConstants;
 import java.util.ArrayList;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
@@ -46,7 +45,7 @@ public final class c10 extends z01 {
     public final int[] y = new int[2];
 
     public c10(RecyclerView recyclerView, StateListDrawable stateListDrawable, Drawable drawable, StateListDrawable stateListDrawable2, Drawable drawable2, int i, int i2, int i3) {
-        ValueAnimator ofFloat = ValueAnimator.ofFloat(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 1.0f);
+        ValueAnimator ofFloat = ValueAnimator.ofFloat(0.0f, 1.0f);
         this.z = ofFloat;
         this.A = 0;
         ab abVar = new ab(this, 5);
@@ -144,9 +143,9 @@ public final class c10 extends z01 {
                     canvas.scale(-1.0f, 1.0f);
                     canvas.translate(-i3, -i7);
                 } else {
-                    canvas.translate(i4, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+                    canvas.translate(i4, 0.0f);
                     drawable.draw(canvas);
-                    canvas.translate(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, i7);
+                    canvas.translate(0.0f, i7);
                     stateListDrawable.draw(canvas);
                     canvas.translate(-i4, -i7);
                 }
@@ -164,9 +163,9 @@ public final class c10 extends z01 {
                 int i17 = this.j;
                 Drawable drawable2 = this.h;
                 drawable2.setBounds(0, 0, i16, i17);
-                canvas.translate(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, i12);
+                canvas.translate(0.0f, i12);
                 drawable2.draw(canvas);
-                canvas.translate(i15, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+                canvas.translate(i15, 0.0f);
                 stateListDrawable2.draw(canvas);
                 canvas.translate(-i15, -i12);
             }

@@ -10,7 +10,6 @@ import android.view.View;
 import android.view.ViewGroup;
 import androidx.constraintlayout.widget.ConstraintLayout;
 import com.google.ads.mediation.facebook.FacebookMediationAdapter;
-import com.unity3d.services.UnityAdsConstants;
 import java.util.Arrays;
 import java.util.HashMap;
 
@@ -113,7 +112,7 @@ public abstract class bm extends View {
             View viewById = constraintLayout.getViewById(this.p[i]);
             if (viewById != null) {
                 viewById.setVisibility(visibility);
-                if (elevation > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+                if (elevation > 0.0f) {
                     viewById.setTranslationZ(viewById.getTranslationZ() + elevation);
                 }
             }

@@ -2,7 +2,6 @@ package defpackage;
 
 import android.animation.Animator;
 import android.animation.AnimatorListenerAdapter;
-import com.unity3d.services.UnityAdsConstants;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes.dex */
@@ -26,7 +25,7 @@ public final class a10 extends AnimatorListenerAdapter {
             return;
         }
         c10 c10Var = this.b;
-        if (((Float) c10Var.z.getAnimatedValue()).floatValue() == UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+        if (((Float) c10Var.z.getAnimatedValue()).floatValue() == 0.0f) {
             c10Var.A = 0;
             c10Var.g(0);
         } else {

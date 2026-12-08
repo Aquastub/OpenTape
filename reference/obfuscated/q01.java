@@ -5,7 +5,6 @@ import android.view.ViewPropertyAnimator;
 import androidx.recyclerview.widget.RecyclerView;
 import androidx.recyclerview.widget.d;
 import androidx.recyclerview.widget.g;
-import com.unity3d.services.UnityAdsConstants;
 import java.util.ArrayList;
 import java.util.WeakHashMap;
 
@@ -64,7 +63,7 @@ public final class q01 implements Runnable {
                             ArrayList arrayList5 = arrayList;
                             ViewPropertyAnimator animate = view.animate();
                             stVar.q.add(gVar);
-                            animate.setDuration(j).alpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT).setListener(new nt(stVar, gVar, animate, view)).start();
+                            animate.setDuration(j).alpha(0.0f).setListener(new nt(stVar, gVar, animate, view)).start();
                             arrayList = arrayList5;
                             isEmpty = isEmpty;
                             isEmpty2 = isEmpty2;

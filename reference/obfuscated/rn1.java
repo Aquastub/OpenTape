@@ -1,6 +1,5 @@
 package defpackage;
 
-import com.unity3d.services.UnityAdsConstants;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes.dex */
@@ -37,7 +36,7 @@ public final class rn1 {
         if (d > 1.0d) {
             exp = 1.0f;
         } else if (d < 0.0d) {
-            exp = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+            exp = 0.0f;
         }
         float[] fArr6 = {(((100.0f / f6) * exp) + 1.0f) - exp, (((100.0f / f7) * exp) + 1.0f) - exp, (((100.0f / f8) * exp) + 1.0f) - exp};
         float f9 = 1.0f / ((5.0f * m0) + 1.0f);

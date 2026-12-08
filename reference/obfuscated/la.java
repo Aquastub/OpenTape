@@ -1,6 +1,5 @@
 package defpackage;
 
-import com.unity3d.services.UnityAdsConstants;
 import java.util.ArrayList;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
@@ -8,7 +7,7 @@ import java.util.ArrayList;
 public class la {
     public final ba d;
     public ba1 a = null;
-    public float b = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+    public float b = 0.0f;
     public final ArrayList c = new ArrayList();
     public boolean e = false;
 
@@ -70,7 +69,7 @@ public class la {
     }
 
     public boolean e() {
-        return this.a == null && this.b == UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT && this.d.d() == 0;
+        return this.a == null && this.b == 0.0f && this.d.d() == 0;
     }
 
     public final ba1 f(boolean[] zArr, ba1 ba1Var) {
@@ -81,7 +80,7 @@ public class la {
         float f = 0.0f;
         for (int i2 = 0; i2 < d; i2++) {
             float f2 = baVar.f(i2);
-            if (f2 < UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+            if (f2 < 0.0f) {
                 ba1 e = baVar.e(i2);
                 if ((zArr == null || !zArr[e.q]) && e != ba1Var && (((i = e.A) == 3 || i == 4) && f2 < f)) {
                     f = f2;

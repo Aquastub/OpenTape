@@ -33,7 +33,6 @@ import com.owner.tapee.MainActivity;
 import com.owner.tapee.Premium.ProCtaButton;
 import com.owner.tapee.R;
 import com.owner.tapee.TapeeApp;
-import com.unity3d.services.UnityAdsConstants;
 import java.lang.annotation.Annotation;
 import java.lang.reflect.InvocationTargetException;
 import java.lang.reflect.Method;
@@ -425,10 +424,10 @@ public abstract class us1 {
 
     public static LayerDrawable P(Context context, float f) {
         float f2 = context.getResources().getDisplayMetrics().density * 1.2f;
-        ShapeDrawable i0 = i0(R(f), new int[]{-16645629, -16250870, -15329767}, new float[]{UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 0.5f, 1.0f});
-        ShapeDrawable i02 = i0(R(f), new int[]{-1291845632, 0}, new float[]{UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 0.18f});
+        ShapeDrawable i0 = i0(R(f), new int[]{-16645629, -16250870, -15329767}, new float[]{0.0f, 0.5f, 1.0f});
+        ShapeDrawable i02 = i0(R(f), new int[]{-1291845632, 0}, new float[]{0.0f, 0.18f});
         float f3 = f2 / 2.0f;
-        ShapeDrawable i03 = i0(R(f - f3), new int[]{-436207616, 0, 0, 704643071}, new float[]{UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 0.25f, 0.75f, 1.0f});
+        ShapeDrawable i03 = i0(R(f - f3), new int[]{-436207616, 0, 0, 704643071}, new float[]{0.0f, 0.25f, 0.75f, 1.0f});
         i03.getPaint().setStyle(Paint.Style.STROKE);
         i03.getPaint().setStrokeWidth(f2);
         LayerDrawable layerDrawable = new LayerDrawable(new Drawable[]{i0, i02, i03});
@@ -557,7 +556,7 @@ public abstract class us1 {
         if (visibility != 0) {
             return "viewNotVisible";
         }
-        if (view.getAlpha() == UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+        if (view.getAlpha() == 0.0f) {
             return "viewAlphaZero";
         }
         return null;
@@ -701,7 +700,7 @@ public abstract class us1 {
         float f = activity.getResources().getDisplayMetrics().density * 20.0f;
         int color = activity.getColor(R.color.proSurface);
         int i2 = (int) (activity.getResources().getDisplayMetrics().density * 2.0f);
-        float max = Math.max(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, f - i2);
+        float max = Math.max(0.0f, f - i2);
         int color2 = activity.getColor(R.color.proGradientStart);
         int color3 = activity.getColor(R.color.proGradientEnd);
         by0 by0Var = new by0(f, new int[]{color2, color3, -11907241, color3, color2});

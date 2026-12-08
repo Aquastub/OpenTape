@@ -17,7 +17,6 @@ import com.google.android.gms.internal.play_billing.zzc;
 import com.google.android.gms.internal.play_billing.zzer;
 import com.google.android.gms.internal.play_billing.zzes;
 import com.google.android.gms.internal.play_billing.zzim;
-import com.unity3d.services.UnityAdsConstants;
 import java.io.Closeable;
 import java.io.DataOutputStream;
 import java.io.File;
@@ -53,7 +52,7 @@ public abstract class sc {
     public static final eb n = new eb(15);
 
     public static float A(EdgeEffect edgeEffect) {
-        return Build.VERSION.SDK_INT >= 31 ? mx.b(edgeEffect) : UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        return Build.VERSION.SDK_INT >= 31 ? mx.b(edgeEffect) : 0.0f;
     }
 
     public static boolean D(int i2, Rect rect, Rect rect2) {
@@ -145,7 +144,7 @@ public abstract class sc {
                 linkedHashMap2.put(new File(databasePath2.getPath() + str), new File(file.getPath() + str));
             }
             if (linkedHashMap2.isEmpty()) {
-                ?? singletonMap = Collections.singletonMap(databasePath2, file);
+                var singletonMap = Collections.singletonMap(databasePath2, file);
                 singletonMap.getClass();
                 linkedHashMap = singletonMap;
             } else {

@@ -4,7 +4,6 @@ import android.content.Context;
 import android.database.ContentObserver;
 import android.media.AudioManager;
 import android.os.Handler;
-import com.unity3d.services.UnityAdsConstants;
 import com.unity3d.services.core.device.MimeTypes;
 import java.util.Collections;
 import java.util.Iterator;
@@ -31,7 +30,7 @@ public final class kt1 extends ContentObserver {
         int streamMaxVolume = audioManager.getStreamMaxVolume(3);
         this.c.getClass();
         if (streamMaxVolume <= 0 || streamVolume <= 0) {
-            return UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+            return 0.0f;
         }
         float f = streamVolume / streamMaxVolume;
         if (f > 1.0f) {

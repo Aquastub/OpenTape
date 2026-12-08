@@ -5,7 +5,6 @@ import android.graphics.Canvas;
 import android.graphics.Paint;
 import android.graphics.Path;
 import com.owner.tapee.Premium.TwinkleStar;
-import com.unity3d.services.UnityAdsConstants;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes2.dex */
@@ -33,9 +32,9 @@ public final class ni1 {
     public final void a(Canvas canvas, float f, float f2, float f3, long j) {
         float[] fArr = this.d;
         TwinkleStar.e(j, fArr);
-        if (fArr[1] > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+        if (fArr[1] > 0.0f) {
             float f4 = fArr[2];
-            if (f4 <= UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+            if (f4 <= 0.0f) {
                 return;
             }
             int round = Math.round(f4 * 255.0f);

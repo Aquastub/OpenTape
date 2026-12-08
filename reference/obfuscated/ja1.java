@@ -2,7 +2,6 @@ package defpackage;
 
 import android.util.Log;
 import android.view.View;
-import com.unity3d.services.UnityAdsConstants;
 import java.util.ArrayList;
 import java.util.HashSet;
 
@@ -154,9 +153,9 @@ public final class ja1 {
         View H2 = this.c.H();
         if (H2.getParent() == null) {
             k70Var.b();
-            H2.setAlpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+            H2.setAlpha(0.0f);
         }
-        if (H2.getAlpha() == UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT && H2.getVisibility() == 0) {
+        if (H2.getAlpha() == 0.0f && H2.getVisibility() == 0) {
             H2.setVisibility(4);
         }
         g60 g60Var = h60Var2.Z;

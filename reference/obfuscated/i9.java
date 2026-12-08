@@ -14,7 +14,6 @@ import android.util.TypedValue;
 import android.view.inputmethod.EditorInfo;
 import android.view.inputmethod.InputConnection;
 import android.widget.TextView;
-import com.unity3d.services.UnityAdsConstants;
 import java.lang.ref.WeakReference;
 import java.util.Arrays;
 
@@ -209,7 +208,7 @@ public final class i9 {
             textView.setAllCaps(obtainStyledAttributes.getBoolean(14, false));
         }
         if (obtainStyledAttributes.hasValue(0) && obtainStyledAttributes.getDimensionPixelSize(0, -1) == 0) {
-            textView.setTextSize(0, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+            textView.setTextSize(0, 0.0f);
         }
         boolean p = p(context, t9Var);
         t9Var.t();

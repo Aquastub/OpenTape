@@ -36,7 +36,6 @@ import androidx.appcompat.widget.ActionBarOverlayLayout;
 import androidx.appcompat.widget.ActionMenuView;
 import androidx.appcompat.widget.ContentFrameLayout;
 import com.google.ads.mediation.facebook.FacebookMediationAdapter;
-import com.unity3d.services.UnityAdsConstants;
 import java.lang.ref.WeakReference;
 import java.lang.reflect.InvocationTargetException;
 import java.lang.reflect.Method;
@@ -170,7 +169,7 @@ public final class z7 extends o7 implements kp0, LayoutInflater.Factory2 {
     public static Configuration u(Context context, int i, ul0 ul0Var, Configuration configuration, boolean z) {
         int i2 = i != 1 ? i != 2 ? z ? 0 : context.getApplicationContext().getResources().getConfiguration().uiMode & 48 : 32 : 16;
         Configuration configuration2 = new Configuration();
-        configuration2.fontScale = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        configuration2.fontScale = 0.0f;
         if (configuration != null) {
             configuration2.setTo(configuration);
         }

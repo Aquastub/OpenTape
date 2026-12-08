@@ -1,6 +1,5 @@
 package defpackage;
 
-import com.unity3d.services.UnityAdsConstants;
 import java.lang.ref.WeakReference;
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -90,8 +89,8 @@ public final class wm extends vm {
         qbVar.j = 0;
         boolean z = qbVar.a == 3;
         boolean z2 = qbVar.b == 3;
-        boolean z3 = z && vmVar.W > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
-        boolean z4 = z2 && vmVar.W > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        boolean z3 = z && vmVar.W > 0.0f;
+        boolean z4 = z2 && vmVar.W > 0.0f;
         if (z && vmVar.t(0) && vmVar.r == 0 && !z3) {
             qbVar.a = 2;
             if (z2 && vmVar.s == 0) {

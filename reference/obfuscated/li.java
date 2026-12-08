@@ -11,7 +11,6 @@ import android.graphics.Rect;
 import android.graphics.RectF;
 import android.graphics.Shader;
 import android.graphics.drawable.Drawable;
-import com.unity3d.services.UnityAdsConstants;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes2.dex */
@@ -70,7 +69,7 @@ public final class li extends Drawable {
         float f = rect.top;
         float f2 = rect.bottom;
         Shader.TileMode tileMode = Shader.TileMode.CLAMP;
-        this.c.setShader(new LinearGradient(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, f, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, f2, -14803423, -15461354, tileMode));
+        this.c.setShader(new LinearGradient(0.0f, f, 0.0f, f2, -14803423, -15461354, tileMode));
         float f3 = this.b;
         float max = Math.max(1.0f, f3);
         float f4 = f3 * 2.0f;
@@ -83,14 +82,14 @@ public final class li extends Drawable {
             rectF2.set(f5 - max, rect.top, f5, rect.bottom);
             float f6 = rectF2.left;
             rectF.set(f6 - f4, rect.top, f6, rect.bottom);
-            paint.setShader(new LinearGradient(rectF.left, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, rectF.right, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 16777215, 536870911, tileMode));
+            paint.setShader(new LinearGradient(rectF.left, 0.0f, rectF.right, 0.0f, 16777215, 536870911, tileMode));
             return;
         }
         float f7 = rect.left;
         rectF2.set(f7, rect.top, max + f7, rect.bottom);
         float f8 = rectF2.right;
         rectF.set(f8, rect.top, f4 + f8, rect.bottom);
-        paint.setShader(new LinearGradient(rectF.left, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, rectF.right, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 536870911, 16777215, tileMode));
+        paint.setShader(new LinearGradient(rectF.left, 0.0f, rectF.right, 0.0f, 536870911, 16777215, tileMode));
     }
 
     @Override // android.graphics.drawable.Drawable

@@ -10,7 +10,6 @@ import android.os.Looper;
 import android.util.Log;
 import android.view.Surface;
 import cn.ezandroid.lib.ezfilter.core.environment.SurfaceFitView;
-import com.unity3d.services.UnityAdsConstants;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes.dex */
@@ -197,8 +196,8 @@ public final class am1 extends t00 implements SurfaceTexture.OnFrameAvailableLis
                 this.i0 = false;
                 ytVar.reset();
                 this.W.setDataSource(this.a0, this.Z);
-                this.k0 = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
-                this.j0 = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+                this.k0 = 0.0f;
+                this.j0 = 0.0f;
                 C();
                 this.W.setSurface(this.Y);
                 this.W.prepareAsync();

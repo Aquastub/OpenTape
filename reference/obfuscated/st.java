@@ -5,7 +5,6 @@ import android.animation.ValueAnimator;
 import android.view.View;
 import androidx.recyclerview.widget.d;
 import androidx.recyclerview.widget.g;
-import com.unity3d.services.UnityAdsConstants;
 import java.util.ArrayList;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
@@ -58,7 +57,7 @@ public final class st extends d {
         l(gVar2);
         gVar2.itemView.setTranslationX(-((int) ((i - i3) - translationX)));
         gVar2.itemView.setTranslationY(-((int) ((i2 - i4) - translationY)));
-        gVar2.itemView.setAlpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+        gVar2.itemView.setAlpha(0.0f);
         ArrayList arrayList = this.k;
         qt qtVar = new qt();
         qtVar.a = gVar;
@@ -86,8 +85,8 @@ public final class st extends d {
                 break;
             }
             if (((rt) arrayList4.get(size)).a == gVar) {
-                view.setTranslationY(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
-                view.setTranslationX(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+                view.setTranslationY(0.0f);
+                view.setTranslationX(0.0f);
                 c(gVar);
                 arrayList4.remove(size);
             }
@@ -116,8 +115,8 @@ public final class st extends d {
                     break;
                 }
                 if (((rt) arrayList6.get(size4)).a == gVar) {
-                    view.setTranslationY(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
-                    view.setTranslationX(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+                    view.setTranslationY(0.0f);
+                    view.setTranslationX(0.0f);
                     c(gVar);
                     arrayList6.remove(size4);
                     if (arrayList6.isEmpty()) {
@@ -162,8 +161,8 @@ public final class st extends d {
             }
             rt rtVar = (rt) arrayList7.get(size);
             View view = rtVar.a.itemView;
-            view.setTranslationY(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
-            view.setTranslationX(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+            view.setTranslationY(0.0f);
+            view.setTranslationX(0.0f);
             c(rtVar.a);
             arrayList7.remove(size);
         }
@@ -200,8 +199,8 @@ public final class st extends d {
                 for (int size6 = arrayList8.size() - 1; size6 >= 0; size6--) {
                     rt rtVar2 = (rt) arrayList8.get(size6);
                     View view2 = rtVar2.a.itemView;
-                    view2.setTranslationY(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
-                    view2.setTranslationX(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+                    view2.setTranslationY(0.0f);
+                    view2.setTranslationX(0.0f);
                     c(rtVar2.a);
                     arrayList8.remove(size6);
                     if (arrayList8.isEmpty()) {
@@ -317,8 +316,8 @@ public final class st extends d {
             qtVar.a = null;
         }
         gVar.itemView.setAlpha(1.0f);
-        gVar.itemView.setTranslationX(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
-        gVar.itemView.setTranslationY(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+        gVar.itemView.setTranslationX(0.0f);
+        gVar.itemView.setTranslationY(0.0f);
         c(gVar);
         return true;
     }

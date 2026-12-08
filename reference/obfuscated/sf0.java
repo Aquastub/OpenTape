@@ -7,7 +7,16 @@ import java.util.HashMap;
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes2.dex */
 public abstract class sf0 implements ve1 {
-    public static final of0 p;
+    private final String enumName;
+    private final int enumOrdinal;
+
+    protected sf0() { this("DayOfQuarter", 0); }
+    protected sf0(String name, int ordinal) { this.enumName = name; this.enumOrdinal = ordinal; }
+    public final String name() { return this.enumName; }
+    public final int ordinal() { return this.enumOrdinal; }
+    @Override public String toString() { return this.enumName; }
+
+    public static final sf0 p;
     public static final pf0 q;
     public static final qf0 r;
     public static final rf0 s;
@@ -17,7 +26,7 @@ public abstract class sf0 implements ve1 {
     /* JADX WARN: Multi-variable type inference failed */
     /* JADX WARN: Type inference failed for: r0v0, types: [of0] */
     static {
-        ?? r0 = new sf0() { // from class: of0
+        var r0 = new sf0() { // from class: of0
             @Override // defpackage.ve1
             public final boolean d(te1 te1Var) {
                 return te1Var.m(vh.DAY_OF_YEAR) && te1Var.m(vh.MONTH_OF_YEAR) && te1Var.m(vh.YEAR) && ai.d(te1Var).equals(nf0.p);
@@ -164,7 +173,8 @@ public abstract class sf0 implements ve1 {
     }
 
     public static sf0 valueOf(String str) {
-        return (sf0) Enum.valueOf(sf0.class, str);
+        for (sf0 value : values()) if (value.name().equals(str)) return value;
+        throw new IllegalArgumentException("No enum constant " + str);
     }
 
     public static sf0[] values() {

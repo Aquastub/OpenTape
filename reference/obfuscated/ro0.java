@@ -13,7 +13,6 @@ import cn.ezandroid.lib.ezfilter.core.environment.SurfaceFitView;
 import com.owner.tapee.MainActivity;
 import com.owner.tapee.R;
 import com.owner.tapee.TapeeApp;
-import com.unity3d.services.UnityAdsConstants;
 import java.io.IOException;
 import java.io.InputStream;
 
@@ -538,7 +537,7 @@ public final class ro0 {
         float A = TapeeApp.v.A();
         MainActivity mainActivity = this.a;
         float f2 = 1.0f;
-        if (A <= UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+        if (A <= 0.0f) {
             po0Var = new po0(size, 1.0f, 1.0f);
         } else {
             float width = size.getWidth() / size.getHeight();
@@ -599,7 +598,7 @@ public final class ro0 {
         zl1Var.l = width;
         zl1Var.m = height;
         zl1Var.g = false;
-        zl1Var.h = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        zl1Var.h = 0.0f;
         zl1Var.d = "";
         zl1Var.b = true;
         zl1Var.c = true;

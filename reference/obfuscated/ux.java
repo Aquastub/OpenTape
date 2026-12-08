@@ -30,7 +30,7 @@ public final class ux {
         }
         this.a = 0L;
         int i = (d - 1) >>> 6;
-        ?? r3 = new long[i];
+        var r3 = new long[i];
         if ((d & 63) != 0) {
             r3[i - 1] = (-1) << d;
         }

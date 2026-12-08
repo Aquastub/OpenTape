@@ -24,7 +24,6 @@ import android.view.Surface;
 import cn.ezandroid.lib.ezfilter.core.environment.SurfaceFitView;
 import com.google.protobuf.DescriptorProtos;
 import com.sun.jna.Function;
-import com.unity3d.services.UnityAdsConstants;
 import java.util.Arrays;
 import java.util.Collections;
 
@@ -171,7 +170,7 @@ public final class af extends t00 implements SurfaceTexture.OnFrameAvailableList
                         this.N0 = ((Float) range2.getUpper()).floatValue();
                         this.R0 = true;
                     }
-                    if (this.R0 && range2 != null && ((Float) range2.getLower()).floatValue() > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT && ((Float) range2.getLower()).floatValue() < 1.0f) {
+                    if (this.R0 && range2 != null && ((Float) range2.getLower()).floatValue() > 0.0f && ((Float) range2.getLower()).floatValue() < 1.0f) {
                         this.O0 = ((Float) range2.getLower()).floatValue();
                     }
                 }
@@ -235,7 +234,7 @@ public final class af extends t00 implements SurfaceTexture.OnFrameAvailableList
             createCaptureRequest.set(CaptureRequest.FLASH_MODE, Integer.valueOf(afVar.q0 ? 2 : 0));
             afVar.o0 = createCaptureRequest;
             float M = afVar.M();
-            if (M > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT && afVar.Y(M)) {
+            if (M > 0.0f && afVar.Y(M)) {
                 afVar.T0 = M;
             }
             cameraCaptureSession.setRepeatingRequest(createCaptureRequest.build(), afVar.o1, afVar.m0);
@@ -268,7 +267,7 @@ public final class af extends t00 implements SurfaceTexture.OnFrameAvailableList
 
     public static float E(af afVar, Float f, Rect rect) {
         if (afVar.R0) {
-            if (f == null || f.floatValue() <= UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+            if (f == null || f.floatValue() <= 0.0f) {
                 return -1.0f;
             }
             return f.floatValue();
@@ -291,7 +290,7 @@ public final class af extends t00 implements SurfaceTexture.OnFrameAvailableList
     }
 
     public static Size K(Size size, float f) {
-        if (f <= UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+        if (f <= 0.0f) {
             f = 1.0f;
         }
         int height = size.getHeight();
@@ -672,7 +671,7 @@ public final class af extends t00 implements SurfaceTexture.OnFrameAvailableList
 
     public final void a0(boolean z) {
         float M = M();
-        if (M < UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+        if (M < 0.0f) {
             return;
         }
         float I = I();
@@ -760,7 +759,7 @@ public final class af extends t00 implements SurfaceTexture.OnFrameAvailableList
             T = System.nanoTime();
         }
         float f2 = this.n1;
-        if (z && f2 > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT && Math.abs(f - f2) <= f2 * 0.002f) {
+        if (z && f2 > 0.0f && Math.abs(f - f2) <= f2 * 0.002f) {
             this.n1 = -1.0f;
             long j2 = T - this.m1;
             if (j2 > 0) {
@@ -774,7 +773,7 @@ public final class af extends t00 implements SurfaceTexture.OnFrameAvailableList
             return;
         }
         float M = M();
-        if (M > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT && Math.abs(f - M) <= M * 0.05f) {
+        if (M > 0.0f && Math.abs(f - M) <= M * 0.05f) {
             this.U0 = null;
             o4Var.run();
         }

@@ -14,7 +14,6 @@ import android.os.Looper;
 import android.os.Trace;
 import android.text.TextUtils;
 import android.util.Log;
-import com.unity3d.services.UnityAdsConstants;
 import java.io.IOException;
 import java.lang.reflect.Method;
 import java.util.ArrayList;
@@ -270,7 +269,7 @@ public abstract class pi1 {
         }
         c.setTextSize(10.0f);
         c.setTypeface(typeface);
-        shapeTextRun = TextRunShaper.shapeTextRun((CharSequence) " ", 0, 1, 0, 1, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, false, c);
+        shapeTextRun = TextRunShaper.shapeTextRun((CharSequence) " ", 0, 1, 0, 1, 0.0f, 0.0f, false, c);
         glyphCount = shapeTextRun.glyphCount();
         if (glyphCount == 0) {
             return null;

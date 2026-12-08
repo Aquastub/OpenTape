@@ -30,7 +30,6 @@ import com.owner.tapee.TapeeApp;
 import com.superwall.sdk.debug.DebugView;
 import com.superwall.sdk.paywall.view.InWindowPaywallHost;
 import com.unity3d.ads.InitializationListener;
-import com.unity3d.services.UnityAdsConstants;
 import java.io.File;
 import java.lang.reflect.Method;
 import java.nio.MappedByteBuffer;
@@ -295,12 +294,12 @@ public final /* synthetic */ class o4 implements Runnable {
                     valueAnimator.cancel();
                     twinkleStar.u = null;
                 }
-                twinkleStar.setAlpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+                twinkleStar.setAlpha(0.0f);
                 if (!b91.a()) {
                     twinkleStar.a(1100L);
                     return;
                 }
-                ValueAnimator ofFloat = ValueAnimator.ofFloat(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 1.0f);
+                ValueAnimator ofFloat = ValueAnimator.ofFloat(0.0f, 1.0f);
                 twinkleStar.u = ofFloat;
                 ofFloat.setDuration(1480L);
                 twinkleStar.u.setInterpolator(new LinearInterpolator());

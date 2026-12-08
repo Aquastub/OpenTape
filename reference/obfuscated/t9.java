@@ -17,7 +17,6 @@ import android.util.SparseArray;
 import android.util.TypedValue;
 import android.view.KeyEvent;
 import com.owner.tapee.R;
-import com.unity3d.services.UnityAdsConstants;
 import java.nio.ByteBuffer;
 import java.util.ArrayDeque;
 import java.util.ArrayList;
@@ -294,8 +293,8 @@ public final class t9 implements he0, bo0 {
         qbVar.j = i;
         boolean z = qbVar.a == 3;
         boolean z2 = qbVar.b == 3;
-        boolean z3 = z && vmVar.W > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
-        boolean z4 = z2 && vmVar.W > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        boolean z3 = z && vmVar.W > 0.0f;
+        boolean z4 = z2 && vmVar.W > 0.0f;
         if (z3 && iArr2[0] == 4) {
             qbVar.a = 1;
         }

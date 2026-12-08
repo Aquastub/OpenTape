@@ -13,7 +13,6 @@ import android.util.Range;
 import android.util.Size;
 import android.util.SizeF;
 import com.owner.tapee.TapeeApp;
-import com.unity3d.services.UnityAdsConstants;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.HashMap;
@@ -382,7 +381,7 @@ public abstract class hf {
         if (Build.VERSION.SDK_INT >= 30) {
             key = CameraCharacteristics.CONTROL_ZOOM_RATIO_RANGE;
             Range range = (Range) cameraCharacteristics.get(key);
-            if (range != null && ((Float) range.getUpper()).floatValue() > 1.0f && ((Float) range.getLower()).floatValue() > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT && ((Float) range.getLower()).floatValue() < 1.0f) {
+            if (range != null && ((Float) range.getUpper()).floatValue() > 1.0f && ((Float) range.getLower()).floatValue() > 0.0f && ((Float) range.getLower()).floatValue() < 1.0f) {
                 return ((Float) range.getLower()).floatValue();
             }
         }
@@ -433,11 +432,11 @@ public abstract class hf {
             if (rect != null && size != null && size.getWidth() > 0) {
                 width *= rect.width() / size.getWidth();
             }
-            if (width > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+            if (width > 0.0f) {
                 float f2 = Float.MAX_VALUE;
                 float f3 = 0.0f;
                 for (float f4 : fArr) {
-                    if (f4 > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+                    if (f4 > 0.0f) {
                         float degrees = (float) (Math.toDegrees(Math.atan(width / (f4 * 2.0d))) * 2.0d);
                         float abs = Math.abs(degrees - 70.0f);
                         if (abs < f2) {
@@ -446,16 +445,16 @@ public abstract class hf {
                         }
                     }
                 }
-                if (f3 > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT && f3 < 180.0f) {
+                if (f3 > 0.0f && f3 < 180.0f) {
                     return f >= 1.0f ? f3 : (float) Math.min(Math.toDegrees(Math.atan(Math.tan(Math.toRadians(f3 / 2.0d)) / f)) * 2.0d, 179.0d);
                 }
             }
         }
-        return UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        return 0.0f;
     }
 
     public static float r(float f, float f2, float f3) {
-        if (f3 <= UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT || f <= UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT || f3 >= f) {
+        if (f3 <= 0.0f || f <= 0.0f || f3 >= f) {
             return f2;
         }
         double d2 = f2;

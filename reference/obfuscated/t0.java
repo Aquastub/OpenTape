@@ -24,7 +24,6 @@ import com.google.firebase.sessions.SessionEvent;
 import com.google.firebase.sessions.SessionEvents;
 import com.owner.tapee.MainActivity;
 import com.superwall.sdk.debug.DebugViewActivity;
-import com.unity3d.services.UnityAdsConstants;
 import java.nio.charset.Charset;
 import java.util.ConcurrentModificationException;
 import java.util.List;
@@ -109,7 +108,7 @@ public final /* synthetic */ class t0 implements ComponentFactory, ConsentInform
                 c30Var.S("boostLevel", 2.0f);
                 c30Var.L("v2random", "$E$O0WMRVQFfDp48diC3n0s+3f96IWLLeY1jwagU7nIX3PuxVhIIAMoXezp1DHHpoCt5fNLxCki9TNUqOKaGwUSKwoR/8iDbmqUzWGAX7zObHBT62g0NT/gfZ9RXmlsF3xl7zhGs7tqWp2R35G9ilC2Drz7Qle9XhADhsKpdBj+YEK69JZDu6dAfxU29Ahu2qWLbZZKOqa1onBgYSL1il8qV6pzmdHscXTkLBQ5HuDVwh4kB2QLT2VUnZ1RvYCR56/MmLLEqOWuHe/K+SlMGgwQIVS+tZ1cH5f2CqpjLgTuQ5Zb5myOkKlDK/ZLgf5pgZpDoUBP1+UMlMlY2lXUgMqMY+ULokhoiOiRQ6OpIYd0SLRHj/UrE/blpyodT6PpXyz6NTo9TiwWVAXR28vvJRZKKQdHF2hhOAkr4k0eSHaG4BB2t42nCiQGHlSEyL1EoOT4EoP8bQvpqTD+83S+7+iDJAavybEnWbaAcdeOPeWz5ofm1op27b/GGsuCAXMNuRzAf9PbYufsVg58oh4DQfa1bx3qNmiYSAOinx+D9VC2VBb4BDbG5iRt+NRBiq5tkR4Rpl2+3pE67RDKaKIHcprxmA9Q+KB8S7CkvpF0g4IjiM0=");
                 c30Var.i0.a("$E$7ov/ppoyhLN1dmjYZ1fDc4EMo0BWEcwEEs+MtZB8Y97X4tNV1Lb0cBu3xAwrqSMi3XWiBQzDNgrA/WdhXQr4bkSQo+LhCw0kW+gykPSbIKGJr6kJzkr1ZiOXqxCf+HPhI5b/0ZHhnMh0kD603VFkh2f9G3aySdaKxl+zillPOzuHd9Af1bX4lTQFDZku02OECYAQRnY88WlE4m0zDM3hAZLRelXU3Nv+JVIhTdHWm3HyVTwLD8eXSZMx2XRrexScCzI7e26k2DfOCXphYNERNTMItb9ZvwOOSUCKrUHYVDkdawA7oWDTZLi4msDPaI5T2JC3vo0Xrr7hrQzkw3WKKQZ3hyHTJcEePGxu7Ho9JMq5gqtV5iFrRqMXyI6qt0jQk7eP9jouqX2YG6tGwjPajbd56wdSHVadCTMnRMZ0E1ZUbhJvQiB80NtCLfrp1tlw2qOQi7Kq3xsVe7WwnYImlyleo6ZAV2jl8oHaPbLvFrT5C9V/UYCOvfmZjbFBwn9kViZ4ppE5O0WUDiwW5WGxs/9qiwikmbl7AFCI9hroTPJME4HiBopi5tJ33Pj9qaJ81TTNjG32U6b9yblJ49jO3i4WQWVaTys55/RU8xgcxhDtz4X6Y/1olGk3Oh/WejxvxvKhvpKxrH78Db2hF2q6PgAOKOlkL9r0bOTbaAMBrJXt9FevwRe1avxFLZ49NIcL9EXvYBEg3V+ZtPycDnuwFYDQu9vjpW1nTZvNHiMbsbT7Pf+vOCdAq9nMY0Oq8PzE1En4ibOviNCFS933MFtWqsOqc75euSNzdGAzAmQv10c=");
-                c30Var.I(2.0f, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 0.1f, 0.6f);
+                c30Var.I(2.0f, 0.0f, 0.1f, 0.6f);
                 c30Var.H();
                 c30Var.V();
                 return c30Var;
@@ -117,8 +116,8 @@ public final /* synthetic */ class t0 implements ComponentFactory, ConsentInform
                 c30 c30Var2 = new c30(mainActivity, str);
                 c30Var2.G(0.003f, 0.0018f, 1.0f, 1.0f);
                 c30Var2.X("size", 0.45f, 1.4f, 0.87f);
-                c30Var2.D0.g(new k20("motion", UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, true));
-                c30Var2.X("motion_strength", UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 2.0f, 1.3f);
+                c30Var2.D0.g(new k20("motion", 0.0f, 0.0f, 0.0f, true));
+                c30Var2.X("motion_strength", 0.0f, 2.0f, 1.3f);
                 c30Var2.K();
                 c30Var2.R();
                 c30Var2.W(xm0.b);
@@ -126,7 +125,7 @@ public final /* synthetic */ class t0 implements ComponentFactory, ConsentInform
                 c30Var2.N();
                 c30Var2.J();
                 c30Var2.i0.a("$E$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");
-                c30Var2.I(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 1.0f, 0.1f);
+                c30Var2.I(0.0f, 0.0f, 1.0f, 0.1f);
                 c30Var2.H();
                 c30Var2.V();
                 return c30Var2;
@@ -216,7 +215,7 @@ public final /* synthetic */ class t0 implements ComponentFactory, ConsentInform
         fl1Var.S();
         fl1Var.N();
         fl1Var.C(0.12f, 0.1f);
-        fl1Var.I(new SizeF(0.9f, 0.93f), UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+        fl1Var.I(new SizeF(0.9f, 0.93f), 0.0f);
         fl1Var.Q(new SizeF(1.0f, 3.0f));
         fl1Var.b0();
         return fl1Var;

@@ -4,7 +4,6 @@ import android.hardware.camera2.CameraAccessException;
 import android.hardware.camera2.CameraCaptureSession;
 import android.hardware.camera2.CaptureRequest;
 import android.util.Range;
-import com.unity3d.services.UnityAdsConstants;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes.dex */
@@ -60,7 +59,7 @@ public final class xe extends CameraCaptureSession.StateCallback {
             af afVar5 = this.a;
             afVar5.o0.set(CaptureRequest.FLASH_MODE, Integer.valueOf(afVar5.q0 ? 2 : 0));
             float M = this.a.M();
-            if (M > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT && this.a.Y(M)) {
+            if (M > 0.0f && this.a.Y(M)) {
                 this.a.T0 = M;
             }
             CaptureRequest build = this.a.o0.build();

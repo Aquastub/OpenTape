@@ -10,7 +10,6 @@ import android.graphics.Typeface;
 import android.util.TypedValue;
 import android.view.ContextThemeWrapper;
 import android.view.View;
-import com.unity3d.services.UnityAdsConstants;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes2.dex */
@@ -104,7 +103,7 @@ public final class dg1 extends View {
         float f = this.v;
         float f2 = 10.0f * f;
         RectF rectF = this.F;
-        rectF.set(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, width, height);
+        rectF.set(0.0f, 0.0f, width, height);
         canvas.drawRoundRect(rectF, f2, f2, this.w);
         String str = this.s;
         float f3 = str != null ? 0.42f * height : height / 2.0f;

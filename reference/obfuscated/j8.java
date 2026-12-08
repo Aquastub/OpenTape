@@ -182,7 +182,7 @@ public final class j8 {
      */
     /* JADX WARN: Code restructure failed: missing block: B:85:0x0235, code lost:
     
-        if (r25 <= com.unity3d.services.UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) goto L125;
+        if (r25 <= com.unity3d.services.0.0f) goto L125;
      */
     /* JADX WARN: Code restructure failed: missing block: B:86:0x0237, code lost:
     

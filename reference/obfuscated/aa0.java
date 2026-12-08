@@ -1,7 +1,6 @@
 package defpackage;
 
 import android.opengl.GLES20;
-import com.unity3d.services.UnityAdsConstants;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes2.dex */
@@ -126,7 +125,7 @@ public final class aa0 extends b30 {
 
     @Override // defpackage.t00
     public final void y() {
-        int i = this.Z > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT ? this.X : 1;
+        int i = this.Z > 0.0f ? this.X : 1;
         if (i > 1) {
             int[] iArr = this.k0;
             int[] iArr2 = this.j0;

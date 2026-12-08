@@ -1,6 +1,5 @@
 package defpackage;
 
-import com.unity3d.services.UnityAdsConstants;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes.dex */
@@ -166,7 +165,7 @@ public final class ox0 extends y90 {
     }
 
     public final float x() {
-        return this.valueCase_ == 2 ? ((Float) this.value_).floatValue() : UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        return this.valueCase_ == 2 ? ((Float) this.value_).floatValue() : 0.0f;
     }
 
     public final int y() {

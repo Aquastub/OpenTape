@@ -9,7 +9,6 @@ import com.owner.tapee.Controls.AmountHintView;
 import com.owner.tapee.MainActivity;
 import com.owner.tapee.R;
 import com.owner.tapee.TapeeApp;
-import com.unity3d.services.UnityAdsConstants;
 import java.util.Arrays;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
@@ -48,8 +47,8 @@ public final class bi1 {
             ci1 ci1Var = new ci1(ii1Var, i2);
             if (ii1Var.O && ii1Var.isAttachedToWindow()) {
                 ii1Var.w.animate().cancel();
-                ii1Var.v.animate().alpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT).setDuration(300L).start();
-                ii1Var.animate().alpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT).setDuration(300L).withEndAction(ci1Var).start();
+                ii1Var.v.animate().alpha(0.0f).setDuration(300L).start();
+                ii1Var.animate().alpha(0.0f).setDuration(300L).withEndAction(ci1Var).start();
             } else {
                 ii1Var.u.postDelayed(ci1Var, 300L);
             }
@@ -111,7 +110,7 @@ public final class bi1 {
             AmountHintView amountHintView = mainActivity.U;
             if (amountHintView != null && amountHintView.getVisibility() == 0) {
                 mainActivity.U.animate().cancel();
-                mainActivity.U.animate().alpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT).setDuration(200L).withEndAction(new fn0(mainActivity, 5));
+                mainActivity.U.animate().alpha(0.0f).setDuration(200L).withEndAction(new fn0(mainActivity, 5));
             }
         }
         View findViewById = this.a.findViewById(R.id.filter_button);
@@ -156,7 +155,7 @@ public final class bi1 {
         view.setContentDescription("Swipe up and down");
         View view2 = ii1Var.w;
         view2.animate().cancel();
-        view2.setAlpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+        view2.setAlpha(0.0f);
         view2.setVisibility(8);
         view.setVisibility(0);
         ii1Var.e(view);

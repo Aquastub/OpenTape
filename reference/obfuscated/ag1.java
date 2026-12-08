@@ -4,7 +4,6 @@ import android.content.Context;
 import android.graphics.Typeface;
 import android.os.Build;
 import com.owner.tapee.R;
-import com.unity3d.services.UnityAdsConstants;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes2.dex */
@@ -65,7 +64,7 @@ public abstract class ag1 {
     }
 
     public static zf1 f(int i, String str, String str2) {
-        return new zf1(str, str2, 2, new int[]{i, i, -1}, new float[]{UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 0.25f, 1.0f}, true);
+        return new zf1(str, str2, 2, new int[]{i, i, -1}, new float[]{0.0f, 0.25f, 1.0f}, true);
     }
 
     public static Typeface g(Context context, yf1 yf1Var) {

@@ -18,7 +18,6 @@ import android.view.ViewGroup;
 import android.view.Window;
 import com.superwall.sdk.billing.BillingClientUseCaseKt;
 import com.unity3d.ads.gatewayclient.CommonGatewayClient;
-import com.unity3d.services.UnityAdsConstants;
 import java.io.BufferedReader;
 import java.io.ByteArrayInputStream;
 import java.io.ByteArrayOutputStream;

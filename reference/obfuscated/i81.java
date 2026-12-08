@@ -35,9 +35,9 @@ public final /* synthetic */ class i81 implements View.OnClickListener {
             case 1:
                 int i3 = SettingsActivity.s;
                 String[] strArr = TapeeApp.s;
-                ?? r8 = new CharSequence[strArr.length];
+                var r8 = new CharSequence[strArr.length];
                 for (int i4 = 0; i4 < strArr.length; i4++) {
-                    ?? r0 = TapeeApp.b(strArr[i4]) + " (" + SettingsActivity.l(strArr[i4]) + ")";
+                    var r0 = TapeeApp.b(strArr[i4]) + " (" + SettingsActivity.l(strArr[i4]) + ")";
                     if (!"sd".equals(strArr[i4]) && !dy0.h("high_resolution")) {
                         r0 = ey0.a(settingsActivity, r0);
                     }

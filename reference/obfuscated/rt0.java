@@ -7,7 +7,6 @@ import android.graphics.Paint;
 import android.graphics.Typeface;
 import android.os.SystemClock;
 import com.owner.tapee.TapeeApp;
-import com.unity3d.services.UnityAdsConstants;
 import java.util.Calendar;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
@@ -262,7 +261,7 @@ public final class rt0 extends iv0 {
                 float b2 = lw0.j(a()).b(this.s.getTextSize());
                 a();
                 float f35 = this.F0;
-                int max = f35 < UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT ? -1 : Math.max(1, Math.min(999, Math.round(f35)));
+                int max = f35 < 0.0f ? -1 : Math.max(1, Math.min(999, Math.round(f35)));
                 if (max >= 0) {
                     b2 = c() + F(Integer.toString(max)) + b2;
                 }

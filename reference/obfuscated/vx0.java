@@ -1,6 +1,5 @@
 package defpackage;
 
-import com.unity3d.services.UnityAdsConstants;
 import java.util.Arrays;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
@@ -24,8 +23,8 @@ public final class vx0 extends la {
                 if (i == -1) {
                     while (i3 >= 0) {
                         float f = ((ba1) n8Var.q).w[i3];
-                        if (f <= UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
-                            if (f < UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+                        if (f <= 0.0f) {
+                            if (f < 0.0f) {
                                 i = i2;
                                 break;
                             }
@@ -90,7 +89,7 @@ public final class vx0 extends la {
             } else {
                 for (int i3 = 0; i3 < 9; i3++) {
                     float f3 = fArr[i3];
-                    if (f3 != UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+                    if (f3 != 0.0f) {
                         float f4 = f3 * f;
                         if (Math.abs(f4) < 1.0E-4f) {
                             f4 = 0.0f;

@@ -4,7 +4,6 @@ import android.graphics.PointF;
 import android.view.View;
 import androidx.recyclerview.widget.e;
 import com.google.protobuf.DescriptorProtos;
-import com.unity3d.services.UnityAdsConstants;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes.dex */
@@ -111,7 +110,7 @@ public final class wv0 extends v91 {
                 if (view != null) {
                     int G = e.G(view);
                     int B2 = eVar.B();
-                    if ((eVar instanceof l11) && (a = ((l11) eVar).a(B2 - 1)) != null && (a.x < UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT || a.y < UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT)) {
+                    if ((eVar instanceof l11) && (a = ((l11) eVar).a(B2 - 1)) != null && (a.x < 0.0f || a.y < 0.0f)) {
                         z = true;
                     }
                     int i7 = G + (z == z2 ? -1 : 1);

@@ -21,7 +21,6 @@ import androidx.appcompat.app.AlertController$RecycleListView;
 import androidx.core.widget.NestedScrollView;
 import com.owner.tapee.R;
 import com.sun.jna.Function;
-import com.unity3d.services.UnityAdsConstants;
 import java.util.WeakHashMap;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
@@ -88,7 +87,7 @@ public final class j5 extends b8 implements DialogInterface {
                 frameLayout.setPadding(0, 0, 0, 0);
             }
             if (h5Var.f != null) {
-                ((LinearLayout.LayoutParams) ((dk0) viewGroup.getLayoutParams())).weight = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+                ((LinearLayout.LayoutParams) ((dk0) viewGroup.getLayoutParams())).weight = 0.0f;
             }
         } else {
             viewGroup.setVisibility(8);

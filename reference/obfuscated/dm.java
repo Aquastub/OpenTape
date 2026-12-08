@@ -1,7 +1,6 @@
 package defpackage;
 
 import android.view.ViewGroup;
-import com.unity3d.services.UnityAdsConstants;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes.dex */
@@ -94,7 +93,7 @@ public final class dm extends ViewGroup.MarginLayoutParams {
         this.o = -1;
         this.p = -1;
         this.q = 0;
-        this.r = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        this.r = 0.0f;
         this.s = -1;
         this.t = -1;
         this.u = -1;

@@ -3,7 +3,6 @@ package defpackage;
 import android.content.Context;
 import android.opengl.GLES20;
 import com.superwall.sdk.paywall.view.webview.messaging.PaywallMessageHandlerKt;
-import com.unity3d.services.UnityAdsConstants;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.HashSet;
@@ -73,8 +72,8 @@ public final class ze1 extends b30 {
         this.C0 = System.currentTimeMillis();
         this.D0 = false;
         this.E0 = false;
-        this.F0 = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
-        this.G0 = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        this.F0 = 0.0f;
+        this.G0 = 0.0f;
         this.H0 = 0;
         this.I0 = 0L;
         this.J0 = 0;
@@ -195,7 +194,7 @@ public final class ze1 extends b30 {
             return;
         }
         arrayList.add(str);
-        this.k0.add(Float.valueOf(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT));
+        this.k0.add(Float.valueOf(0.0f));
         this.l0.add("float");
     }
 
@@ -238,7 +237,7 @@ public final class ze1 extends b30 {
     }
 
     public final void I() {
-        this.G0 = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        this.G0 = 0.0f;
         this.E0 = true;
         this.F0 = 1.0f;
         this.H0 = 1;
@@ -471,7 +470,7 @@ public final class ze1 extends b30 {
         if (this.Z) {
             float g = this.X != null ? r0.g() : 0.0f;
             float f = this.X != null ? r2.f() : 0.0f;
-            if (g > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT && f > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+            if (g > 0.0f && f > 0.0f) {
                 int max = Math.max(2, Math.round(1.0f / (j20.o(g, f) * this.a0)));
                 int max2 = Math.max(2, Math.round(1.0f / (j20.p(g, f) * this.b0)));
                 if (this.B != max || this.C != max2) {
@@ -509,14 +508,14 @@ public final class ze1 extends b30 {
         if (this.D0) {
             long currentTimeMillis2 = System.currentTimeMillis();
             long j3 = this.I0;
-            float f2 = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+            float f2 = 0.0f;
             float min = j3 == 0 ? 0.0f : Math.min(100.0f, currentTimeMillis2 - j3);
             this.I0 = currentTimeMillis2;
-            if (this.F0 > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT && !this.E0) {
+            if (this.F0 > 0.0f && !this.E0) {
                 this.G0 = (min / this.K0) + this.G0;
                 if (this.G0 >= 1.0f) {
                     this.G0 = 1.0f;
-                    this.F0 = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+                    this.F0 = 0.0f;
                 }
             }
             L(this.E0);

@@ -15,7 +15,6 @@ import android.graphics.drawable.Drawable;
 import android.util.AttributeSet;
 import android.util.Log;
 import android.util.TypedValue;
-import com.unity3d.services.UnityAdsConstants;
 import java.util.ArrayDeque;
 import org.xmlpull.v1.XmlPullParser;
 import org.xmlpull.v1.XmlPullParserException;
@@ -87,7 +86,7 @@ public final class ql1 extends hl1 {
         float abs2 = Math.abs(fArr[4]);
         float abs3 = Math.abs(fArr[1]);
         float abs4 = Math.abs(fArr[3]);
-        if (abs3 != UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT || abs4 != UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+        if (abs3 != 0.0f || abs4 != 0.0f) {
             abs = 1.0f;
             abs2 = 1.0f;
         }
@@ -100,7 +99,7 @@ public final class ql1 extends hl1 {
         int save = canvas.save();
         canvas.translate(rect.left, rect.top);
         if (isAutoMirrored() && getLayoutDirection() == 1) {
-            canvas.translate(rect.width(), UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+            canvas.translate(rect.width(), 0.0f);
             canvas.scale(-1.0f, 1.0f);
         }
         rect.offsetTo(0, 0);
@@ -276,19 +275,19 @@ public final class ql1 extends hl1 {
             f2 = M.getFloat(8, f2);
         }
         nl1Var.k = f2;
-        if (nl1Var.j <= UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+        if (nl1Var.j <= 0.0f) {
             throw new XmlPullParserException(M.getPositionDescription() + "<vector> tag requires viewportWidth > 0");
         }
-        if (f2 <= UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+        if (f2 <= 0.0f) {
             throw new XmlPullParserException(M.getPositionDescription() + "<vector> tag requires viewportHeight > 0");
         }
         nl1Var.h = M.getDimension(3, nl1Var.h);
         float dimension = M.getDimension(2, nl1Var.i);
         nl1Var.i = dimension;
-        if (nl1Var.h <= UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+        if (nl1Var.h <= 0.0f) {
             throw new XmlPullParserException(M.getPositionDescription() + "<vector> tag requires width > 0");
         }
-        if (dimension <= UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+        if (dimension <= 0.0f) {
             throw new XmlPullParserException(M.getPositionDescription() + "<vector> tag requires height > 0");
         }
         float alpha = nl1Var.getAlpha();
@@ -320,12 +319,12 @@ public final class ql1 extends hl1 {
                 i = depth;
                 if ("path".equals(name)) {
                     jl1 jl1Var = new jl1();
-                    jl1Var.e = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+                    jl1Var.e = 0.0f;
                     jl1Var.g = 1.0f;
                     jl1Var.h = 1.0f;
-                    jl1Var.i = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+                    jl1Var.i = 0.0f;
                     jl1Var.j = 1.0f;
-                    jl1Var.k = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+                    jl1Var.k = 0.0f;
                     Paint.Cap cap = Paint.Cap.BUTT;
                     jl1Var.l = cap;
                     Paint.Join join = Paint.Join.MITER;

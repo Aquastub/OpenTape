@@ -4,7 +4,6 @@ import android.animation.ValueAnimator;
 import android.os.Build;
 import android.view.View;
 import android.view.WindowInsets;
-import com.unity3d.services.UnityAdsConstants;
 import java.util.Objects;
 import java.util.WeakHashMap;
 
@@ -91,8 +90,8 @@ public final class hp1 implements View.OnApplyWindowInsetsListener {
         }
         hq1 hq1Var2 = this.b;
         mp1 mp1Var = new mp1(i12, (i10 & 8) != 0 ? ip1.e : (i11 & 8) != 0 ? ip1.f : (i10 & 519) != 0 ? ip1.g : (i11 & 519) != 0 ? ip1.h : null, (i12 & 8) != 0 ? 160L : 250L);
-        mp1Var.a.d(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
-        ValueAnimator duration = ValueAnimator.ofFloat(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 1.0f).setDuration(mp1Var.a.a());
+        mp1Var.a.d(0.0f);
+        ValueAnimator duration = ValueAnimator.ofFloat(0.0f, 1.0f).setDuration(mp1Var.a.a());
         le0 h3 = eq1Var.h(i12);
         le0 h4 = hq1Var2.a.h(i12);
         int min = Math.min(h3.a, h4.a);

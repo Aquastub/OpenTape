@@ -9,7 +9,6 @@ import android.graphics.Shader;
 import android.text.SpannableString;
 import android.text.style.ReplacementSpan;
 import com.owner.tapee.R;
-import com.unity3d.services.UnityAdsConstants;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes2.dex */
@@ -54,7 +53,7 @@ public final class ey0 extends ReplacementSpan {
         RectF rectF = this.s;
         rectF.set(f, (f6 - f7) - f4, (2.0f * f3) + measureText + f, f4 + f8);
         float height = rectF.height() * 0.33f;
-        paint2.setShader(new LinearGradient(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, rectF.top, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, rectF.bottom, t, u, Shader.TileMode.CLAMP));
+        paint2.setShader(new LinearGradient(0.0f, rectF.top, 0.0f, rectF.bottom, t, u, Shader.TileMode.CLAMP));
         canvas.drawRoundRect(rectF, height, height, paint2);
         paint2.setShader(null);
         paint2.setColor(this.p);

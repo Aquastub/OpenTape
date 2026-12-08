@@ -8,8 +8,8 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 
-/* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
-/* loaded from: classes2.dex */
+/* JADX INFO: compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
+/* JADX INFO: loaded from: classes2.dex */
 public final class c71 implements a71, be {
     public final String a;
     public final zu0 b;
@@ -94,19 +94,19 @@ public final class c71 implements a71, be {
     }
 
     public final boolean equals(Object obj) {
-        int i;
         if (this == obj) {
             return true;
         }
         if (obj instanceof c71) {
             a71 a71Var = (a71) obj;
             if (this.a.equals(a71Var.h()) && Arrays.equals(this.k, ((c71) obj).k)) {
-                int d = a71Var.d();
-                int i2 = this.c;
-                if (i2 == d) {
-                    for (0; i < i2; i + 1) {
+                int iD = a71Var.d();
+                int i = this.c;
+                if (i == iD) {
+                    for (int i2 = 0; i2 < i; i2++) {
                         a71[] a71VarArr = this.g;
-                        i = (ef0.J(a71VarArr[i].h(), a71Var.g(i).h()) && ef0.J(a71VarArr[i].getKind(), a71Var.g(i).getKind())) ? i + 1 : 0;
+                        if (ef0.J(a71VarArr[i2].h(), a71Var.g(i2).h()) && ef0.J(a71VarArr[i2].getKind(), a71Var.g(i2).getKind())) {
+                        }
                     }
                     return true;
                 }

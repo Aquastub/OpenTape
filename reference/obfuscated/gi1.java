@@ -7,7 +7,6 @@ import android.graphics.Path;
 import android.graphics.Rect;
 import android.graphics.RectF;
 import android.graphics.drawable.Drawable;
-import com.unity3d.services.UnityAdsConstants;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes2.dex */
@@ -31,7 +30,7 @@ public final class gi1 extends Drawable {
         this.e = f2;
         this.f = f3;
         paint.setColor(-1);
-        paint.setShadowLayer(f4, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 0.3f * f4, 1426063360);
+        paint.setShadowLayer(f4, 0.0f, 0.3f * f4, 1426063360);
     }
 
     @Override // android.graphics.drawable.Drawable

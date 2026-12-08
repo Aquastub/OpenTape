@@ -22,6 +22,7 @@ import android.widget.LinearLayout;
 import android.widget.TextView;
 import android.widget.Toast;
 import androidx.appcompat.widget.SwitchCompat;
+import com.google.android.gms.internal.ads.zzbtp;
 import com.google.android.gms.internal.consent_sdk.zza;
 import com.google.android.ump.ConsentInformation;
 import com.owner.tapee.Premium.ProCtaButton;
@@ -287,6 +288,7 @@ public class SettingsActivity extends g7 {
         e(f4, R.drawable.ic_instagram, "Instagram", "Follow us on Instagram", new h81(this, i3));
         e(f4, R.drawable.ic_pref_privacy, "Privacy Policy", null, new h81(this, 4));
         e(f4, R.drawable.ic_pref_terms, "Terms of Use", null, new h81(this, i4));
+        zzbtp zzbtpVar = z4.a;
         if ((zza.a(this).b().b() != ConsentInformation.PrivacyOptionsRequirementStatus.r ? 0 : 1) != 0) {
             e(f4, R.drawable.ic_pref_privacy, "Privacy choices", "Manage how ads use your data", new h81(this, 6));
         }
@@ -334,6 +336,7 @@ public class SettingsActivity extends g7 {
     public final void k(String str, String str2) {
         Uri parse = Uri.parse(str);
         Intent intent = new Intent("android.intent.action.VIEW", parse);
+        zzbtp zzbtpVar = z4.a;
         z4.o = SystemClock.elapsedRealtime();
         if (str2 != null) {
             intent.setPackage(str2);
@@ -383,6 +386,7 @@ public class SettingsActivity extends g7 {
             findViewById.setPadding(findViewById.getPaddingLeft() + max, findViewById.getPaddingTop(), findViewById.getPaddingRight() + max, findViewById.getPaddingBottom());
         }
         findViewById(R.id.settings_back).setOnClickListener(new j81(this, 1));
+        zzbtp zzbtpVar = z4.a;
         if (fz.e() && z4.c) {
             z4.h(getApplicationContext());
         }

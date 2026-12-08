@@ -15,7 +15,6 @@ import android.view.View;
 import android.view.Window;
 import com.google.protobuf.DescriptorProtos;
 import com.unity3d.ads.core.data.datasource.AndroidDynamicDeviceInfoDataSource;
-import com.unity3d.services.UnityAdsConstants;
 import java.io.ByteArrayInputStream;
 import java.io.File;
 import java.io.FileInputStream;
@@ -58,9 +57,9 @@ public abstract class vs implements te1, hn1 {
         if (wmVar != null) {
             int i4 = wmVar.p0[1];
         }
-        boolean z = i == 1 || vmVar.A() || i == 2 || (i == 3 && vmVar.r == 0 && vmVar.W == UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT && vmVar.t(0)) || (i == 3 && vmVar.r == 1 && vmVar.u(0, vmVar.q()));
-        boolean z2 = i2 == 1 || vmVar.B() || i2 == 2 || (i2 == 3 && vmVar.s == 0 && vmVar.W == UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT && vmVar.t(1)) || (i2 == 3 && vmVar.s == 1 && vmVar.u(1, vmVar.k()));
-        return (vmVar.W > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT && (z || z2)) || (z && z2);
+        boolean z = i == 1 || vmVar.A() || i == 2 || (i == 3 && vmVar.r == 0 && vmVar.W == 0.0f && vmVar.t(0)) || (i == 3 && vmVar.r == 1 && vmVar.u(0, vmVar.q()));
+        boolean z2 = i2 == 1 || vmVar.B() || i2 == 2 || (i2 == 3 && vmVar.s == 0 && vmVar.W == 0.0f && vmVar.t(1)) || (i2 == 3 && vmVar.s == 1 && vmVar.u(1, vmVar.k()));
+        return (vmVar.W > 0.0f && (z || z2)) || (z && z2);
     }
 
     public static final void B(zu0 zu0Var) {
@@ -376,7 +375,7 @@ public abstract class vs implements te1, hn1 {
                             g0(i4, emVar, vmVar2, z);
                         }
                     }
-                } else if (i5 == 3 && vmVar2.v >= 0 && vmVar2.u >= 0 && (vmVar2.g0 == 8 || (vmVar2.r == 0 && vmVar2.W == UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT))) {
+                } else if (i5 == 3 && vmVar2.v >= 0 && vmVar2.u >= 0 && (vmVar2.g0 == 8 || (vmVar2.r == 0 && vmVar2.W == 0.0f))) {
                     if (!vmVar2.x() && !vmVar2.F && z3 && !vmVar2.x()) {
                         h0(i4, vmVar, emVar, vmVar2, z);
                     }
@@ -416,7 +415,7 @@ public abstract class vs implements te1, hn1 {
                         }
                     }
                 } else if (i7 == 3 && vmVar3.v >= 0 && vmVar3.u >= 0) {
-                    if (vmVar3.g0 == 8 || (vmVar3.r == 0 && vmVar3.W == UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT)) {
+                    if (vmVar3.g0 == 8 || (vmVar3.r == 0 && vmVar3.W == 0.0f)) {
                         if (!vmVar3.x() && !vmVar3.F && z4 && !vmVar3.x()) {
                             h0(i6, vmVar, emVar, vmVar3, z);
                         }
@@ -1042,7 +1041,7 @@ public abstract class vs implements te1, hn1 {
                             i0(i4, emVar, vmVar2);
                         }
                     }
-                } else if (i5 == 3 && vmVar2.y >= 0 && vmVar2.x >= 0 && (vmVar2.g0 == 8 || (vmVar2.s == 0 && vmVar2.W == UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT))) {
+                } else if (i5 == 3 && vmVar2.y >= 0 && vmVar2.x >= 0 && (vmVar2.g0 == 8 || (vmVar2.s == 0 && vmVar2.W == 0.0f))) {
                     if (!vmVar2.y() && !vmVar2.F && z2 && !vmVar2.y()) {
                         j0(i4, vmVar, emVar, vmVar2);
                     }
@@ -1084,7 +1083,7 @@ public abstract class vs implements te1, hn1 {
                             i0(i6, emVar, vmVar3);
                         }
                     }
-                } else if (i7 == 3 && vmVar3.y >= 0 && vmVar3.x >= 0 && (vmVar3.g0 == 8 || (vmVar3.s == 0 && vmVar3.W == UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT))) {
+                } else if (i7 == 3 && vmVar3.y >= 0 && vmVar3.x >= 0 && (vmVar3.g0 == 8 || (vmVar3.s == 0 && vmVar3.W == 0.0f))) {
                     if (!vmVar3.y() && !vmVar3.F && z4 && !vmVar3.y()) {
                         j0(i6, vmVar, emVar, vmVar3);
                     }

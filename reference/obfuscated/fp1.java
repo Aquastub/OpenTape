@@ -17,7 +17,6 @@ import androidx.appcompat.widget.ActionBarContainer;
 import androidx.appcompat.widget.ActionBarContextView;
 import androidx.appcompat.widget.ActionBarOverlayLayout;
 import androidx.appcompat.widget.Toolbar;
-import com.unity3d.services.UnityAdsConstants;
 import java.util.ArrayList;
 import java.util.WeakHashMap;
 
@@ -264,7 +263,7 @@ public final class fp1 extends w1 implements c2 {
         if (z2) {
             pg1 pg1Var = (pg1) atVar;
             j = pm1.a(pg1Var.a);
-            j.a(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+            j.a(0.0f);
             j.c(100L);
             j.d(new og1(pg1Var, 4));
             gn1Var = this.f.j(0, 200L);
@@ -428,7 +427,7 @@ public final class fp1 extends w1 implements c2 {
         int i3 = this.n;
         cp1 cp1Var2 = this.x;
         if (i3 == 0 && (this.u || z2)) {
-            this.d.setTranslationY(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+            this.d.setTranslationY(0.0f);
             float f2 = -this.d.getHeight();
             if (z2) {
                 this.d.getLocationInWindow(new int[]{0, 0});
@@ -438,7 +437,7 @@ public final class fp1 extends w1 implements c2 {
             g21 g21Var4 = new g21();
             ArrayList arrayList2 = (ArrayList) g21Var4.c;
             gn1 a3 = pm1.a(this.d);
-            a3.e(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+            a3.e(0.0f);
             View view3 = (View) a3.a.get();
             if (view3 != null) {
                 view3.animate().setUpdateListener(dp1Var != null ? new d7(i, dp1Var, view3) : null);
@@ -449,7 +448,7 @@ public final class fp1 extends w1 implements c2 {
             if (this.o && view != null) {
                 view.setTranslationY(f2);
                 gn1 a4 = pm1.a(view);
-                a4.e(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+                a4.e(0.0f);
                 if (!g21Var4.b) {
                     arrayList2.add(a4);
                 }
@@ -468,9 +467,9 @@ public final class fp1 extends w1 implements c2 {
             g21Var4.c();
         } else {
             this.d.setAlpha(1.0f);
-            this.d.setTranslationY(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+            this.d.setTranslationY(0.0f);
             if (this.o && view != null) {
-                view.setTranslationY(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+                view.setTranslationY(0.0f);
             }
             cp1Var2.r();
         }

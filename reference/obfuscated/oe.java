@@ -1,7 +1,6 @@
 package defpackage;
 
 import android.graphics.Color;
-import com.unity3d.services.UnityAdsConstants;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes.dex */
@@ -62,7 +61,7 @@ public final class oe {
         float f17 = ((21.0f * signum3) + ((signum * 20.0f) + f16)) / 20.0f;
         float f18 = (((signum * 40.0f) + f16) + signum3) / 20.0f;
         float atan2 = (((float) Math.atan2(f15, f14)) * 180.0f) / 3.1415927f;
-        if (atan2 < UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+        if (atan2 < 0.0f) {
             atan2 += 360.0f;
         } else if (atan2 >= 360.0f) {
             atan2 -= 360.0f;
@@ -135,7 +134,7 @@ public final class oe {
                 return pj.a(f19, f20, (f18 * fArr5[2]) + (f17 * fArr5[1]) + (f16 * fArr5[0]));
             }
         }
-        f = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        f = 0.0f;
         float f42 = rn1Var.f;
         float f52 = rn1Var.h;
         float pow3 = (float) Math.pow(f / Math.pow(1.64d - Math.pow(0.29d, f42), 0.73d), 1.1111111111111112d);

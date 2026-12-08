@@ -69,7 +69,7 @@ public final class pl {
         }
         this.c = z;
         boolean z2 = this.d;
-        ?? r0 = olVar.d;
+        var r0 = olVar.d;
         String[] strArr = olVar.c;
         if (strArr != null) {
             String[] enabledCipherSuites2 = sSLSocket.getEnabledCipherSuites();

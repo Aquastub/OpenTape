@@ -1,6 +1,5 @@
 package defpackage;
 
-import com.unity3d.services.UnityAdsConstants;
 import java.util.Arrays;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
@@ -74,7 +73,7 @@ public final class ba1 implements Comparable {
         this.s = 0;
         this.q = -1;
         this.r = -1;
-        this.t = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        this.t = 0.0f;
         this.u = false;
         int i = this.y;
         for (int i2 = 0; i2 < i; i2++) {
@@ -83,7 +82,7 @@ public final class ba1 implements Comparable {
         this.y = 0;
         this.z = 0;
         this.p = false;
-        Arrays.fill(this.w, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+        Arrays.fill(this.w, 0.0f);
     }
 
     public final void h(kk0 kk0Var, float f) {

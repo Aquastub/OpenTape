@@ -8,7 +8,6 @@ import android.graphics.PorterDuff;
 import android.graphics.drawable.Drawable;
 import android.util.AttributeSet;
 import com.owner.tapee.R;
-import com.unity3d.services.UnityAdsConstants;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes.dex */
@@ -102,7 +101,7 @@ public final class r8 extends n8 {
                 canvas.translate(r0.getPaddingLeft(), r0.getHeight() / 2);
                 for (int i3 = 0; i3 <= max; i3++) {
                     this.y.draw(canvas);
-                    canvas.translate(width, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+                    canvas.translate(width, 0.0f);
                 }
                 canvas.restoreToCount(save);
             }

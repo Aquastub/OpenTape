@@ -2,7 +2,6 @@ package defpackage;
 
 import android.view.View;
 import androidx.appcompat.widget.ActionBarOverlayLayout;
-import com.unity3d.services.UnityAdsConstants;
 import java.util.WeakHashMap;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
@@ -24,8 +23,8 @@ public final class cp1 extends vs {
         switch (i) {
             case 0:
                 if (fp1Var.o && (view = fp1Var.g) != null) {
-                    view.setTranslationY(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
-                    fp1Var.d.setTranslationY(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+                    view.setTranslationY(0.0f);
+                    fp1Var.d.setTranslationY(0.0f);
                 }
                 fp1Var.d.setVisibility(8);
                 fp1Var.d.setTransitioning(false);

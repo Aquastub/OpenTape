@@ -1,6 +1,5 @@
 package defpackage;
 
-import com.unity3d.services.UnityAdsConstants;
 import java.util.ArrayList;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
@@ -41,7 +40,7 @@ public final class f20 {
     }
 
     public final void c(String str, float f, float f2) {
-        this.t.add(new c20(str, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, f, f2, false));
+        this.t.add(new c20(str, 0.0f, f, f2, false));
     }
 
     public final void d(int i) {

@@ -6,7 +6,6 @@ import android.view.ViewGroup;
 import com.google.firebase.perf.metrics.NetworkRequestMetricBuilder;
 import com.google.firebase.perf.network.NetworkRequestMetricBuilderUtil;
 import com.google.firebase.perf.util.Timer;
-import com.unity3d.services.UnityAdsConstants;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
@@ -108,7 +107,7 @@ public abstract /* synthetic */ class ev {
     }
 
     public static int d(View view) {
-        if (view.getAlpha() == UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT && view.getVisibility() == 0) {
+        if (view.getAlpha() == 0.0f && view.getVisibility() == 0) {
             return 4;
         }
         return c(view.getVisibility());

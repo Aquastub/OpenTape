@@ -22,7 +22,7 @@ public final class aa1 extends u70 {
             return;
         }
         final AtomicBoolean atomicBoolean = new AtomicBoolean(false);
-        ?? r3 = new WindowInsetsController.OnControllableInsetsChangedListener() { // from class: z91
+        var r3 = new WindowInsetsController.OnControllableInsetsChangedListener() { // from class: z91
             @Override // android.view.WindowInsetsController.OnControllableInsetsChangedListener
             public final void onControllableInsetsChanged(WindowInsetsController windowInsetsController2, int i) {
                 atomicBoolean.set((i & 8) != 0);

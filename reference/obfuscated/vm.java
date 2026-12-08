@@ -2,7 +2,6 @@ package defpackage;
 
 import android.view.View;
 import com.google.protobuf.DescriptorProtos;
-import com.unity3d.services.UnityAdsConstants;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.HashSet;
@@ -130,7 +129,7 @@ public class vm {
         this.T = null;
         this.U = 0;
         this.V = 0;
-        this.W = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        this.W = 0.0f;
         this.X = -1;
         this.Y = 0;
         this.Z = 0;
@@ -250,7 +249,7 @@ public class vm {
         this.D = Float.NaN;
         this.U = 0;
         this.V = 0;
-        this.W = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        this.W = 0.0f;
         this.X = -1;
         this.Y = 0;
         this.Z = 0;
@@ -948,7 +947,7 @@ public class vm {
         o(sb, "    height", i7, i8, i9, i10, i11, f3, i12);
         float f5 = this.W;
         int i13 = this.X;
-        if (f5 != UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+        if (f5 != 0.0f) {
             sb.append("    dimensionRatio");
             sb.append(" :  [");
             sb.append(f5);

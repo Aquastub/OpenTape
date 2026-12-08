@@ -20,7 +20,6 @@ import com.owner.tapee.MainActivity;
 import com.owner.tapee.R;
 import com.owner.tapee.TapeeApp;
 import com.owner.tapee.Utils.TweakSlider;
-import com.unity3d.services.UnityAdsConstants;
 import java.util.ArrayList;
 import java.util.HashMap;
 
@@ -73,7 +72,7 @@ public final class a30 {
 
     public static void t(TweakSlider tweakSlider, View view) {
         float f = tweakSlider.D;
-        boolean z = f >= UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT && Math.abs(tweakSlider.C - f) < 0.005f;
+        boolean z = f >= 0.0f && Math.abs(tweakSlider.C - f) < 0.005f;
         view.setEnabled(!z);
         view.setAlpha(z ? 0.28f : 0.85f);
     }
@@ -744,26 +743,26 @@ public final class a30 {
                             @Override // android.view.View.OnClickListener
                             public final void onClick(View view5) {
                                 char c4;
-                                ?? r14;
+                                Object r14;
                                 a30 a30Var2 = a30.this;
                                 MainActivity mainActivity3 = a30Var2.a;
                                 String y2 = TapeeApp.v.y();
                                 char c5 = 5;
                                 b20 b20Var = new b20(5);
                                 TextView textView6 = textView5;
-                                ?? r8 = charSequenceArr2;
+                                var r8 = charSequenceArr2;
                                 String[] strArr5 = strArr4;
                                 s20 s20Var = new s20(textView6, r8, strArr5);
                                 ms[] msVarArr2 = dy0.a;
                                 boolean a2 = fz.a();
-                                ?? r11 = new CharSequence[13];
+                                var r11 = new CharSequence[13];
                                 int i26 = 0;
                                 for (int i27 = 13; i26 < i27; i27 = 13) {
                                     if (a2 || !zArr[i26]) {
                                         c4 = c5;
                                         r14 = r8[i26];
                                     } else {
-                                        ?? r13 = r8[i26];
+                                        var r13 = r8[i26];
                                         int[] iArr = ey0.t;
                                         r14 = new SpannableStringBuilder(r13).append((CharSequence) "  ").append((CharSequence) "PRO");
                                         int length = r13.length();
@@ -837,7 +836,7 @@ public final class a30 {
         if (this.c.getVisibility() == 0) {
             this.m = false;
             float[] X = mainActivity.X(40.0f);
-            this.c.animate().translationX(X[0]).translationY(X[1]).alpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT).setDuration(90L).withEndAction(new p20(this, 4));
+            this.c.animate().translationX(X[0]).translationY(X[1]).alpha(0.0f).setDuration(90L).withEndAction(new p20(this, 4));
             if (!mainActivity.s0) {
                 mainActivity.f(null, true);
             }

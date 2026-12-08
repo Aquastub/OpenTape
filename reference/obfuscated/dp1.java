@@ -5,7 +5,6 @@ import android.util.Log;
 import android.view.View;
 import android.view.ViewGroup;
 import androidx.work.impl.WorkDatabase_Impl;
-import com.unity3d.services.UnityAdsConstants;
 import java.util.ArrayList;
 import java.util.Collection;
 import java.util.Collections;
@@ -84,7 +83,7 @@ public final class dp1 implements nr1 {
                                         arrayList.add(size, rootView);
                                     }
                                 } else {
-                                    if (view3.getAlpha() == UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+                                    if (view3.getAlpha() == 0.0f) {
                                         break;
                                     }
                                     Object parent = view3.getParent();

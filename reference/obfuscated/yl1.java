@@ -1,6 +1,5 @@
 package defpackage;
 
-import com.unity3d.services.UnityAdsConstants;
 import java.util.Random;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
@@ -57,7 +56,7 @@ public final class yl1 implements wn1 {
                 f = abs;
             }
         }
-        if (f > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+        if (f > 0.0f) {
             float f2 = 1.0f / f;
             for (int i7 = 0; i7 < 2048; i7++) {
                 fArr2[i7] = fArr2[i7] * f2;
@@ -83,11 +82,11 @@ public final class yl1 implements wn1 {
     @Override // defpackage.wn1
     public final void a(float f) {
         boolean isNaN = Float.isNaN(f);
-        float f2 = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        float f2 = 0.0f;
         if (isNaN) {
             f = 0.0f;
         }
-        if (f < UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+        if (f < 0.0f) {
             f = 0.0f;
         } else if (f > 1.0f) {
             f = 1.0f;
@@ -96,7 +95,7 @@ public final class yl1 implements wn1 {
         if (Float.isNaN(f)) {
             f = 0.0f;
         }
-        if (f >= UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+        if (f >= 0.0f) {
             f2 = f > 1.0f ? 1.0f : f;
         }
         if (f2 == this.o) {

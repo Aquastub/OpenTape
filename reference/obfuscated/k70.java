@@ -11,7 +11,6 @@ import android.view.ViewGroup;
 import android.view.ViewParent;
 import androidx.fragment.app.FragmentContainerView;
 import com.owner.tapee.R;
-import com.unity3d.services.UnityAdsConstants;
 import java.util.ArrayList;
 import java.util.HashMap;
 import java.util.Iterator;
@@ -395,7 +394,7 @@ public final class k70 {
                         Log.v("FragmentManager", "requestFocus: Saved focused view " + findFocus + " for Fragment " + h60Var);
                     }
                 }
-                h60Var.W.setAlpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+                h60Var.W.setAlpha(0.0f);
             }
         }
         h60Var.p = 2;

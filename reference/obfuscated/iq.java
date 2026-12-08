@@ -9,7 +9,6 @@ import com.owner.tapee.Utils.TweakSlider;
 import com.superwall.sdk.paywall.view.InWindowPaywallHost;
 import com.superwall.sdk.paywall.view.SuperwallPaywallActivity;
 import com.superwall.sdk.review.MockReviewManager;
-import com.unity3d.services.UnityAdsConstants;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes2.dex */
@@ -32,7 +31,7 @@ public final /* synthetic */ class iq implements View.OnClickListener {
                 break;
             case 1:
                 TweakSlider tweakSlider = (TweakSlider) obj;
-                if (tweakSlider.D >= UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+                if (tweakSlider.D >= 0.0f) {
                     tweakSlider.a();
                     float f = tweakSlider.C;
                     float f2 = tweakSlider.D;

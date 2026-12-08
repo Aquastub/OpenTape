@@ -8,8 +8,8 @@ import android.os.SystemClock;
 import android.util.Log;
 import com.owner.tapee.TapeeApp;
 
-/* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
-/* loaded from: classes.dex */
+/* JADX INFO: compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
+/* JADX INFO: loaded from: classes.dex */
 public final class o01 extends t00 {
     public volatile gp0 W;
     public gp0 X;
@@ -72,7 +72,8 @@ public final class o01 extends t00 {
     }
 
     public final void E() {
-        long j;
+        long jElapsedRealtime;
+        String str;
         so0 so0Var = this.Z;
         if (so0Var != null) {
             if (so0Var.c()) {
@@ -97,20 +98,29 @@ public final class o01 extends t00 {
                         if (kn0Var != null) {
                             Log.i("Recording", "Stopped recording");
                             if (p5.a > 0) {
-                                j = (SystemClock.elapsedRealtime() - p5.a) / 1000;
+                                jElapsedRealtime = (SystemClock.elapsedRealtime() - p5.a) / 1000;
                                 p5.a = 0L;
                             } else {
-                                j = 0;
+                                jElapsedRealtime = 0;
                             }
-                            String str = j < 5 ? "0_5s" : j < 15 ? "5_15s" : j < 30 ? "15_30s" : j < 60 ? "30_60s" : "60s_plus";
+                            if (jElapsedRealtime < 5) {
+                                str = "0_5s";
+                            } else if (jElapsedRealtime < 15) {
+                                str = "5_15s";
+                            } else if (jElapsedRealtime < 30) {
+                                str = "15_30s";
+                            } else {
+                                str = jElapsedRealtime < 60 ? "30_60s" : "60s_plus";
+                            }
                             Bundle bundle = new Bundle();
-                            bundle.putLong("duration_seconds", j);
+                            bundle.putLong("duration_seconds", jElapsedRealtime);
                             bundle.putString("duration_bucket", str);
                             TapeeApp.u.b(bundle, "recording_stop");
                             kn0Var.a.runOnUiThread(new mn0(kn0Var, 0));
                         }
                     }
-                } finally {
+                } catch (Throwable th) {
+                    throw th;
                 }
             }
         }
@@ -132,18 +142,23 @@ public final class o01 extends t00 {
     }
 
     /* JADX WARN: Multi-variable type inference failed */
-    /* JADX WARN: Type inference failed for: r16v0 */
-    /* JADX WARN: Type inference failed for: r16v1 */
-    /* JADX WARN: Type inference failed for: r16v2 */
+    /* JADX WARN: Type inference fix 'apply assigned field type' failed
+    java.lang.UnsupportedOperationException: ArgType.getObject(), call class: class jadx.core.dex.instructions.args.ArgType$PrimitiveArg
+    	at jadx.core.dex.instructions.args.ArgType.getObject(ArgType.java:596)
+    	at jadx.core.dex.attributes.nodes.ClassTypeVarsAttr.getTypeVarsMapFor(ClassTypeVarsAttr.java:35)
+    	at jadx.core.dex.nodes.utils.TypeUtils.replaceClassGenerics(TypeUtils.java:177)
+    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.insertExplicitUseCast(FixTypesVisitor.java:397)
+    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.tryFieldTypeWithNewCasts(FixTypesVisitor.java:359)
+    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.applyFieldType(FixTypesVisitor.java:309)
+    	at jadx.core.dex.visitors.typeinference.FixTypesVisitor.visit(FixTypesVisitor.java:94)
+     */
     @Override // defpackage.t00, defpackage.g90
     public final void e() {
         long j;
-        ?? r16;
+        char c;
         int i;
-        long j2;
-        long nanoTime;
-        long j3;
-        long j4;
+        long jA;
+        long jNanoTime;
         gp0 gp0Var = this.W;
         fp0 fp0Var = this.k0;
         cn0 cn0Var = this.j0;
@@ -161,75 +176,70 @@ public final class o01 extends t00 {
         } else {
             j = -1;
         }
+        long j2 = 0;
         if (j <= 0 || j != this.o0) {
             if (gp0Var != null && this.A != 0) {
                 e21 e21Var = gp0Var.E;
                 if (e21Var != null) {
-                    r16 = 0;
+                    c = 0;
                     synchronized (e21Var.p) {
                         i = e21Var.C + (e21Var.D ? 1 : 0);
                     }
                 } else {
-                    r16 = 0;
+                    c = 0;
                     i = 0;
                 }
                 if (i >= 5) {
                     this.Y++;
                 } else {
-                    boolean z = cn0Var != null ? true : r16;
-                    if (z) {
-                        j2 = cn0Var2 != null ? cn0Var2.a() : cn0Var.a();
+                    boolean z = cn0Var != null ? 1 : c;
+                    if (z != 0) {
+                        jA = cn0Var2 != null ? cn0Var2.a() : cn0Var.a();
                     } else {
-                        j2 = 0;
+                        jA = 0;
                     }
-                    if (z) {
-                        nanoTime = j2 * 1000;
-                        j3 = 0;
+                    if (z != 0) {
+                        jNanoTime = jA * 1000;
+                        j2 = 0;
                     } else {
-                        nanoTime = System.nanoTime();
-                        if (n4Var != null) {
-                            j3 = 0;
-                            j4 = af.T(((af) n4Var.q).g1);
+                        jNanoTime = System.nanoTime();
+                        long jT = n4Var != null ? af.T(((af) n4Var.q).g1) : -1L;
+                        if (jT >= j2) {
+                            this.p0 = jNanoTime - jT;
+                            jNanoTime = jT;
                         } else {
-                            j3 = 0;
-                            j4 = -1;
-                        }
-                        if (j4 >= j3) {
-                            this.p0 = nanoTime - j4;
-                            nanoTime = j4;
-                        } else {
-                            long j5 = this.p0;
-                            if (j5 >= j3) {
-                                nanoTime -= j5;
+                            long j3 = this.p0;
+                            if (j3 >= j2) {
+                                jNanoTime -= j3;
                             }
                         }
                     }
-                    long j6 = nanoTime;
+                    long j4 = jNanoTime;
                     super.e();
                     int[] iArr = this.M;
                     if (iArr != null) {
-                        int i2 = iArr[r16];
+                        int i2 = iArr[c];
                         if (gp0Var != this.X) {
                             gp0Var.k(i2);
                             this.X = gp0Var;
                         }
-                        n8 l = n8.l();
-                        if (l == null) {
+                        n8 n8VarL = n8.l();
+                        if (n8VarL == null) {
                             GLES20.glFinish();
                         }
-                        if (gp0Var.j(i2, j6, z, l)) {
+                        if (gp0Var.j(i2, j4, z, n8VarL)) {
                             if (j > 0) {
                                 this.o0 = j;
                             }
-                            if (!z || fp0Var == null) {
-                                if (!z && ko0Var != null) {
-                                    long j7 = j6 / 1000;
-                                    if (ko0Var.H < j3 && j7 >= j3) {
-                                        ko0Var.H = j7;
+                            if (z == 0 || fp0Var == null) {
+                                if (z == 0 && ko0Var != null) {
+                                    long j5 = j4 / 1000;
+                                    if (ko0Var.H < j2 && j5 >= j2) {
+                                        ko0Var.H = j5;
                                     }
                                 }
-                            } else if (fp0Var.M < j3 && j2 >= j3) {
-                                fp0Var.M = j2;
+                            } else if (fp0Var.M < j2 && jA >= j2) {
+                                fp0Var.M = jA;
                             }
                         }
                     }

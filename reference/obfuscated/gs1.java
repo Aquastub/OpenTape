@@ -5,6 +5,8 @@ package defpackage;
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes2.dex */
 public final class gs1 {
+    private final String enumName;
+    private final int enumOrdinal;
     public static final gs1 r;
     public static final gs1 s;
     public static final gs1 t;
@@ -29,12 +31,19 @@ public final class gs1 {
     }
 
     public gs1(String str, int i, char c, char c2) {
+        this.enumName = str;
+        this.enumOrdinal = i;
         this.p = c;
         this.q = c2;
     }
 
+    public String name() { return this.enumName; }
+    public int ordinal() { return this.enumOrdinal; }
+    @Override public String toString() { return this.enumName; }
+
     public static gs1 valueOf(String str) {
-        return (gs1) Enum.valueOf(gs1.class, str);
+        for (gs1 value : values()) if (value.name().equals(str)) return value;
+        throw new IllegalArgumentException("No enum constant " + str);
     }
 
     public static gs1[] values() {

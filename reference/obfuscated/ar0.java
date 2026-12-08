@@ -5,7 +5,6 @@ import android.hardware.SensorEvent;
 import android.hardware.SensorEventListener;
 import android.hardware.SensorManager;
 import com.owner.tapee.MainActivity;
-import com.unity3d.services.UnityAdsConstants;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes2.dex */
@@ -51,13 +50,13 @@ public final class ar0 implements SensorEventListener {
     public static float d(float f) {
         float abs = Math.abs(f);
         if (abs <= 0.25f) {
-            return UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+            return 0.0f;
         }
         float f2 = (abs - 0.25f) / 6.25f;
         if (f2 > 1.0f) {
             f2 = 1.0f;
         }
-        return f < UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT ? -f2 : f2;
+        return f < 0.0f ? -f2 : f2;
     }
 
     public final void a(boolean z) {
@@ -66,7 +65,7 @@ public final class ar0 implements SensorEventListener {
         }
         this.g = z;
         if (!z) {
-            this.j = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+            this.j = 0.0f;
             if (this.k != 0) {
                 this.d.a(0);
             }
@@ -81,12 +80,12 @@ public final class ar0 implements SensorEventListener {
         }
         this.h = z;
         if (!z) {
-            this.m = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
-            this.l = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
-            if (this.n != UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT || this.o != UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
-                this.o = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
-                this.n = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
-                this.e.b(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+            this.m = 0.0f;
+            this.l = 0.0f;
+            if (this.n != 0.0f || this.o != 0.0f) {
+                this.o = 0.0f;
+                this.n = 0.0f;
+                this.e.b(0.0f, 0.0f);
             }
         }
         c();
@@ -142,7 +141,7 @@ public final class ar0 implements SensorEventListener {
         float f5 = 1.0f;
         if (this.g) {
             float sqrt = (((float) Math.sqrt((f3 * f3) + ((f2 * f2) + (f * f)))) - 1.6f) / 18.4f;
-            if (sqrt < UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+            if (sqrt < 0.0f) {
                 sqrt = 0.0f;
             } else if (sqrt > 1.0f) {
                 sqrt = 1.0f;
@@ -163,7 +162,7 @@ public final class ar0 implements SensorEventListener {
                 f4 = 0.02f;
             } else {
                 f4 = (j - r6) / 1.0E9f;
-                if (f4 <= UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+                if (f4 <= 0.0f) {
                     return;
                 }
                 if (f4 > 0.05f) {
@@ -187,10 +186,10 @@ public final class ar0 implements SensorEventListener {
             }
             this.m = f5;
             if (Math.abs(this.l) < 0.002f) {
-                this.l = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+                this.l = 0.0f;
             }
             if (Math.abs(this.m) < 0.002f) {
-                this.m = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+                this.m = 0.0f;
             }
             if (Math.abs(this.l - this.n) >= 0.004f || Math.abs(this.m - this.o) >= 0.004f) {
                 float f8 = this.l;

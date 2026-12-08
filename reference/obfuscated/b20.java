@@ -27,7 +27,6 @@ import com.google.firebase.sessions.FirebaseSessionsRegistrar;
 import com.owner.tapee.MainActivity;
 import com.superwall.sdk.paywall.view.InWindowPaywallHost;
 import com.unity3d.ads.adplayer.FullScreenWebViewDisplay;
-import com.unity3d.services.UnityAdsConstants;
 import java.io.IOException;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
@@ -126,7 +125,7 @@ public final /* synthetic */ class b20 implements h20, d20, rh, LibraryVersionCo
                 fl1Var3.E(0.019444f, 0.006944f, 13);
                 fl1Var3.e0("tape_noise", false);
                 fl1Var3.M(0.04f, 0.008333f);
-                fl1Var3.C(0.08f, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+                fl1Var3.C(0.08f, 0.0f);
                 fl1Var3.H(1.0f);
                 fl1Var3.d0("saturation", 2.0f, 1.5f);
                 fl1Var3.P(1.0f);
@@ -231,19 +230,19 @@ public final /* synthetic */ class b20 implements h20, d20, rh, LibraryVersionCo
                 c30Var.R();
                 c30Var.W(xm0.b);
                 c30Var.U();
-                c30Var.X("grain", UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 3.0f, 0.5f);
+                c30Var.X("grain", 0.0f, 3.0f, 0.5f);
                 c30Var.N();
-                c30Var.D0.g(new k20("dot_crawl", UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, false));
+                c30Var.D0.g(new k20("dot_crawl", 0.0f, 0.0f, 0.0f, false));
                 c30Var.J();
-                c30Var.I(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 1.0f, 0.1f);
+                c30Var.I(0.0f, 0.0f, 1.0f, 0.1f);
                 c30Var.H();
                 c30Var.V();
                 return c30Var;
             default:
                 c30 c30Var2 = new c30(mainActivity, str);
                 c30Var2.X("size", 0.45f, 1.4f, 0.87f);
-                c30Var2.D0.g(new k20("motion", UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, true));
-                c30Var2.X("motion_strength", UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 2.0f, 1.3f);
+                c30Var2.D0.g(new k20("motion", 0.0f, 0.0f, 0.0f, true));
+                c30Var2.X("motion_strength", 0.0f, 2.0f, 1.3f);
                 c30Var2.K();
                 c30Var2.R();
                 c30Var2.U();

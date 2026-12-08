@@ -13,7 +13,6 @@ import com.owner.tapee.Controls.AmountHintView;
 import com.owner.tapee.MainActivity;
 import com.owner.tapee.R;
 import com.owner.tapee.TapeeApp;
-import com.unity3d.services.UnityAdsConstants;
 import com.unity3d.services.core.device.MimeTypes;
 import java.util.ArrayList;
 import java.util.Arrays;
@@ -286,7 +285,7 @@ public final /* synthetic */ class bf implements Runnable {
                         if (mainActivity13.U.getVisibility() != 0 || mainActivity13.U.getMode() != y) {
                             mainActivity13.r0();
                             mainActivity13.U.setMode(y);
-                            mainActivity13.U.setAlpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+                            mainActivity13.U.setAlpha(0.0f);
                             mainActivity13.U.setVisibility(0);
                             AmountHintView amountHintView = mainActivity13.U;
                             amountHintView.getClass();
@@ -310,7 +309,7 @@ public final /* synthetic */ class bf implements Runnable {
                 break;
             case 19:
                 MainActivity mainActivity15 = this.q;
-                mainActivity15.p0.animate().alpha(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT).setDuration(150L).withEndAction(new fn0(mainActivity15, i2)).start();
+                mainActivity15.p0.animate().alpha(0.0f).setDuration(150L).withEndAction(new fn0(mainActivity15, i2)).start();
                 break;
             case 20:
                 MainActivity mainActivity16 = this.q;

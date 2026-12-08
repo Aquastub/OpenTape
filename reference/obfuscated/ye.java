@@ -7,7 +7,6 @@ import android.hardware.camera2.CaptureRequest;
 import android.hardware.camera2.CaptureResult;
 import android.hardware.camera2.TotalCaptureResult;
 import android.os.Build;
-import com.unity3d.services.UnityAdsConstants;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes.dex */
@@ -35,7 +34,7 @@ public final class ye extends CameraCaptureSession.CaptureCallback {
             }
             float E = af.E(afVar, f, rect);
             Long l = (Long) totalCaptureResult.get(CaptureResult.SENSOR_TIMESTAMP);
-            if (E <= UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT || l == null) {
+            if (E <= 0.0f || l == null) {
                 return;
             }
             af.D(afVar, l.longValue(), E);
@@ -84,7 +83,7 @@ public final class ye extends CameraCaptureSession.CaptureCallback {
                 rect = null;
             }
             float E = af.E(afVar, f, rect);
-            if (E > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+            if (E > 0.0f) {
                 af.D(afVar, j, E);
             }
         }

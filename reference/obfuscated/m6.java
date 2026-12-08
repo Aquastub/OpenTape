@@ -9,7 +9,6 @@ import android.view.View;
 import com.owner.tapee.MainActivity;
 import com.owner.tapee.TapeeApp;
 import com.unity3d.ads.adplayer.AndroidWebViewContainer;
-import com.unity3d.services.UnityAdsConstants;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes2.dex */
@@ -80,13 +79,13 @@ public final /* synthetic */ class m6 implements View.OnTouchListener {
                         boolean z2 = i2 == 1;
                         if (mainActivity.z1 && motionEvent.getActionMasked() == 0) {
                             float width = view.getWidth();
-                            if (width <= UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
-                                mainActivity.u = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+                            if (width <= 0.0f) {
+                                mainActivity.u = 0.0f;
                                 mainActivity.v = 1.0f;
                             } else {
                                 View view2 = mainActivity.t0;
                                 float scaleX = view2 != null ? view2.getScaleX() : 1.0f;
-                                if (scaleX <= UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+                                if (scaleX <= 0.0f) {
                                     scaleX = 1.0f;
                                 }
                                 int[] iArr = new int[2];
@@ -102,7 +101,7 @@ public final /* synthetic */ class m6 implements View.OnTouchListener {
                                 if (f3 < 0.6f * f4 || f3 > 1.6f * f4) {
                                     f3 = f4;
                                 }
-                                float max = Math.max(Math.min(Math.max((f3 * 2.7559056f) - Math.max(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, width2 - f2), displayMetrics.density * 120.0f), f) / scaleX, 1.0f);
+                                float max = Math.max(Math.min(Math.max((f3 * 2.7559056f) - Math.max(0.0f, width2 - f2), displayMetrics.density * 120.0f), f) / scaleX, 1.0f);
                                 mainActivity.v = max;
                                 mainActivity.u = width - max;
                             }

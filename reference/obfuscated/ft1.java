@@ -4,7 +4,6 @@ import android.content.res.Resources;
 import android.graphics.Point;
 import android.util.Log;
 import android.view.WindowManager;
-import com.unity3d.services.UnityAdsConstants;
 import org.json.JSONArray;
 import org.json.JSONException;
 import org.json.JSONObject;
@@ -61,7 +60,7 @@ public abstract class ft1 {
             f = f3 / f4;
             f2 = point.y / f4;
         } else {
-            f = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+            f = 0.0f;
             f2 = 0.0f;
         }
         try {

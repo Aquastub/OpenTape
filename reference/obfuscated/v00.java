@@ -5,7 +5,6 @@ import android.animation.ObjectAnimator;
 import android.view.View;
 import android.view.ViewGroup;
 import com.owner.tapee.R;
-import com.unity3d.services.UnityAdsConstants;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes.dex */
@@ -22,14 +21,14 @@ public final class v00 extends co1 {
     @Override // defpackage.co1
     public final Animator M(ViewGroup viewGroup, View view, uh1 uh1Var) {
         jn1.a.getClass();
-        return O(view, P(uh1Var, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT), 1.0f);
+        return O(view, P(uh1Var, 0.0f), 1.0f);
     }
 
     @Override // defpackage.co1
     public final Animator N(ViewGroup viewGroup, View view, uh1 uh1Var, uh1 uh1Var2) {
         pn1 pn1Var = jn1.a;
         pn1Var.getClass();
-        ObjectAnimator O = O(view, P(uh1Var, 1.0f), UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+        ObjectAnimator O = O(view, P(uh1Var, 1.0f), 0.0f);
         if (O == null) {
             pn1Var.D0(view, P(uh1Var2, 1.0f));
         }
@@ -56,7 +55,7 @@ public final class v00 extends co1 {
             if (uh1Var.b.getVisibility() == 0) {
                 f = Float.valueOf(jn1.a.m0(uh1Var.b));
             } else {
-                f = Float.valueOf(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+                f = Float.valueOf(0.0f);
             }
         }
         uh1Var.a.put("android:fade:transitionAlpha", f);

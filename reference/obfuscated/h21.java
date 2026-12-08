@@ -2,7 +2,6 @@ package defpackage;
 
 import android.graphics.Bitmap;
 import android.opengl.GLES20;
-import com.unity3d.services.UnityAdsConstants;
 import java.util.ArrayList;
 import java.util.Iterator;
 import javax.microedition.khronos.opengles.GL10;
@@ -124,7 +123,7 @@ public final class h21 implements i21 {
 
     public final void h(GL10 gl10) {
         if (gl10 != null) {
-            GLES20.glClearColor(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, this.n, this.o, 1.0f);
+            GLES20.glClearColor(0.0f, this.n, this.o, 1.0f);
             GLES20.glClear(16384);
         }
         if (this.a) {

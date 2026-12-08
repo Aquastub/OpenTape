@@ -1,6 +1,5 @@
 package defpackage;
 
-import com.unity3d.services.UnityAdsConstants;
 import java.lang.reflect.Array;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
@@ -72,7 +71,7 @@ public final class un1 {
         int i = this.a;
         this.q = (float) (1.0d - Math.exp((((float) (Math.pow(0.1733333319425583d, f) * 15000.0d)) * (-6.283185307179586d)) / i));
         this.r = (float) (1.0d - Math.exp((((410.0f * f) + 40.0f) * (-6.283185307179586d)) / i));
-        this.v = 320.0f * (f <= 0.3f ? UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT : Math.min(1.0f, (f - 0.3f) / 0.7f));
+        this.v = 320.0f * (f <= 0.3f ? 0.0f : Math.min(1.0f, (f - 0.3f) / 0.7f));
         this.w = (((r1 * 1.8000001f) + 0.4f) * 6.283185307179586d) / i;
         this.s = (5.0f * f) + 1.0f;
         this.t = (0.4f * f) + 1.0f;

@@ -11,7 +11,6 @@ import android.view.animation.LinearInterpolator;
 import androidx.recyclerview.widget.RecyclerView;
 import androidx.recyclerview.widget.e;
 import androidx.recyclerview.widget.g;
-import com.unity3d.services.UnityAdsConstants;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes.dex */
@@ -121,7 +120,7 @@ public class jk0 {
         }
         if (this.d && this.f == null && this.c != null && (f = f(this.a)) != null) {
             float f2 = f.x;
-            if (f2 != UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT || f.y != UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+            if (f2 != 0.0f || f.y != 0.0f) {
                 recyclerView.f0((int) Math.signum(f2), (int) Math.signum(f.y), null);
             }
         }
@@ -162,7 +161,7 @@ public class jk0 {
                 if (i4 == 0 && i6 == 0) {
                     PointF f3 = f(this.a);
                     if (f3 != null) {
-                        if (f3.x != UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT || f3.y != UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+                        if (f3.x != 0.0f || f3.y != 0.0f) {
                             float f4 = f3.y;
                             float sqrt = (float) Math.sqrt((f4 * f4) + (r10 * r10));
                             float f5 = f3.x / sqrt;

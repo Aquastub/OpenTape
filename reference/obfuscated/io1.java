@@ -26,7 +26,6 @@ import com.android.billingclient.api.BillingResult;
 import com.facebook.ads.internal.api.AdComponentViewParentApi;
 import com.owner.tapee.MainActivity;
 import com.owner.tapee.TapeeApp;
-import com.unity3d.services.UnityAdsConstants;
 import com.unity3d.services.core.fid.Constants;
 import java.lang.ref.WeakReference;
 import java.lang.reflect.InvocationTargetException;
@@ -158,13 +157,13 @@ public class io1 implements WebMessageListenerBoundaryInterface, cq0, kp0, AdCom
         if (string != null && !"original".equals(string)) {
             try {
                 float parseFloat = Float.parseFloat(string);
-                if (parseFloat > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+                if (parseFloat > 0.0f) {
                     return parseFloat;
                 }
             } catch (NumberFormatException unused) {
             }
         }
-        return UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        return 0.0f;
     }
 
     public float B() {
@@ -173,7 +172,7 @@ public class io1 implements WebMessageListenerBoundaryInterface, cq0, kp0, AdCom
             parseFloat = Float.parseFloat(((SharedPreferences) this.q).getString("aspect_ratio", String.valueOf(1.3333334f)));
         } catch (NumberFormatException unused) {
         }
-        if (parseFloat > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+        if (parseFloat > 0.0f) {
             return parseFloat;
         }
         return 1.3333334f;

@@ -13,7 +13,6 @@ import androidx.profileinstaller.ProfileInstallReceiver;
 import com.google.android.gms.tasks.OnCompleteListener;
 import com.google.android.gms.tasks.Task;
 import com.google.protobuf.DescriptorProtos;
-import com.unity3d.services.UnityAdsConstants;
 import java.io.File;
 import java.io.FileInputStream;
 import java.lang.ref.WeakReference;
@@ -57,7 +56,7 @@ public class u70 implements qv, qy0, ry0, dp, uf, OnCompleteListener, hi1, yo1 {
 
     @Override // defpackage.qv
     public boolean b(float f) {
-        if (f == UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+        if (f == 0.0f) {
             return false;
         }
         g();

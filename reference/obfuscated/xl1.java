@@ -1,6 +1,5 @@
 package defpackage;
 
-import com.unity3d.services.UnityAdsConstants;
 import java.util.ArrayList;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
@@ -298,7 +297,7 @@ public final class xl1 extends bp1 {
                 }
                 if (this.d == 3) {
                     vm vmVar19 = this.b;
-                    if (vmVar19.W > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+                    if (vmVar19.W > 0.0f) {
                         ob0 ob0Var = vmVar19.d;
                         if (ob0Var.d == 3) {
                             ob0Var.e.k.add(rvVar);
@@ -336,7 +335,7 @@ public final class xl1 extends bp1 {
                     }
                     if (this.d == 3) {
                         vm vmVar20 = this.b;
-                        if (vmVar20.W > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+                        if (vmVar20.W > 0.0f) {
                             ob0 ob0Var2 = vmVar20.d;
                             if (ob0Var2.d == 3) {
                                 ob0Var2.e.k.add(rvVar);

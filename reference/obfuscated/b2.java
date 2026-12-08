@@ -1,7 +1,6 @@
 package defpackage;
 
 import androidx.appcompat.widget.ActionBarOverlayLayout;
-import com.unity3d.services.UnityAdsConstants;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes.dex */
@@ -21,7 +20,7 @@ public final class b2 implements Runnable {
         switch (i) {
             case 0:
                 actionBarOverlayLayout.a();
-                actionBarOverlayLayout.O = actionBarOverlayLayout.s.animate().translationY(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT).setListener(actionBarOverlayLayout.P);
+                actionBarOverlayLayout.O = actionBarOverlayLayout.s.animate().translationY(0.0f).setListener(actionBarOverlayLayout.P);
                 break;
             default:
                 actionBarOverlayLayout.a();

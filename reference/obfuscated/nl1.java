@@ -9,7 +9,6 @@ import android.graphics.PathMeasure;
 import android.graphics.PorterDuff;
 import android.graphics.Shader;
 import com.sun.jna.Function;
-import com.unity3d.services.UnityAdsConstants;
 import java.util.ArrayList;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
@@ -34,10 +33,10 @@ public final class nl1 {
 
     public nl1(nl1 nl1Var) {
         this.c = new Matrix();
-        this.h = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
-        this.i = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
-        this.j = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
-        this.k = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        this.h = 0.0f;
+        this.i = 0.0f;
+        this.j = 0.0f;
+        this.k = 0.0f;
         this.l = Function.USE_VARARGS;
         this.m = null;
         this.n = null;
@@ -85,7 +84,7 @@ public final class nl1 {
                 Matrix matrix4 = this.c;
                 matrix4.set(matrix3);
                 matrix4.postScale(f3, f4);
-                float[] fArr = {UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 1.0f, 1.0f, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT};
+                float[] fArr = {0.0f, 1.0f, 1.0f, 0.0f};
                 matrix3.mapVectors(fArr);
                 float hypot = (float) Math.hypot(fArr[c], fArr[1]);
                 boolean z = c;
@@ -93,8 +92,8 @@ public final class nl1 {
                 float hypot2 = (float) Math.hypot(fArr[2], fArr[3]);
                 float f5 = (fArr[z ? 1 : 0] * fArr[3]) - (fArr[1] * fArr[2]);
                 float max = Math.max(hypot, hypot2);
-                float abs = max > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT ? Math.abs(f5) / max : 0.0f;
-                if (abs != UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+                float abs = max > 0.0f ? Math.abs(f5) / max : 0.0f;
+                if (abs != 0.0f) {
                     Path path = this.a;
                     path.reset();
                     bw0[] bw0VarArr = ml1Var.a;
@@ -110,7 +109,7 @@ public final class nl1 {
                     } else {
                         jl1 jl1Var = (jl1) ml1Var;
                         float f6 = jl1Var.i;
-                        if (f6 != UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT || jl1Var.j != 1.0f) {
+                        if (f6 != 0.0f || jl1Var.j != 1.0f) {
                             float f7 = jl1Var.k;
                             float f8 = (f6 + f7) % 1.0f;
                             float f9 = (jl1Var.j + f7) % 1.0f;
@@ -126,8 +125,8 @@ public final class nl1 {
                             if (f10 > f11) {
                                 pathMeasure.getSegment(f10, length, path, true);
                                 PathMeasure pathMeasure2 = this.f;
-                                f = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
-                                pathMeasure2.getSegment(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, f11, path, true);
+                                f = 0.0f;
+                                pathMeasure2.getSegment(0.0f, f11, path, true);
                             } else {
                                 f = 0.0f;
                                 pathMeasure.getSegment(f10, f11, path, true);
@@ -232,10 +231,10 @@ public final class nl1 {
 
     public nl1() {
         this.c = new Matrix();
-        this.h = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
-        this.i = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
-        this.j = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
-        this.k = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        this.h = 0.0f;
+        this.i = 0.0f;
+        this.j = 0.0f;
+        this.k = 0.0f;
         this.l = Function.USE_VARARGS;
         this.m = null;
         this.n = null;

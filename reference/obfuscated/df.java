@@ -9,7 +9,6 @@ import android.os.Looper;
 import android.util.Log;
 import com.owner.tapee.MainActivity;
 import com.owner.tapee.TapeeApp;
-import com.unity3d.services.UnityAdsConstants;
 import java.util.Objects;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
@@ -25,8 +24,8 @@ public final class df {
     public boolean g = false;
     public boolean h = false;
     public float i = 1.0f;
-    public float j = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
-    public float k = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+    public float j = 0.0f;
+    public float k = 0.0f;
     public boolean l = false;
     public float m = 15.0f;
     public final Handler n = new Handler(Looper.getMainLooper());
@@ -76,7 +75,7 @@ public final class df {
         }
         c(O);
         float k = k(this.m);
-        if (Float.isNaN(k) || k <= UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+        if (Float.isNaN(k) || k <= 0.0f) {
             return;
         }
         O.k1 = null;
@@ -94,8 +93,8 @@ public final class df {
         this.j = f2;
         this.k = f3;
         afVar.getClass();
-        afVar.Q0 = f2 > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT ? f2 : 1.0f;
-        if (f3 <= UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+        afVar.Q0 = f2 > 0.0f ? f2 : 1.0f;
+        if (f3 <= 0.0f) {
             f3 = Float.MAX_VALUE;
         }
         afVar.P0 = f3;
@@ -135,7 +134,7 @@ public final class df {
 
     public final boolean f() {
         ff e;
-        if (this.c == null || j() <= UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT || (e = hf.e(this.a, this.f, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT)) == null || e.a.equals(this.c)) {
+        if (this.c == null || j() <= 0.0f || (e = hf.e(this.a, this.f, 0.0f)) == null || e.a.equals(this.c)) {
             return false;
         }
         p5.a("Lens " + this.c + " not openable, falling back to " + e.a);
@@ -193,7 +192,7 @@ public final class df {
     public final float j() {
         f20 c;
         MainActivity mainActivity = this.a;
-        return (mainActivity.I0 || (c = j20.c(mainActivity.V0)) == null) ? UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT : c.k;
+        return (mainActivity.I0 || (c = j20.c(mainActivity.V0)) == null) ? 0.0f : c.k;
     }
 
     public final float k(float f) {
@@ -221,7 +220,7 @@ public final class df {
             float k2 = k(15.0f);
             float k3 = k(150.0f);
             O.getClass();
-            if (!Float.isNaN(k) && k > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+            if (!Float.isNaN(k) && k > 0.0f) {
                 O.k1 = new ze(System.nanoTime(), Long.MAX_VALUE, k, d2, k2, k3);
                 O.S0 = k;
                 O.a0(false);

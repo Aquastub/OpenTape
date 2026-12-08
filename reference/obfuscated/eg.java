@@ -1,6 +1,5 @@
 package defpackage;
 
-import com.unity3d.services.UnityAdsConstants;
 import java.util.ArrayList;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
@@ -16,7 +15,7 @@ public final class eg {
     public ArrayList h;
     public int i;
     public int j;
-    public float k = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+    public float k = 0.0f;
     public final int l;
     public final boolean m;
     public boolean n;

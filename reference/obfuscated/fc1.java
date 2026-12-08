@@ -1,6 +1,5 @@
 package defpackage;
 
-import com.unity3d.services.UnityAdsConstants;
 import java.util.Arrays;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
@@ -17,7 +16,7 @@ public final class fc1 implements wn1 {
 
     public fc1(int i) {
         this.a = f(Math.max(8000, i));
-        a(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+        a(0.0f);
     }
 
     public static float[] c(int i) {
@@ -169,11 +168,11 @@ public final class fc1 implements wn1 {
     @Override // defpackage.wn1
     public final void a(float f2) {
         boolean isNaN = Float.isNaN(f2);
-        float f3 = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+        float f3 = 0.0f;
         if (isNaN) {
             f2 = 0.0f;
         }
-        if (f2 >= UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+        if (f2 >= 0.0f) {
             f3 = 1.0f;
             if (f2 <= 1.0f) {
                 f3 = f2;

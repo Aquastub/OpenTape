@@ -1,6 +1,5 @@
 package defpackage;
 
-import com.unity3d.services.UnityAdsConstants;
 import java.util.ArrayList;
 import java.util.HashSet;
 
@@ -537,7 +536,7 @@ public final class bv {
                         vmVar.getClass();
                         f = -1.0f;
                     }
-                    float f2 = f > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT ? (long) ((j4 / (1.0f - f)) + (j6 / f)) : 0L;
+                    float f2 = f > 0.0f ? (long) ((j4 / (1.0f - f)) + (j6 / f)) : 0L;
                     max = (cvVar3.f + ((((long) ((f2 * f) + 0.5f)) + j3) + ((long) fo.c(1.0f, f, f2, 0.5f)))) - cvVar4.f;
                 } else {
                     arrayList = arrayList2;

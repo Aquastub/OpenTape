@@ -17,7 +17,6 @@ import android.view.MenuItem;
 import android.view.View;
 import android.view.ViewGroup;
 import androidx.work.impl.WorkDatabase_Impl;
-import com.unity3d.services.UnityAdsConstants;
 import java.nio.ByteBuffer;
 import java.util.ArrayDeque;
 import java.util.ArrayList;
@@ -243,7 +242,7 @@ public final class y4 implements uf, q2, rd1, pr1 {
         k20 k20Var = (k20) linkedHashMap.get(str);
         if (k20Var == null) {
             str2 = str;
-            k20 k20Var2 = new k20(str2, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, true);
+            k20 k20Var2 = new k20(str2, 0.0f, 0.0f, 0.0f, true);
             linkedHashMap.put(str2, k20Var2);
             k20Var = k20Var2;
         } else {

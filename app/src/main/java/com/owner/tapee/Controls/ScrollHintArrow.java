@@ -14,6 +14,8 @@ import android.view.ViewTreeObserver;
 import android.view.animation.LinearInterpolator;
 import com.owner.tapee.Controls.ScrollHintArrow;
 import defpackage.wb;
+import defpackage.x51;
+import defpackage.y51;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes2.dex */
@@ -25,8 +27,8 @@ public class ScrollHintArrow extends View {
     public boolean s;
     public float t;
     public ValueAnimator u;
-    public final ViewTreeObserver.OnScrollChangedListener v;
-    public final ViewTreeObserver.OnGlobalLayoutListener w;
+    public final x51 v;
+    public final y51 w;
 
     /* JADX WARN: Type inference failed for: r3v3, types: [x51] */
     /* JADX WARN: Type inference failed for: r3v4, types: [y51] */

@@ -375,6 +375,7 @@ public class MainActivity extends g7 implements hc, mv0 {
         a0();
         ((SharedPreferences) TapeeApp.v.q).edit().putBoolean("instaunlock", true).apply();
         TapeeApp.u.b(null, "follow_instagram");
+        Object zzbtpVar = z4.a;
         z4.o = SystemClock.elapsedRealtime();
         Intent intent = new Intent("android.intent.action.VIEW", Uri.parse("https://www.instagram.com/glitchee.android/"));
         intent.setPackage("com.instagram.android");
@@ -1241,7 +1242,7 @@ public class MainActivity extends g7 implements hc, mv0 {
         wz wzVar = a30Var.a.B0;
         MainActivity mainActivity = (MainActivity) wzVar.b;
         RecyclerView recyclerView2 = (RecyclerView) wzVar.c;
-        e layoutManager = recyclerView2.getLayoutManager();
+        RecyclerView.LayoutManager layoutManager = recyclerView2.getLayoutManager();
         if (!(layoutManager instanceof LinearLayoutManager) || (layoutManager instanceof GridLayoutManager)) {
             i6 = 0;
         }
@@ -1716,6 +1717,7 @@ public class MainActivity extends g7 implements hc, mv0 {
         o01 o01Var = this.q1;
         if (o01Var != null && o01Var.D()) {
             this.q1.E();
+            Object zzbtpVar = z4.a;
             if (fz.e() && z4.c) {
                 z4.g(getApplicationContext());
             }
@@ -1828,6 +1830,7 @@ public class MainActivity extends g7 implements hc, mv0 {
         o01 o01Var = this.q1;
         if (o01Var != null && o01Var.D()) {
             this.q1.E();
+            Object zzbtpVar = z4.a;
             if (fz.e() && z4.c) {
                 z4.g(getApplicationContext());
             }

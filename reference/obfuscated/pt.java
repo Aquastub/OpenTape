@@ -4,7 +4,6 @@ import android.animation.Animator;
 import android.animation.AnimatorListenerAdapter;
 import android.view.View;
 import android.view.ViewPropertyAnimator;
-import com.unity3d.services.UnityAdsConstants;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes.dex */
@@ -34,8 +33,8 @@ public final class pt extends AnimatorListenerAdapter {
             case 0:
                 viewPropertyAnimator.setListener(null);
                 view.setAlpha(1.0f);
-                view.setTranslationX(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
-                view.setTranslationY(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+                view.setTranslationX(0.0f);
+                view.setTranslationY(0.0f);
                 stVar.c(qtVar.a);
                 stVar.r.remove(qtVar.a);
                 stVar.i();
@@ -43,8 +42,8 @@ public final class pt extends AnimatorListenerAdapter {
             default:
                 viewPropertyAnimator.setListener(null);
                 view.setAlpha(1.0f);
-                view.setTranslationX(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
-                view.setTranslationY(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+                view.setTranslationX(0.0f);
+                view.setTranslationY(0.0f);
                 stVar.c(qtVar.b);
                 stVar.r.remove(qtVar.b);
                 stVar.i();

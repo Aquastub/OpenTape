@@ -16,7 +16,6 @@ import androidx.constraintlayout.widget.Barrier;
 import androidx.constraintlayout.widget.ConstraintLayout;
 import com.google.ads.mediation.facebook.FacebookMediationAdapter;
 import com.owner.tapee.R;
-import com.unity3d.services.UnityAdsConstants;
 import java.io.IOException;
 import java.lang.reflect.InvocationTargetException;
 import java.lang.reflect.Method;
@@ -1146,7 +1145,7 @@ public final class rm {
                     if (substring3.length() > 0 && substring4.length() > 0) {
                         float parseFloat = Float.parseFloat(substring3);
                         float parseFloat2 = Float.parseFloat(substring4);
-                        if (parseFloat > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT && parseFloat2 > UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT) {
+                        if (parseFloat > 0.0f && parseFloat2 > 0.0f) {
                             if (i == 1) {
                                 Math.abs(parseFloat2 / parseFloat);
                             } else {

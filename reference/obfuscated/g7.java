@@ -21,7 +21,6 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.view.Window;
 import androidx.appcompat.widget.Toolbar;
-import com.unity3d.services.UnityAdsConstants;
 import java.lang.reflect.InvocationTargetException;
 import java.lang.reflect.Method;
 import java.util.ArrayList;
@@ -107,7 +106,7 @@ public abstract class g7 extends m60 implements k7 {
         if (z7.x0) {
             Configuration configuration2 = new Configuration();
             configuration2.uiMode = -1;
-            configuration2.fontScale = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+            configuration2.fontScale = 0.0f;
             Configuration configuration3 = context.createConfigurationContext(configuration2).getResources().getConfiguration();
             Configuration configuration4 = context.getResources().getConfiguration();
             configuration3.uiMode = configuration4.uiMode;
@@ -115,7 +114,7 @@ public abstract class g7 extends m60 implements k7 {
                 configuration = null;
             } else {
                 configuration = new Configuration();
-                configuration.fontScale = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+                configuration.fontScale = 0.0f;
                 if (configuration3.diff(configuration4) != 0) {
                     float f = configuration3.fontScale;
                     float f2 = configuration4.fontScale;

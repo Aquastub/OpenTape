@@ -1,13 +1,12 @@
 package defpackage;
 
 import android.opengl.GLES20;
-import com.unity3d.services.UnityAdsConstants;
 import java.nio.FloatBuffer;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes2.dex */
 public final class ax {
-    public static final float[] t = {UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 1.0f, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 1.0f, 1.0f, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 1.0f, 1.0f, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, 1.0f};
+    public static final float[] t = {0.0f, 0.0f, 1.0f, 0.0f, 0.0f, 1.0f, 1.0f, 0.0f, 1.0f, 1.0f, 0.0f, 1.0f};
     public static final String[] u = {"PARTICLE_COUNT", "HORIZONTAL_LINES", "DOTS_COUNT", "LINE_ZONE", "BOTTOM_FOCUS", "dropoutColor"};
     public static final String[] v = {"width", "height", "fboWidth", "fboHeight", "tapeField", "tapeEpoch"};
     public final float[] a;
@@ -38,9 +37,9 @@ public final class ax {
         for (int i3 = 0; i3 < i2; i3++) {
             float f = i3;
             float f2 = i;
-            floatBuffer.put(f).put(f2).put(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT).put(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
-            floatBuffer.put(f).put(f2).put(1.0f).put(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
-            floatBuffer.put(f).put(f2).put(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT).put(1.0f);
+            floatBuffer.put(f).put(f2).put(0.0f).put(0.0f);
+            floatBuffer.put(f).put(f2).put(1.0f).put(0.0f);
+            floatBuffer.put(f).put(f2).put(0.0f).put(1.0f);
             floatBuffer.put(f).put(f2).put(1.0f).put(1.0f);
         }
     }

@@ -11,7 +11,6 @@ import com.owner.tapee.MainActivity;
 import com.owner.tapee.R;
 import com.owner.tapee.SettingsActivity;
 import com.owner.tapee.TapeeApp;
-import com.unity3d.services.UnityAdsConstants;
 import java.util.Arrays;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
@@ -355,11 +354,11 @@ public final /* synthetic */ class fn0 implements Runnable {
                                         Uri uri2 = mainActivity11.F0.b;
                                         if (mainActivity11.N0.a != 1 && uri2 != null) {
                                             mainActivity11.u0(null);
-                                            am1Var2.j0 = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
-                                            am1Var2.k0 = UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT;
+                                            am1Var2.j0 = 0.0f;
+                                            am1Var2.k0 = 0.0f;
                                             yt ytVar3 = am1Var2.W;
                                             if (ytVar3 != null) {
-                                                ytVar3.setVolume(UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT);
+                                                ytVar3.setVolume(0.0f, 0.0f);
                                             }
                                             final tn1 tn1Var = new tn1(mainActivity11, uri2, mainActivity11.N0);
                                             mainActivity11.O0 = tn1Var;

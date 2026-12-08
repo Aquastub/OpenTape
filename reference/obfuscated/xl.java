@@ -5,7 +5,6 @@ import android.content.res.TypedArray;
 import android.content.res.XmlResourceParser;
 import android.util.TypedValue;
 import android.util.Xml;
-import com.unity3d.services.UnityAdsConstants;
 import java.util.HashMap;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
@@ -56,9 +55,9 @@ public final class xl {
                         obj = Integer.valueOf(obtainStyledAttributes.getColor(index, 0));
                     } else {
                         if (index == 7) {
-                            obj = Float.valueOf(TypedValue.applyDimension(1, obtainStyledAttributes.getDimension(index, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT), context.getResources().getDisplayMetrics()));
+                            obj = Float.valueOf(TypedValue.applyDimension(1, obtainStyledAttributes.getDimension(index, 0.0f), context.getResources().getDisplayMetrics()));
                         } else if (index == 4) {
-                            obj = Float.valueOf(obtainStyledAttributes.getDimension(index, UnityAdsConstants.SafeGuards.InitRequestRetryPolicy.MIN_JITTER_PCT));
+                            obj = Float.valueOf(obtainStyledAttributes.getDimension(index, 0.0f));
                         } else {
                             i4 = 5;
                             if (index == 5) {

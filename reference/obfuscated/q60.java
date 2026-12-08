@@ -33,7 +33,7 @@ public final class q60 implements LayoutInflater.Factory2 {
     @Override // android.view.LayoutInflater.Factory2
     public final View onCreateView(View view, String str, Context context, AttributeSet attributeSet) {
         boolean z;
-        ?? r19;
+        Object r19;
         int i;
         k70 f;
         boolean equals = FragmentContainerView.class.getName().equals(str);
@@ -41,7 +41,7 @@ public final class q60 implements LayoutInflater.Factory2 {
         if (equals) {
             return new FragmentContainerView(context, attributeSet, c70Var);
         }
-        ?? r4 = null;
+        var r4 = null;
         if ("fragment".equals(str)) {
             String attributeValue = attributeSet.getAttributeValue(null, "class");
             TypedArray obtainStyledAttributes = context.obtainStyledAttributes(attributeSet, oz0.a);
@@ -159,7 +159,7 @@ public final class q60 implements LayoutInflater.Factory2 {
                     View view2 = B.W;
                     if (view2 == null) {
                         t0.o(ev.p("Fragment ", attributeValue, " did not create a view."));
-                        return r19;
+                        return null;
                     }
                     if (resourceId != 0) {
                         view2.setId(resourceId);

@@ -4,6 +4,7 @@ import android.app.Application;
 import android.hardware.SensorManager;
 import android.util.Log;
 import android.util.Size;
+import com.google.android.gms.internal.ads.zzbtp;
 import com.google.firebase.analytics.FirebaseAnalytics;
 import com.superwall.sdk.Superwall;
 import com.superwall.sdk.config.options.SuperwallOptions;
@@ -50,6 +51,7 @@ public class TapeeApp extends Application {
         SensorManager sensorManager = (SensorManager) getSystemService("sensor");
         ar0.q = Boolean.valueOf((sensorManager == null || (sensorManager.getDefaultSensor(10) == null && sensorManager.getDefaultSensor(1) == null)) ? false : true);
         new Thread(new o4(this, 29), "leftover-cleanup").start();
+        zzbtp zzbtpVar = z4.a;
         registerActivityLifecycleCallbacks(new q4());
         iy0.x.u.a(new r4(this));
         u = FirebaseAnalytics.getInstance(this);
