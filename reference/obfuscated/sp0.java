@@ -525,18 +525,6 @@ public final class sp0 implements tc1 {
     }
 
     @Override // android.view.MenuItem
-    public final /* bridge */ /* synthetic */ MenuItem setContentDescription(CharSequence charSequence) {
-        setContentDescription(charSequence);
-        return this;
-    }
-
-    @Override // android.view.MenuItem
-    public final /* bridge */ /* synthetic */ MenuItem setTooltipText(CharSequence charSequence) {
-        setTooltipText(charSequence);
-        return this;
-    }
-
-    @Override // android.view.MenuItem
     public final MenuItem setIcon(Drawable drawable) {
         this.m = 0;
         this.l = drawable;

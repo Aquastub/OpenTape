@@ -8,7 +8,6 @@ import android.text.SpannableString;
 import android.text.TextUtils;
 import android.view.accessibility.AccessibilityNodeInfo;
 import com.google.protobuf.CodedOutputStream;
-import com.sun.jna.Function;
 import java.util.ArrayList;
 import java.util.List;
 
@@ -43,7 +42,7 @@ public final class l1 {
                 return "ACTION_ACCESSIBILITY_FOCUS";
             case 128:
                 return "ACTION_CLEAR_ACCESSIBILITY_FOCUS";
-            case Function.MAX_NARGS /* 256 */:
+            case 256 /* 256 */:
                 return "ACTION_NEXT_AT_MOVEMENT_GRANULARITY";
             case 512:
                 return "ACTION_PREVIOUS_AT_MOVEMENT_GRANULARITY";

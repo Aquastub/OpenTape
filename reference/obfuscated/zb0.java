@@ -1,6 +1,5 @@
 package defpackage;
 
-import com.sun.jna.Function;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes2.dex */
@@ -15,7 +14,7 @@ public abstract class zb0 {
         a = wa.m("PRI * HTTP/2.0\r\n\r\nSM\r\n\r\n");
         b = new String[]{"DATA", "HEADERS", "PRIORITY", "RST_STREAM", "SETTINGS", "PUSH_PROMISE", "PING", "GOAWAY", "WINDOW_UPDATE", "CONTINUATION"};
         c = new String[64];
-        String[] strArr = new String[Function.MAX_NARGS];
+        String[] strArr = new String[256];
         for (int i = 0; i < 256; i++) {
             String binaryString = Integer.toBinaryString(i);
             binaryString.getClass();

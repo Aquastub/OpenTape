@@ -1,6 +1,5 @@
 package defpackage;
 
-import com.sun.jna.Function;
 import java.util.logging.Level;
 import java.util.logging.Logger;
 
@@ -136,17 +135,17 @@ public final class aj {
         int i2 = this.d;
         int i3 = i2 + 1;
         this.d = i3;
-        byte b = (byte) (i & Function.USE_VARARGS);
+        byte b = (byte) (i & -1);
         byte[] bArr = this.b;
         bArr[i2] = b;
         int i4 = i2 + 2;
         this.d = i4;
-        bArr[i3] = (byte) ((i >> 8) & Function.USE_VARARGS);
+        bArr[i3] = (byte) ((i >> 8) & -1);
         int i5 = i2 + 3;
         this.d = i5;
-        bArr[i4] = (byte) ((i >> 16) & Function.USE_VARARGS);
+        bArr[i4] = (byte) ((i >> 16) & -1);
         this.d = i2 + 4;
-        bArr[i5] = (byte) ((i >> 24) & Function.USE_VARARGS);
+        bArr[i5] = (byte) ((i >> 24) & -1);
     }
 
     public final void b(long j) {
@@ -166,15 +165,15 @@ public final class aj {
         bArr[i4] = (byte) (255 & (j >> 24));
         int i6 = i + 5;
         this.d = i6;
-        bArr[i5] = (byte) (((int) (j >> 32)) & Function.USE_VARARGS);
+        bArr[i5] = (byte) (((int) (j >> 32)) & -1);
         int i7 = i + 6;
         this.d = i7;
-        bArr[i6] = (byte) (((int) (j >> 40)) & Function.USE_VARARGS);
+        bArr[i6] = (byte) (((int) (j >> 40)) & -1);
         int i8 = i + 7;
         this.d = i8;
-        bArr[i7] = (byte) (((int) (j >> 48)) & Function.USE_VARARGS);
+        bArr[i7] = (byte) (((int) (j >> 48)) & -1);
         this.d = i + 8;
-        bArr[i8] = (byte) (((int) (j >> 56)) & Function.USE_VARARGS);
+        bArr[i8] = (byte) (((int) (j >> 56)) & -1);
     }
 
     public final void c(int i, int i2) {
@@ -194,7 +193,7 @@ public final class aj {
                     return;
                 } else {
                     this.d = i3 + 1;
-                    qk1.j(bArr, i3, (byte) ((i | 128) & Function.USE_VARARGS));
+                    qk1.j(bArr, i3, (byte) ((i | 128) & -1));
                     i >>>= 7;
                 }
             }
@@ -208,7 +207,7 @@ public final class aj {
                     return;
                 } else {
                     this.d = i5 + 1;
-                    bArr[i5] = (byte) ((i | 128) & Function.USE_VARARGS);
+                    bArr[i5] = (byte) ((i | 128) & -1);
                     i >>>= 7;
                 }
             }
@@ -228,7 +227,7 @@ public final class aj {
                     return;
                 } else {
                     this.d = i + 1;
-                    qk1.j(bArr, i, (byte) ((((int) j) | 128) & Function.USE_VARARGS));
+                    qk1.j(bArr, i, (byte) ((((int) j) | 128) & -1));
                     j >>>= 7;
                 }
             }
@@ -242,7 +241,7 @@ public final class aj {
                     return;
                 } else {
                     this.d = i2 + 1;
-                    bArr[i2] = (byte) ((((int) j) | 128) & Function.USE_VARARGS);
+                    bArr[i2] = (byte) ((((int) j) | 128) & -1);
                     j >>>= 7;
                 }
             }

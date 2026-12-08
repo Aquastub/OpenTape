@@ -8,7 +8,6 @@ import android.view.ViewGroup;
 import androidx.recyclerview.widget.RecyclerView;
 import androidx.recyclerview.widget.c;
 import androidx.recyclerview.widget.g;
-import com.sun.jna.Function;
 import java.io.File;
 import java.io.Serializable;
 import java.util.ArrayList;
@@ -845,7 +844,7 @@ public class mh {
                     if (RecyclerView.R0) {
                         Log.d("RecyclerView", "tmpDetach " + M);
                     }
-                    M.addFlags(Function.MAX_NARGS);
+                    M.addFlags(256);
                 }
             }
         } else if (RecyclerView.Q0) {

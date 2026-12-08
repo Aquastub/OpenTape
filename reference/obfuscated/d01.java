@@ -1,6 +1,5 @@
 package defpackage;
 
-import com.sun.jna.Function;
 import java.io.EOFException;
 import java.io.InputStream;
 import java.nio.ByteBuffer;
@@ -200,7 +199,7 @@ public final class d01 implements nd {
     public final int j() {
         V(4L);
         int readInt = this.q.readInt();
-        return ((readInt & Function.USE_VARARGS) << 24) | (((-16777216) & readInt) >>> 24) | ((16711680 & readInt) >>> 8) | ((65280 & readInt) << 8);
+        return ((readInt & 255) << 24) | (((-16777216) & readInt) >>> 24) | ((16711680 & readInt) >>> 8) | ((65280 & readInt) << 8);
     }
 
     public final boolean k(long j) {

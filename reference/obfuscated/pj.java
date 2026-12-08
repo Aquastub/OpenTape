@@ -1,7 +1,6 @@
 package defpackage;
 
 import android.graphics.Color;
-import com.sun.jna.Function;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes.dex */
@@ -16,11 +15,11 @@ public abstract class pj {
         double pow2 = d5 > 0.0031308d ? (Math.pow(d5, 0.4166666666666667d) * 1.055d) - 0.055d : d5 * 12.92d;
         double pow3 = d6 > 0.0031308d ? (Math.pow(d6, 0.4166666666666667d) * 1.055d) - 0.055d : d6 * 12.92d;
         int round = (int) Math.round(pow * 255.0d);
-        int min = round < 0 ? 0 : Math.min(round, Function.USE_VARARGS);
+        int min = round < 0 ? 0 : Math.min(round, 255);
         int round2 = (int) Math.round(pow2 * 255.0d);
-        int min2 = round2 < 0 ? 0 : Math.min(round2, Function.USE_VARARGS);
+        int min2 = round2 < 0 ? 0 : Math.min(round2, 255);
         int round3 = (int) Math.round(pow3 * 255.0d);
-        return Color.rgb(min, min2, round3 >= 0 ? Math.min(round3, Function.USE_VARARGS) : 0);
+        return Color.rgb(min, min2, round3 >= 0 ? Math.min(round3, 255) : 0);
     }
 
     public static int b(float f, int i, int i2) {
@@ -31,7 +30,7 @@ public abstract class pj {
     public static int c(int i, int i2) {
         int alpha = Color.alpha(i2);
         int alpha2 = Color.alpha(i);
-        int i3 = 255 - (((255 - alpha2) * (255 - alpha)) / Function.USE_VARARGS);
+        int i3 = 255 - (((255 - alpha2) * (255 - alpha)) / 255);
         return Color.argb(i3, d(Color.red(i), alpha2, Color.red(i2), alpha, i3), d(Color.green(i), alpha2, Color.green(i2), alpha, i3), d(Color.blue(i), alpha2, Color.blue(i2), alpha, i3));
     }
 
@@ -39,7 +38,7 @@ public abstract class pj {
         if (i5 == 0) {
             return 0;
         }
-        return (((255 - i2) * (i3 * i4)) + ((i * Function.USE_VARARGS) * i2)) / (i5 * Function.USE_VARARGS);
+        return (((255 - i2) * (i3 * i4)) + ((i * 255) * i2)) / (i5 * 255);
     }
 
     public static int e(int i, int i2) {

@@ -12,7 +12,6 @@ import android.graphics.Rect;
 import android.graphics.RectF;
 import android.graphics.Shader;
 import android.graphics.drawable.Drawable;
-import com.sun.jna.Function;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes2.dex */
@@ -40,7 +39,7 @@ public final class ni extends Drawable {
         this.j = new Path();
         this.k = new Path();
         this.l = new Path();
-        this.n = Function.USE_VARARGS;
+        this.n = 255;
         this.a = miVar;
         this.b = f;
         this.c = f2;
@@ -78,7 +77,7 @@ public final class ni extends Drawable {
         int i4 = miVar.e;
         Paint paint = this.e;
         paint.setColor(i);
-        paint.setAlpha((Color.alpha(miVar.g) * this.n) / Function.USE_VARARGS);
+        paint.setAlpha((Color.alpha(miVar.g) * this.n) / 255);
         canvas.drawRoundRect(rectF2, f3, f3, paint);
         int i5 = this.n;
         Paint paint2 = this.f;
@@ -86,18 +85,18 @@ public final class ni extends Drawable {
         canvas.drawPath(this.j, paint2);
         if (i4 != 0) {
             paint.setColor(i4);
-            paint.setAlpha((Color.alpha(i4) * this.n) / Function.USE_VARARGS);
+            paint.setAlpha((Color.alpha(i4) * this.n) / 255);
             canvas.drawPath(this.k, paint);
         }
         if (i3 != 0) {
             paint.setColor(i3);
-            paint.setAlpha((Color.alpha(i3) * this.n) / Function.USE_VARARGS);
+            paint.setAlpha((Color.alpha(i3) * this.n) / 255);
             canvas.drawPath(this.l, paint);
         }
         if (i2 != 0) {
             Paint paint3 = this.g;
             paint3.setColor(i2);
-            paint3.setAlpha((Color.alpha(i2) * this.n) / Function.USE_VARARGS);
+            paint3.setAlpha((Color.alpha(i2) * this.n) / 255);
             rectF2.set(rectF);
             float f5 = this.d / 2.0f;
             rectF2.inset(f5, f5);

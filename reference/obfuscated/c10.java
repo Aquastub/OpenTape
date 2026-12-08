@@ -7,7 +7,6 @@ import android.graphics.drawable.Drawable;
 import android.graphics.drawable.StateListDrawable;
 import androidx.recyclerview.widget.RecyclerView;
 import androidx.recyclerview.widget.e;
-import com.sun.jna.Function;
 import java.util.ArrayList;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
@@ -61,8 +60,8 @@ public final class c10 extends z01 {
         this.j = Math.max(i, drawable2.getIntrinsicWidth());
         this.a = i2;
         this.b = i3;
-        stateListDrawable.setAlpha(Function.USE_VARARGS);
-        drawable.setAlpha(Function.USE_VARARGS);
+        stateListDrawable.setAlpha(255);
+        drawable.setAlpha(255);
         ofFloat.addListener(new a10(this));
         ofFloat.addUpdateListener(new b10(this));
         RecyclerView recyclerView2 = this.s;

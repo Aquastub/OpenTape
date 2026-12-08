@@ -20,7 +20,6 @@ import android.os.SystemClock;
 import com.owner.tapee.MainActivity;
 import com.owner.tapee.R;
 import com.owner.tapee.TapeeApp;
-import com.sun.jna.Function;
 import java.nio.ByteBuffer;
 import java.util.Arrays;
 import java.util.Calendar;
@@ -599,7 +598,7 @@ public abstract class iv0 {
 
     public final void M() {
         this.s.setColor(-1);
-        this.s.setAlpha(O() ? Function.USE_VARARGS : 180);
+        this.s.setAlpha(O() ? -1 : 180);
     }
 
     public final void N() {
@@ -711,7 +710,7 @@ public abstract class iv0 {
                 this.s = paint2;
                 paint2.setTypeface(D);
                 this.s.setColor(-1);
-                this.s.setAlpha(O ? Function.USE_VARARGS : 180);
+                this.s.setAlpha(O ? -1 : 180);
                 Paint paint3 = new Paint(1);
                 this.t = paint3;
                 Paint.Style style = Paint.Style.STROKE;

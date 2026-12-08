@@ -1,6 +1,5 @@
 package defpackage;
 
-import com.sun.jna.Function;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes.dex */
@@ -64,6 +63,6 @@ public class vw0 {
     }
 
     public vw0() {
-        this.a = new Object[Function.MAX_NARGS];
+        this.a = new Object[256];
     }
 }

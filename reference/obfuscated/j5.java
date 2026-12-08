@@ -20,7 +20,6 @@ import android.widget.TextView;
 import androidx.appcompat.app.AlertController$RecycleListView;
 import androidx.core.widget.NestedScrollView;
 import com.owner.tapee.R;
-import com.sun.jna.Function;
 import java.util.WeakHashMap;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
@@ -34,7 +33,7 @@ public final class j5 extends b8 implements DialogInterface {
     }
 
     public static int f(Context context, int i) {
-        if (((i >>> 24) & Function.USE_VARARGS) >= 1) {
+        if (((i >>> 24) & 255) >= 1) {
             return i;
         }
         TypedValue typedValue = new TypedValue();

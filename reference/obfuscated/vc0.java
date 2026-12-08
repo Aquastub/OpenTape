@@ -1,6 +1,5 @@
 package defpackage;
 
-import com.sun.jna.Function;
 import java.util.Arrays;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
@@ -21,7 +20,7 @@ public abstract class vc0 {
                 uc0VarArr = uc0Var2.a;
                 if (i3 > 8) {
                     i3 -= 8;
-                    int i4 = (i2 >>> i3) & Function.USE_VARARGS;
+                    int i4 = (i2 >>> i3) & 255;
                     uc0VarArr.getClass();
                     uc0 uc0Var3 = uc0VarArr[i4];
                     if (uc0Var3 == null) {
@@ -32,7 +31,7 @@ public abstract class vc0 {
                 }
             }
             int i5 = 8 - i3;
-            int i6 = (i2 << i5) & Function.USE_VARARGS;
+            int i6 = (i2 << i5) & 255;
             uc0VarArr.getClass();
             Arrays.fill(uc0VarArr, i6, (1 << i5) + i6, uc0Var);
         }

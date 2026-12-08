@@ -1,6 +1,5 @@
 package defpackage;
 
-import com.sun.jna.Function;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes2.dex */
@@ -9,17 +8,17 @@ public abstract class kb0 {
     public static final long[] b;
 
     static {
-        int[] iArr = new int[Function.MAX_NARGS];
+        int[] iArr = new int[256];
         int i = 0;
         for (int i2 = 0; i2 < 256; i2++) {
             iArr[i2] = "0123456789abcdef".charAt(i2 & 15) | ("0123456789abcdef".charAt(i2 >> 4) << '\b');
         }
         a = iArr;
-        int[] iArr2 = new int[Function.MAX_NARGS];
+        int[] iArr2 = new int[256];
         for (int i3 = 0; i3 < 256; i3++) {
             iArr2[i3] = "0123456789ABCDEF".charAt(i3 & 15) | ("0123456789ABCDEF".charAt(i3 >> 4) << '\b');
         }
-        int[] iArr3 = new int[Function.MAX_NARGS];
+        int[] iArr3 = new int[256];
         for (int i4 = 0; i4 < 256; i4++) {
             iArr3[i4] = -1;
         }
@@ -37,7 +36,7 @@ public abstract class kb0 {
             i7++;
             i8++;
         }
-        long[] jArr = new long[Function.MAX_NARGS];
+        long[] jArr = new long[256];
         for (int i9 = 0; i9 < 256; i9++) {
             jArr[i9] = -1;
         }

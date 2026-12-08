@@ -1,6 +1,5 @@
 package defpackage;
 
-import com.sun.jna.Function;
 import java.lang.reflect.Field;
 import java.nio.Buffer;
 import java.nio.ByteOrder;
@@ -66,11 +65,11 @@ public abstract class qk1 {
     }
 
     public static boolean b(long j, Object obj) {
-        return ((byte) ((c.f((-4) & j, obj) >>> ((int) (((~j) & 3) << 3))) & Function.USE_VARARGS)) != 0;
+        return ((byte) ((c.f((-4) & j, obj) >>> ((int) (((~j) & 3) << 3))) & 255)) != 0;
     }
 
     public static boolean c(long j, Object obj) {
-        return ((byte) ((c.f((-4) & j, obj) >>> ((int) ((j & 3) << 3))) & Function.USE_VARARGS)) != 0;
+        return ((byte) ((c.f((-4) & j, obj) >>> ((int) ((j & 3) << 3))) & 255)) != 0;
     }
 
     public static Object d(Class cls) {
@@ -157,13 +156,13 @@ public abstract class qk1 {
         long j2 = (-4) & j;
         int f2 = c.f(j2, obj);
         int i = ((~((int) j)) & 3) << 3;
-        m(((255 & b2) << i) | (f2 & (~(Function.USE_VARARGS << i))), j2, obj);
+        m(((255 & b2) << i) | (f2 & (~(255 << i))), j2, obj);
     }
 
     public static void l(Object obj, long j, byte b2) {
         long j2 = (-4) & j;
         int i = (((int) j) & 3) << 3;
-        m(((255 & b2) << i) | (c.f(j2, obj) & (~(Function.USE_VARARGS << i))), j2, obj);
+        m(((255 & b2) << i) | (c.f(j2, obj) & (~(255 << i))), j2, obj);
     }
 
     public static void m(int i, long j, Object obj) {

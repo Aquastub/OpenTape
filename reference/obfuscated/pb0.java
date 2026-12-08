@@ -1,7 +1,6 @@
 package defpackage;
 
 import com.google.protobuf.CodedOutputStream;
-import com.sun.jna.Function;
 import java.io.IOException;
 import java.util.ArrayList;
 
@@ -115,7 +114,7 @@ public final class pb0 {
             i2 = (i2 << 8) | (readByte2 & 255);
             i3 += 8;
             while (i3 >= 8) {
-                int i4 = (i2 >>> (i3 - 8)) & Function.USE_VARARGS;
+                int i4 = (i2 >>> (i3 - 8)) & 255;
                 uc0[] uc0VarArr = uc0Var2.a;
                 uc0VarArr.getClass();
                 uc0Var2 = uc0VarArr[i4];
@@ -130,7 +129,7 @@ public final class pb0 {
             }
         }
         while (i3 > 0) {
-            int i5 = (i2 << (8 - i3)) & Function.USE_VARARGS;
+            int i5 = (i2 << (8 - i3)) & 255;
             uc0[] uc0VarArr2 = uc0Var2.a;
             uc0VarArr2.getClass();
             uc0 uc0Var3 = uc0VarArr2[i5];

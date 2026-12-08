@@ -28,11 +28,23 @@ dependencies {
     implementation("androidx.browser:browser:1.9.0")
     implementation("androidx.webkit:webkit:1.12.1")
     implementation("androidx.work:work-runtime:2.9.0")
+    implementation("androidx.coordinatorlayout:coordinatorlayout:1.3.0")
+    implementation("androidx.profileinstaller:profileinstaller:1.4.1")
+    implementation("com.google.android.material:material:1.13.0")
+
+    implementation("com.android.billingclient:billing:9.1.0")
     implementation("com.android.billingclient:billing-ktx:9.0.0")
     implementation("com.google.android.gms:play-services-ads:25.5.0")
     implementation("com.google.android.ump:user-messaging-platform:4.0.0")
     implementation("com.google.android.play:review:2.0.2")
 
-    // Firebase Analytics and Google Mobile Ads remain intentionally; the five requested SDK dependencies are not declared.
-    implementation("com.google.firebase:firebase-analytics:24.0.0")
+    // Firebase products retained from the original app; the five requested SDKs remain excluded.
+    implementation(platform("com.google.firebase:firebase-bom:35.2.0"))
+    implementation("com.google.firebase:firebase-analytics")
+    implementation("com.google.firebase:firebase-crashlytics")
+    implementation("com.google.firebase:firebase-perf")
+
+    // Libraries referenced by retained decompiled app classes.
+    implementation("com.google.protobuf:protobuf-java:4.36.2")
+    implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
 }

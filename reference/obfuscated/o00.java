@@ -13,7 +13,6 @@ import android.widget.TextView;
 import com.owner.tapee.MainActivity;
 import com.owner.tapee.Premium.ProCtaButton;
 import com.owner.tapee.R;
-import com.sun.jna.Function;
 import java.util.Collections;
 import java.util.List;
 
@@ -255,7 +254,7 @@ public final class o00 {
             colorDrawable.setAlpha(0);
             return;
         }
-        ObjectAnimator duration = ObjectAnimator.ofInt(colorDrawable, "alpha", colorDrawable.getAlpha(), Function.USE_VARARGS).setDuration(180L);
+        ObjectAnimator duration = ObjectAnimator.ofInt(colorDrawable, "alpha", colorDrawable.getAlpha(), -1).setDuration(180L);
         this.y = duration;
         duration.start();
     }

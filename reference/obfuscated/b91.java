@@ -13,7 +13,6 @@ import android.graphics.Shader;
 import android.graphics.drawable.Drawable;
 import android.os.Build;
 import android.os.SystemClock;
-import com.sun.jna.Function;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes2.dex */
@@ -78,7 +77,7 @@ public final class b91 extends Drawable {
         rectF.set(rect);
         this.h = Math.max(1.0f, Math.min(rectF.width(), rectF.height()) * 0.55f);
         float f = this.h;
-        LinearGradient linearGradient = new LinearGradient(0.0f, 0.0f, f, f, new int[]{0, Color.argb(51, Function.USE_VARARGS, Function.USE_VARARGS, Function.USE_VARARGS), 0}, new float[]{0.0f, 0.5f, 1.0f}, Shader.TileMode.CLAMP);
+        LinearGradient linearGradient = new LinearGradient(0.0f, 0.0f, f, f, new int[]{0, Color.argb(51, 255, 255, 255), 0}, new float[]{0.0f, 0.5f, 1.0f}, Shader.TileMode.CLAMP);
         this.g = linearGradient;
         this.b.setShader(linearGradient);
     }

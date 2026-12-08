@@ -1,6 +1,5 @@
 package defpackage;
 
-import com.sun.jna.Function;
 import java.io.EOFException;
 import java.io.InputStream;
 import java.nio.ByteBuffer;
@@ -368,10 +367,10 @@ public final class bd implements nd, md, Cloneable, ByteChannel {
         f61 A = A(4);
         byte[] bArr = A.a;
         int i2 = A.c;
-        bArr[i2] = (byte) ((i >>> 24) & Function.USE_VARARGS);
-        bArr[i2 + 1] = (byte) ((i >>> 16) & Function.USE_VARARGS);
-        bArr[i2 + 2] = (byte) ((i >>> 8) & Function.USE_VARARGS);
-        bArr[i2 + 3] = (byte) (i & Function.USE_VARARGS);
+        bArr[i2] = (byte) ((i >>> 24) & -1);
+        bArr[i2 + 1] = (byte) ((i >>> 16) & -1);
+        bArr[i2 + 2] = (byte) ((i >>> 8) & -1);
+        bArr[i2 + 3] = (byte) (i & -1);
         A.c = i2 + 4;
         this.q += 4;
     }
@@ -397,8 +396,8 @@ public final class bd implements nd, md, Cloneable, ByteChannel {
         f61 A = A(2);
         byte[] bArr = A.a;
         int i2 = A.c;
-        bArr[i2] = (byte) ((i >>> 8) & Function.USE_VARARGS);
-        bArr[i2 + 1] = (byte) (i & Function.USE_VARARGS);
+        bArr[i2] = (byte) ((i >>> 8) & -1);
+        bArr[i2 + 1] = (byte) (i & -1);
         A.c = i2 + 2;
         this.q += 2;
     }

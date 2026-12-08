@@ -1,7 +1,6 @@
 package defpackage;
 
 import com.google.protobuf.DescriptorProtos;
-import com.sun.jna.Function;
 import java.io.Closeable;
 import java.io.IOException;
 import java.util.ArrayList;
@@ -113,11 +112,11 @@ public final class rc0 implements Closeable {
         byte[] bArr = cl1.a;
         md mdVar = this.p;
         mdVar.getClass();
-        mdVar.writeByte((i2 >>> 16) & Function.USE_VARARGS);
-        mdVar.writeByte((i2 >>> 8) & Function.USE_VARARGS);
-        mdVar.writeByte(i2 & Function.USE_VARARGS);
-        mdVar.writeByte(i3 & Function.USE_VARARGS);
-        mdVar.writeByte(i4 & Function.USE_VARARGS);
+        mdVar.writeByte((i2 >>> 16) & 255);
+        mdVar.writeByte((i2 >>> 8) & 255);
+        mdVar.writeByte(i2 & 255);
+        mdVar.writeByte(i3 & 255);
+        mdVar.writeByte(i4 & 255);
         mdVar.writeInt(i & DescriptorProtos.Edition.EDITION_MAX_VALUE);
     }
 

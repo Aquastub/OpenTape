@@ -8,7 +8,6 @@ import android.graphics.Path;
 import android.graphics.PathMeasure;
 import android.graphics.PorterDuff;
 import android.graphics.Shader;
-import com.sun.jna.Function;
 import java.util.ArrayList;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
@@ -37,7 +36,7 @@ public final class nl1 {
         this.i = 0.0f;
         this.j = 0.0f;
         this.k = 0.0f;
-        this.l = Function.USE_VARARGS;
+        this.l = 255;
         this.m = null;
         this.n = null;
         ja jaVar = new ja(0);
@@ -156,7 +155,7 @@ public final class nl1 {
                                 f2 = 255.0f;
                             } else {
                                 paint2.setShader(null);
-                                paint2.setAlpha(Function.USE_VARARGS);
+                                paint2.setAlpha(255);
                                 int i6 = j8Var.b;
                                 float f12 = jl1Var.h;
                                 PorterDuff.Mode mode = ql1.y;
@@ -191,7 +190,7 @@ public final class nl1 {
                                 paint4.setAlpha(Math.round(jl1Var.g * f2));
                             } else {
                                 paint4.setShader(null);
-                                paint4.setAlpha(Function.USE_VARARGS);
+                                paint4.setAlpha(255);
                                 int i7 = j8Var2.b;
                                 float f13 = jl1Var.g;
                                 PorterDuff.Mode mode2 = ql1.y;
@@ -235,7 +234,7 @@ public final class nl1 {
         this.i = 0.0f;
         this.j = 0.0f;
         this.k = 0.0f;
-        this.l = Function.USE_VARARGS;
+        this.l = 255;
         this.m = null;
         this.n = null;
         this.o = new ja(0);

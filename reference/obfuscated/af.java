@@ -23,7 +23,6 @@ import android.util.Size;
 import android.view.Surface;
 import com.owner.tapee.render.TapeePreviewSurface;
 import com.google.protobuf.DescriptorProtos;
-import com.sun.jna.Function;
 import java.util.Arrays;
 import java.util.Collections;
 
@@ -139,7 +138,7 @@ public final class af extends t00 implements SurfaceTexture.OnFrameAvailableList
                 this.A0 = num3 != null ? num3.intValue() : 0;
                 this.B0 = (Range[]) cameraCharacteristics.get(CameraCharacteristics.CONTROL_AE_AVAILABLE_TARGET_FPS_RANGES);
                 StreamConfigurationMap streamConfigurationMap = (StreamConfigurationMap) cameraCharacteristics.get(CameraCharacteristics.SCALER_STREAM_CONFIGURATION_MAP);
-                this.C0 = streamConfigurationMap != null ? streamConfigurationMap.getOutputSizes(Function.MAX_NARGS) : null;
+                this.C0 = streamConfigurationMap != null ? streamConfigurationMap.getOutputSizes(256) : null;
                 this.I0 = J((int[]) cameraCharacteristics.get(CameraCharacteristics.LENS_INFO_AVAILABLE_OPTICAL_STABILIZATION), 1);
                 int[] iArr = (int[]) cameraCharacteristics.get(CameraCharacteristics.CONTROL_AVAILABLE_VIDEO_STABILIZATION_MODES);
                 this.J0 = -1;
@@ -217,7 +216,7 @@ public final class af extends t00 implements SurfaceTexture.OnFrameAvailableList
                 }
             }
         }
-        ImageReader newInstance = ImageReader.newInstance(size2.getWidth(), size2.getHeight(), Function.MAX_NARGS, 1);
+        ImageReader newInstance = ImageReader.newInstance(size2.getWidth(), size2.getHeight(), 256, 1);
         this.s0 = newInstance;
         newInstance.setOnImageAvailableListener(new we(this), this.m0);
     }

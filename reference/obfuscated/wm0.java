@@ -4,7 +4,6 @@ import android.graphics.Bitmap;
 import android.os.Handler;
 import android.os.Looper;
 import com.owner.tapee.MainActivity;
-import com.sun.jna.Function;
 import java.util.concurrent.ConcurrentHashMap;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
@@ -33,7 +32,7 @@ public final class wm0 {
         if (round < 0) {
             return 0;
         }
-        return round > 255 ? Function.USE_VARARGS : round;
+        return round > 255 ? 255 : round;
     }
 
     public static int c(float f, int i, int i2) {
@@ -41,7 +40,7 @@ public final class wm0 {
         if (round < 0) {
             return 0;
         }
-        return round > 255 ? Function.USE_VARARGS : round;
+        return round > 255 ? 255 : round;
     }
 
     public static int e(int[] iArr, float f, float f2) {
@@ -79,7 +78,7 @@ public final class wm0 {
         int i6 = i2 * 512;
         int i7 = iArr[floor + i6];
         int i8 = iArr[i6 + i];
-        return a(i4 & Function.USE_VARARGS, i5 & Function.USE_VARARGS, i7 & Function.USE_VARARGS, i8 & Function.USE_VARARGS, f5, f6) | (a((i4 >> 16) & Function.USE_VARARGS, (i5 >> 16) & Function.USE_VARARGS, (i7 >> 16) & Function.USE_VARARGS, (i8 >> 16) & Function.USE_VARARGS, f5, f6) << 16) | (a((i4 >> 8) & Function.USE_VARARGS, (i5 >> 8) & Function.USE_VARARGS, (i7 >> 8) & Function.USE_VARARGS, (i8 >> 8) & Function.USE_VARARGS, f5, f6) << 8);
+        return a(i4 & 255, i5 & 255, i7 & 255, i8 & 255, f5, f6) | (a((i4 >> 16) & 255, (i5 >> 16) & 255, (i7 >> 16) & 255, (i8 >> 16) & 255, f5, f6) << 16) | (a((i4 >> 8) & 255, (i5 >> 8) & 255, (i7 >> 8) & 255, (i8 >> 8) & 255, f5, f6) << 8);
     }
 
     public final void b() {

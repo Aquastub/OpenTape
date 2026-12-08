@@ -24,7 +24,6 @@ import com.google.firebase.crashlytics.internal.common.CrashlyticsCore;
 import com.google.firebase.crashlytics.internal.concurrency.CrashlyticsWorkers;
 import com.google.firebase.crashlytics.internal.metadata.EventMetadata;
 import com.google.protobuf.DescriptorProtos;
-import com.sun.jna.Function;
 import java.lang.reflect.Field;
 import java.lang.reflect.InvocationHandler;
 import java.lang.reflect.InvocationTargetException;
@@ -682,7 +681,7 @@ public abstract class oi1 {
             bdVar.Y(i6);
             int i13 = i8 + i11;
             while (i8 < i13) {
-                bdVar.Y(xdVar.i(i8) & Function.USE_VARARGS);
+                bdVar.Y(xdVar.i(i8) & 255);
                 i8++;
             }
             if (i5 + 1 == i4) {
@@ -712,7 +711,7 @@ public abstract class oi1 {
         for (int i16 = i5; i16 < i4; i16++) {
             int i17 = ((xd) arrayList4.get(i16)).i(i8);
             if (i16 == i5 || i17 != ((xd) arrayList4.get(i16 - 1)).i(i8)) {
-                bdVar.Y(i17 & Function.USE_VARARGS);
+                bdVar.Y(i17 & 255);
             }
         }
         bd bdVar3 = new bd();

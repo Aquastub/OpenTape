@@ -11,7 +11,6 @@ import android.view.View;
 import android.view.Window;
 import android.view.accessibility.AccessibilityNodeInfo;
 import android.view.inputmethod.EditorInfo;
-import com.sun.jna.Function;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes.dex */
@@ -40,7 +39,7 @@ public abstract class g1 {
     public static void e(Window window, boolean z) {
         View decorView = window.getDecorView();
         int systemUiVisibility = decorView.getSystemUiVisibility();
-        decorView.setSystemUiVisibility(z ? systemUiVisibility & (-257) : systemUiVisibility | Function.MAX_NARGS);
+        decorView.setSystemUiVisibility(z ? systemUiVisibility & (-257) : systemUiVisibility | 256);
         window.setDecorFitsSystemWindows(z);
     }
 
