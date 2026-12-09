@@ -2,7 +2,7 @@ package defpackage;
 
 import android.view.WindowInsets;
 import android.view.WindowInsetsAnimation;
-import android.view.WindowInsetsAnimation$Callback;
+import android.view.WindowInsetsAnimation.Callback;
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.HashMap;
@@ -10,7 +10,7 @@ import java.util.List;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes.dex */
-public final class jp1 extends WindowInsetsAnimation$Callback {
+public final class jp1 extends WindowInsetsAnimation.Callback {
     public final gt0 a;
     public List b;
     public ArrayList c;
