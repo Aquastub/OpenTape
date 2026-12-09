@@ -44,7 +44,7 @@ dependencies {
     implementation("com.google.firebase:firebase-crashlytics")
     implementation("com.google.firebase:firebase-perf")
 
-    // Libraries referenced by retained decompiled app classes.
-    implementation("com.google.protobuf:protobuf-java:4.36.2")
+    // Use the Android-optimized protobuf runtime to avoid duplicate classes with Firebase.
+    implementation("com.google.protobuf:protobuf-javalite:4.36.2")
     implementation("org.jetbrains.kotlinx:kotlinx-serialization-json:1.13.0")
 }
