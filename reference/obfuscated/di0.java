@@ -35,10 +35,6 @@ public final class di0 extends bi0 {
         return (String) this.k.get(i / 2);
     }
 
-    @Override // defpackage.bi0, defpackage.z
-    public final JsonElement T() {
-        return this.j;
-    }
 
     @Override // defpackage.bi0
     /* renamed from: Y */
