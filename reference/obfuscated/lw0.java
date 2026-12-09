@@ -11,7 +11,7 @@ import android.view.ViewGroup;
 import android.widget.ImageView;
 import android.widget.ListAdapter;
 import android.widget.TextView;
-import androidx.appcompat.app.AlertController$RecycleListView;
+import androidx.appcompat.app.AlertController.RecycleListView;
 import java.io.Serializable;
 import java.lang.reflect.Array;
 import java.util.ArrayList;
@@ -169,7 +169,7 @@ public class lw0 {
             h5Var.c(-3, str, e5Var.l);
         }
         if (e5Var.o != null || e5Var.p != null) {
-            AlertController$RecycleListView alertController$RecycleListView = (AlertController$RecycleListView) e5Var.b.inflate(h5Var.A, (ViewGroup) null);
+            AlertController.RecycleListView alertController$RecycleListView = (AlertController.RecycleListView) e5Var.b.inflate(h5Var.A, (ViewGroup) null);
             int i2 = e5Var.s ? h5Var.B : h5Var.C;
             ListAdapter listAdapter = e5Var.p;
             if (listAdapter == null) {
