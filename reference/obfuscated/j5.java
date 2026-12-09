@@ -17,7 +17,7 @@ import android.widget.ImageView;
 import android.widget.LinearLayout;
 import android.widget.ListAdapter;
 import android.widget.TextView;
-import androidx.appcompat.app.AlertController$RecycleListView;
+import androidx.appcompat.app.AlertController.RecycleListView;
 import androidx.core.widget.NestedScrollView;
 import com.owner.tapee.R;
 import java.util.WeakHashMap;
@@ -227,7 +227,7 @@ public final class j5 extends b8 implements DialogInterface {
                 findViewById10.setVisibility(0);
             }
         }
-        AlertController$RecycleListView alertController$RecycleListView = h5Var.f;
+        AlertController.RecycleListView alertController$RecycleListView = h5Var.f;
         if (alertController$RecycleListView != null && (!z3 || i2 == 0)) {
             alertController$RecycleListView.setPadding(alertController$RecycleListView.getPaddingLeft(), i2 != 0 ? alertController$RecycleListView.getPaddingTop() : alertController$RecycleListView.p, alertController$RecycleListView.getPaddingRight(), z3 ? alertController$RecycleListView.getPaddingBottom() : alertController$RecycleListView.q);
         }
@@ -250,7 +250,7 @@ public final class j5 extends b8 implements DialogInterface {
                 }
             }
         }
-        AlertController$RecycleListView alertController$RecycleListView2 = h5Var.f;
+        AlertController.RecycleListView alertController$RecycleListView2 = h5Var.f;
         if (alertController$RecycleListView2 == null || (listAdapter = h5Var.x) == null) {
             return;
         }
