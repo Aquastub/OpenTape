@@ -14,7 +14,7 @@ import android.widget.Button;
 import android.widget.ImageView;
 import android.widget.ListAdapter;
 import android.widget.TextView;
-import androidx.appcompat.app.AlertController$RecycleListView;
+import androidx.appcompat.app.AlertController.RecycleListView;
 import androidx.core.widget.NestedScrollView;
 import com.owner.tapee.R;
 import java.lang.ref.WeakReference;
@@ -32,7 +32,7 @@ public final class h5 {
     public final Window c;
     public CharSequence d;
     public CharSequence e;
-    public AlertController$RecycleListView f;
+    public AlertController.RecycleListView f;
     public View g;
     public Button i;
     public CharSequence j;
