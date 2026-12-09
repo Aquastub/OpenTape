@@ -4,7 +4,7 @@ import android.content.DialogInterface;
 import android.graphics.drawable.Drawable;
 import android.util.Log;
 import android.widget.ListAdapter;
-import androidx.appcompat.app.AlertController$RecycleListView;
+import androidx.appcompat.app.AlertController.RecycleListView;
 
 /* compiled from: r8-map-id-80ece2cfbefdfdea78632048435d77f21ae6fe66c2534d01dcbae257c49405d9 */
 /* loaded from: classes.dex */
@@ -91,7 +91,7 @@ public final class u8 implements a9, DialogInterface.OnClickListener {
         e5Var.s = true;
         j5 c = lw0Var.c();
         this.p = c;
-        AlertController$RecycleListView alertController$RecycleListView = c.u.f;
+        AlertController.RecycleListView alertController$RecycleListView = c.u.f;
         alertController$RecycleListView.setTextDirection(i);
         alertController$RecycleListView.setTextAlignment(i2);
         this.p.show();
