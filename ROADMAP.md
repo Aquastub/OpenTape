@@ -1,13 +1,15 @@
-# Roadmap
-- [x] Project layout, class map, effect catalog, pipeline, camera and screen notes
-- [ ] Confirm inferred names by reading call sites
-- [ ] Trace GL pass order
-- [ ] Find splash-to-camera and settings navigation
-- [ ] Separate library resources from app resources
-- [x] Recover app-facing branches from missing mixed SDK callback helpers (pass 8)
-- [x] Remove direct Java references to the five requested SDKs
-- [ ] Run a full Gradle Android build with Android SDK and required remaining dependencies
-- [ ] Resolve any remaining type/API/resource/packaging errors from the first real build
+# OpenTape Kotlin roadmap
 
-## Build repair — Pass 9
-The first external Android build exposed missing runtime dependencies, R8-renamed RecyclerView internals, and decompiler-generated duplicate bridge methods. Pass 9 adds the missing public dependencies and fixes the direct JNA/bridge issues. The remaining RecyclerView alias and Billing visibility errors are documented in `docs/repair-pass-9.md`; a successful build has not yet been demonstrated.
+- [x] Replace the decompiled Java project with a clean Kotlin Android application.
+- [x] Add Camera2-to-OpenGL ES live preview foundation.
+- [x] Add an independent shader-based filter catalogue and intensity control.
+- [x] Add camera switching, torch, zoom, tap-to-focus, and filtered preview capture.
+- [x] Add basic settings and a media-picker entry point.
+- [ ] Verify and tune preview rotation, front-camera mirroring, and device-specific stream sizes.
+- [ ] Implement full-resolution filtered photo export.
+- [ ] Implement real-time filtered video recording with audio.
+- [ ] Restore imported photo/video processing and export.
+- [ ] Add per-filter parameter schemas and resettable controls.
+- [ ] Add camcorder OSD layouts and custom date stamps.
+- [ ] Rebuild onboarding and accessibility behavior.
+- [ ] Profile performance on low-memory Android devices.

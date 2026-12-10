@@ -1,14 +1,25 @@
-# OpenTape — Tapee 2.3.6 decompilation study
+# OpenTape — Kotlin rewrite
 
-This is a decompiled/repaired source project based on the supplied Tapee 2.3.6 APK. It is not an officially buildable upstream source tree.
+OpenTape is a clean, native Kotlin rewrite of the Tapee 2.3.6 Android camera app.
 
-- `app/src/main/java`: app-facing source
-- `app/src/main/res`, assets and manifest: decoded app resources
-- `reference/obfuscated`: R8-renamed source retained for reconstruction
-- `docs/`: class maps and repair-pass notes
+This branch starts from a new Android project instead of trying to repair the old decompiled Java tree. The obfuscated sources, third-party SDK integrations, and APK-bundled proprietary LUT assets are not part of this build.
 
-## Removed SDK integrations
-The project no longer declares or directly references EZFilter, PiracyChecker, Superwall, Unity Ads, or Facebook Audience Network in its Java source and Gradle dependency list. Google Mobile Ads and Firebase Analytics remain.
+## Current implementation
 
-## Build status
-**Not verified as buildable.** The environment used for this repair had no Gradle executable/wrapper or Android SDK. The Java parser check found no syntax errors, but unresolved Android/dependency symbols prevented a real compile. See `docs/repair-pass-8.md` for exact scope and limitations.
+- Native Kotlin Android application.
+- Camera2 live preview rendered through OpenGL ES 2.0.
+- Readable catalogue of the original filter mode names.
+- Independent GLSL preview effects for analog color, scanlines, grain, night vision, fisheye, interlacing, channel offsets, and digital breakup.
+- Adjustable filter intensity.
+- Front/back camera switching, torch control, digital zoom, and tap-to-focus plumbing.
+- Filtered preview capture saved to Pictures/Tapee using MediaStore.
+- Basic settings for continuous autofocus and the date overlay.
+- System document picker entry point for importing photos or videos.
+
+## Build
+
+The GitHub Actions workflow builds the debug APK with Java 17 and Gradle 9.6. Run the Gradle assembleDebug task to build locally.
+
+## Scope
+
+This is the first clean Kotlin foundation, not a claim that every Tapee 2.3.6 feature has already been restored. Video encoding, imported-media processing, full OSD layouts, custom filter parameter panels, and the complete camera pipeline are follow-up stages.

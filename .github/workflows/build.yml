@@ -1,13 +1,10 @@
-name: Build
-
+name: Kotlin Android Build
 on:
   push:
   pull_request:
   workflow_dispatch:
-
 permissions:
   contents: read
-
 jobs:
   debug:
     runs-on: ubuntu-latest
@@ -17,14 +14,22 @@ jobs:
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
-          java-version: '17'
+          java-version: "17"
       - uses: gradle/actions/setup-gradle@v4
         with:
-          gradle-version: '9.6.0'
-      - run: gradle :app:assembleDebug --stacktrace 2>&1 | tee build.log
+          gradle-version: "9.6.0"
+      - name: Assemble debug APK
+        run: gradle :app:assembleDebug --stacktrace 2>&1 | tee build.log
         shell: bash
-      - uses: actions/upload-artifact@v4
+      - name: Upload debug APK
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: opentape-kotlin-debug
+          path: app/build/outputs/apk/debug/app-debug.apk
+      - name: Upload build log
         if: always()
+        uses: actions/upload-artifact@v4
         with:
           name: build-log
           path: build.log
